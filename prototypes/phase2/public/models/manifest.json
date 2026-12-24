@@ -1,0 +1,152 @@
+{
+  "preparedAt": "2026-12-24T22:46:30.423475+00:00",
+  "purpose": "Phase 2 isolated prototype assets; not production app bundles",
+  "mediapipeWasm": [
+    {
+      "file": "mask_tracker_wasm_internal.js",
+      "size": 328672,
+      "sha256": "4a89158a72e0288783f1ed65b020b85ac268987fa56b43292ab837a362705246"
+    },
+    {
+      "file": "mask_tracker_wasm_internal.wasm",
+      "size": 18425584,
+      "sha256": "835f47606e45648a031585fee1fb3997add63fbb9a28d00809dede64838f7e26"
+    },
+    {
+      "file": "mask_tracker_wasm_module_internal.js",
+      "size": 328711,
+      "sha256": "6e1208561426fd4871c970c07043f4f1263e5702b51cfa510d0cef8c0c3adb13"
+    },
+    {
+      "file": "mask_tracker_wasm_module_internal.wasm",
+      "size": 18425594,
+      "sha256": "f7de5771648fd27ab1c8ddfe296605f3a69604797fee86929697e1c067b56b42"
+    },
+    {
+      "file": "vision_wasm_internal.js",
+      "size": 345233,
+      "sha256": "67b4ad679449712b3711f2979a580f893980e05e6ccec74c89149094387ed8b4"
+    },
+    {
+      "file": "vision_wasm_internal.wasm",
+      "size": 13793926,
+      "sha256": "19a52123f13011bc106556d5c40f5deda922e01220ebb9acca9b2c7292bd0122"
+    },
+    {
+      "file": "vision_wasm_module_internal.js",
+      "size": 345266,
+      "sha256": "359a23ccd39f2f4184bc5938d5788c859eff7f0760c36dc29b5facc3522210c8"
+    },
+    {
+      "file": "vision_wasm_module_internal.wasm",
+      "size": 13793942,
+      "sha256": "9551169cf8ba633aef26ce709ec4fc9084540b119706440f66ce8f967418cf1a"
+    }
+  ],
+  "transformersOrtWasm": [
+    {
+      "file": "ort-wasm-simd-threaded.asyncify.mjs",
+      "size": 53057,
+      "sha256": "0966b6105cd936744498aa60df7a22cbd47af3374dbc64a9ab561c08a71e3611"
+    },
+    {
+      "file": "ort-wasm-simd-threaded.asyncify.wasm",
+      "size": 26861777,
+      "sha256": "49871f5a4409519797e127440868a6d1923339d9185907f301a5b2a1d90af082"
+    },
+    {
+      "file": "ort-wasm-simd-threaded.jsep.mjs",
+      "size": 46851,
+      "sha256": "c2f80e915e9df63289788a99d434d8c4e00e64e9c1f030f4b80b022458dd2c99"
+    },
+    {
+      "file": "ort-wasm-simd-threaded.jsep.wasm",
+      "size": 28352885,
+      "sha256": "62ff86b2f2fa3a79eb87a7e4720e8ea9051942bf975f314181bf7dcef2feac06"
+    },
+    {
+      "file": "ort-wasm-simd-threaded.mjs",
+      "size": 24381,
+      "sha256": "c57ca56328877353a575e51bbca6f18450027d6c9bf2307a2cb2c41363b4de9f"
+    },
+    {
+      "file": "ort-wasm-simd-threaded.wasm",
+      "size": 14264838,
+      "sha256": "06ba057753da3847e4c24f02d91ab133455b0817c69a44993a9a53a2146df9e3"
+    }
+  ],
+  "models": [
+    {
+      "name": "face_landmarker.task",
+      "path": "/models/face_landmarker.task",
+      "sourceUrl": "https://huggingface.co/litert-community/MediaPipe-FaceLandmarker/resolve/main/face_landmarker.task",
+      "licenseNote": "MediaPipe Face Landmarker model card (litert-community/MediaPipe-FaceLandmarker), Apache-2.0 declared",
+      "size": 3758596,
+      "sha256": "64184e229b263107bc2b804c6625db1341ff2bb731874b0bcc2fe6544e0bc9ff",
+      "downloaded_now": false
+    },
+    {
+      "name": "efficientdet_lite0_float16.tflite",
+      "path": "/models/efficientdet_lite0_float16.tflite",
+      "sourceUrl": "https://huggingface.co/litert-community/MediaPipe-ObjectDetector-EfficientDet-Lite0/resolve/main/efficientdet_lite0_float16.tflite",
+      "licenseNote": "MediaPipe EfficientDet-Lite0 model card, Apache-2.0 declared",
+      "size": 7254339,
+      "sha256": "4b59100025bea1235a84c1038879a6cccc9f6c49f5e41144e91e74d99e780993",
+      "downloaded_now": false
+    },
+    {
+      "name": "efficientdet_lite0_int8.tflite",
+      "path": "/models/efficientdet_lite0_int8.tflite",
+      "sourceUrl": "https://huggingface.co/litert-community/MediaPipe-ObjectDetector-EfficientDet-Lite0/resolve/main/efficientdet_lite0_int8.tflite",
+      "licenseNote": "MediaPipe EfficientDet-Lite0 model card, Apache-2.0 declared",
+      "size": 4602795,
+      "sha256": "0720bf247bd76e6594ea28fa9c6f7c5242be774818997dbbeffc4da460c723bb",
+      "downloaded_now": false
+    },
+    {
+      "name": "yolos-tiny config.json",
+      "path": "/models/Xenova/yolos-tiny/config.json",
+      "sourceUrl": "https://huggingface.co/Xenova/yolos-tiny/resolve/main/config.json",
+      "licenseNote": "Xenova/yolos-tiny (Apache-2.0 declared)",
+      "size": 4145,
+      "sha256": "ce8640ba6bd97a7b36ccf2d0dba9a6ac233211e2dc0c5dc4c63d922e80338c08",
+      "downloaded_now": true
+    },
+    {
+      "name": "yolos-tiny preprocessor_config.json",
+      "path": "/models/Xenova/yolos-tiny/preprocessor_config.json",
+      "sourceUrl": "https://huggingface.co/Xenova/yolos-tiny/resolve/main/preprocessor_config.json",
+      "licenseNote": "Xenova/yolos-tiny (Apache-2.0 declared)",
+      "size": 457,
+      "sha256": "b010730968cdbccf8767b61b0a8e903396d831fd97f3c44cc9f0c0437deb7b7f",
+      "downloaded_now": true
+    },
+    {
+      "name": "yolos-tiny quantize_config.json",
+      "path": "/models/Xenova/yolos-tiny/quantize_config.json",
+      "sourceUrl": "https://huggingface.co/Xenova/yolos-tiny/resolve/main/quantize_config.json",
+      "licenseNote": "Xenova/yolos-tiny (Apache-2.0 declared)",
+      "size": 887,
+      "sha256": "9dff8d9efa62970edf89d578298c89a8fed4ce3e3861b8273e90a0652b63d792",
+      "downloaded_now": true
+    },
+    {
+      "name": "yolos-tiny onnx/model_quantized.onnx",
+      "path": "/models/Xenova/yolos-tiny/onnx/model_quantized.onnx",
+      "sourceUrl": "https://huggingface.co/Xenova/yolos-tiny/resolve/main/onnx/model_quantized.onnx",
+      "licenseNote": "Xenova/yolos-tiny LFS metadata (Apache-2.0 declared)",
+      "size": 9661148,
+      "sha256": "82b5c1de8aaaffd763c67d67b09b742a1c53628acfee3077af3fa59233e86b6b",
+      "downloaded_now": false
+    },
+    {
+      "name": "yolos-tiny onnx/model_fp16.onnx",
+      "path": "/models/Xenova/yolos-tiny/onnx/model_fp16.onnx",
+      "sourceUrl": "https://huggingface.co/Xenova/yolos-tiny/resolve/main/onnx/model_fp16.onnx",
+      "licenseNote": "Xenova/yolos-tiny LFS metadata (Apache-2.0 declared)",
+      "size": 13341636,
+      "sha256": "fbe2e8040d0fe2cc4eaf9ecc5e5a0c2fe7f93c05984f1375c1d5a1c4ad5423a7",
+      "downloaded_now": false
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Phase 2 — Camera lifecycle prototype</title>
+    <link rel="stylesheet" href="/src/styles.css" />
+  </head>
+  <body>
+    <div class="banner">
+      <strong>Isolated Phase 2 camera prototype.</strong> No automatic camera access: permission
+      is requested only after clicking “Enable camera”. No frames are recorded, uploaded, or stored.
+    </div>
+    <p><a href="/">← Prototype hub</a></p>
+    <h1>Camera lifecycle prototype</h1>
+    <div class="panel">
+      <p>
+        Secure context: <code id="secure-ctx">?</code> · MediaDevices available:
+        <code id="api-available">?</code> · Browser camera indicator remains browser-controlled.
+      </p>
+      <div>
+        <label for="camera-select">Camera:</label>
+        <select id="camera-select"></select>
+        <button id="refresh-btn" class="secondary" type="button">Refresh list</button>
+      </div>
+      <div>
+        <button id="enable-btn" type="button">Enable camera</button>
+        <button id="stop-btn" type="button" class="secondary" disabled>Stop camera</button>
+      </div>
+      <p id="status" class="status" role="status">State: idle (no camera requested)</p>
+      <div class="row">
+        <div class="col">
+          <video id="preview" autoplay playsinline muted width="640" height="480"></video>
+        </div>
+        <div class="col">
+          <pre id="state-json">{}</pre>
+        </div>
+      </div>
+    </div>
+    <script type="module" src="/src/camera-page.js"></script>
+  </body>
+</html>

@@ -1,0 +1,296 @@
+{
+  "createdAt": "2026-12-24T22:48:08.386847+00:00",
+  "purpose": "Phase 2 isolated prototype local evaluation fixtures. Not shipped with the product app.",
+  "notes": [
+    "Face fixtures: official/public-domain/CC images from Wikimedia Commons.",
+    "Phone positives: CC0 / Public Domain Mark images located through the Openverse API; annotation is relevance-based and should be visually confirmed before formal benchmarking.",
+    "Negatives: Wikimedia Commons CC0/PD/CC-BY object photos; 'remote control' is a deliberate hard negative.",
+    "All downloaded fixtures were visually inspected; one wrong search result (puppy) was reclassified as negative; unrelated category picks were removed."
+  ],
+  "fixtures": [
+    {
+      "id": "face_open_obama",
+      "file": "images/face_open_obama.jpg",
+      "group": "face_open",
+      "expectedFace": true,
+      "expectedPhone": false,
+      "note": "Official portrait, open eyes, frontal, even lighting (PD, US Government work).",
+      "source": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:President_Barack_Obama.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8d/President_Barack_Obama.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "creator": "Official White House Photo by  Pete Souza",
+      "originalSize": [
+        2687,
+        3356
+      ]
+    },
+    {
+      "id": "face_glasses_rbg",
+      "file": "images/face_glasses_rbg.jpg",
+      "group": "face_glasses",
+      "expectedFace": true,
+      "expectedPhone": false,
+      "note": "Official portrait with eyeglasses (PD, Supreme Court of the US / photographer Steve Petteway).",
+      "source": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Ruth_Bader_Ginsburg_2016_portrait.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/76/Ruth_Bader_Ginsburg_2016_portrait.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "creator": "Supreme Court of the United States, Photographer: Steve Petteway  [1]",
+      "originalSize": [
+        2400,
+        3000
+      ]
+    },
+    {
+      "id": "face_glasses_hawking",
+      "file": "images/face_glasses_hawking.jpg",
+      "group": "face_glasses",
+      "expectedFace": true,
+      "expectedPhone": false,
+      "note": "Small public-domain NASA portrait with glasses; resolution stress case.",
+      "source": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Stephen_Hawking.StarChild.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Stephen_Hawking.StarChild.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "creator": "NASA",
+      "originalSize": [
+        250,
+        359
+      ]
+    },
+    {
+      "id": "face_closed_caroline",
+      "file": "images/face_closed_caroline.jpg",
+      "group": "face_closed",
+      "expectedFace": true,
+      "expectedPhone": false,
+      "note": "Closed-eyes candidate (CC0); visual verification required during prototype run.",
+      "source": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Caroline_Veronez_2017_(Unsplash).jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Caroline_Veronez_2017_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "creator": "Caroline Veronez  veronezcaroline",
+      "originalSize": [
+        5184,
+        3456
+      ]
+    },
+    {
+      "id": "face_closed_dsc",
+      "file": "images/face_closed_dsc.jpg",
+      "group": "face_closed",
+      "expectedFace": true,
+      "expectedPhone": false,
+      "note": "File description says 'closed eyes' (CC BY 2.0, Tom Reynolds).",
+      "source": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:DSC_0370_(529701695).jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f2/DSC_0370_%28529701695%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "creator": "Tom Reynolds  from Melbourne, Australia",
+      "originalSize": [
+        3872,
+        2592
+      ]
+    },
+    {
+      "id": "face_closed_wellcome",
+      "file": "images/face_closed_wellcome.jpg",
+      "group": "face_closed",
+      "expectedFace": true,
+      "expectedPhone": false,
+      "note": "Historical photograph: woman's eyes closed (CC BY 4.0, Wellcome Collection).",
+      "source": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:A_woman%27s_head_and_shoulders;_her_eyes_are_closed_and_her_mo_Wellcome_V0029470.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bf/A_woman%27s_head_and_shoulders%3B_her_eyes_are_closed_and_her_mo_Wellcome_V0029470.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "creator": "https://wellcomeimages.org/indexplus/obf_images/7c/73/a9781c8f892d98b062a9f31fcea8.jpg \n \n  Gallery:  https://wellcomeimages.org/indexplus/image/V0029470.html  \n Wellcome Collection gallery (2018-03-23):  https://wellcomecollection.org/works/shjg6x76   CC-BY-4.0",
+      "originalSize": [
+        2350,
+        3075
+      ]
+    },
+    {
+      "id": "phone_hand_artem",
+      "file": "images/phone_hand_artem.jpg",
+      "group": "phone",
+      "expectedFace": null,
+      "expectedPhone": true,
+      "note": "Man hand holding smartphone (Openverse id 8b8ccc7d-69d7-47c8-8f95-a9169bb7334b)",
+      "source": "Openverse API (CC0 / Public Domain Mark search)",
+      "sourcePage": "https://www.flickr.com/photos/157635012@N07/50237687643",
+      "originalUrl": "https://live.staticflickr.com/65535/50237687643_8df305f1cb_b.jpg",
+      "license": "cc0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "creator": "Artem Beliaikin",
+      "selectedBy": "query relevance only; manual annotation not independently verified"
+    },
+    {
+      "id": "phone_burst_hold",
+      "file": "images/phone_burst_hold.jpg",
+      "group": "phone",
+      "expectedFace": null,
+      "expectedPhone": true,
+      "note": "Holding Smartphone (Openverse id eb259db0-10d4-4655-ba78-d2a3b6bc50b1)",
+      "source": "Openverse API (CC0 / Public Domain Mark search)",
+      "sourcePage": "https://stocksnap.io/photo/holding-smartphone-4PMYDANTCD",
+      "originalUrl": "https://cdn.stocksnap.io/img-thumbs/960w/4PMYDANTCD.jpg",
+      "license": "cc0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "creator": "Burst",
+      "selectedBy": "query relevance only; manual annotation not independently verified"
+    },
+    {
+      "id": "phone_laptop_woman",
+      "file": "images/phone_laptop_woman.jpg",
+      "group": "phone",
+      "expectedFace": null,
+      "expectedPhone": true,
+      "note": "Woman holding smartphone in front of laptop (Openverse id 84c45dc7-6b66-486f-948e-5c8920ca8a21)",
+      "source": "Openverse API (CC0 / Public Domain Mark search)",
+      "sourcePage": "https://www.flickr.com/photos/130413460@N04/49592760667",
+      "originalUrl": "https://live.staticflickr.com/65535/49592760667_b3d764fa49_b.jpg",
+      "license": "pdm",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "creator": "publicitypod",
+      "selectedBy": "query relevance only; manual annotation not independently verified"
+    },
+    {
+      "id": "phone_purple_shirt",
+      "file": "images/phone_purple_shirt.jpg",
+      "group": "phone",
+      "expectedFace": null,
+      "expectedPhone": true,
+      "note": "Woman holding smartphone (Openverse id 2591ce98-5afb-4969-9a35-517dd114e780)",
+      "source": "Openverse API (CC0 / Public Domain Mark search)",
+      "sourcePage": "https://www.flickr.com/photos/130413460@N04/49592760237",
+      "originalUrl": "https://live.staticflickr.com/65535/49592760237_a9d39ca869_b.jpg",
+      "license": "pdm",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "creator": "publicitypod",
+      "selectedBy": "query relevance only; manual annotation not independently verified"
+    },
+    {
+      "id": "phone_hand_blank",
+      "file": "images/phone_hand_blank.jpg",
+      "group": "phone",
+      "expectedFace": null,
+      "expectedPhone": true,
+      "note": "Female hand holding smartphone with blank screen (Openverse id ad657496-0f57-447f-9507-c6eb49b25c43)",
+      "source": "Openverse API (CC0 / Public Domain Mark search)",
+      "sourcePage": "https://www.flickr.com/photos/198895458@N04/53097224746",
+      "originalUrl": "https://live.staticflickr.com/65535/53097224746_7aae752ef7_b.jpg",
+      "license": "cc0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "creator": "personalgraphic.official",
+      "selectedBy": "query relevance only; manual annotation not independently verified"
+    },
+    {
+      "id": "phone_desk_sodahall",
+      "file": "images/phone_desk_sodahall.jpg",
+      "group": "phone",
+      "expectedFace": null,
+      "expectedPhone": true,
+      "note": "Soda Hall abacus with laptop and smartphone - closeup (Openverse id 51badb82-252d-4647-9ae2-d3a9c1108915)",
+      "source": "Openverse API (CC0 / Public Domain Mark search)",
+      "sourcePage": "https://www.flickr.com/photos/29507259@N02/6773901135",
+      "originalUrl": "https://live.staticflickr.com/7159/6773901135_72798a0a48_b.jpg",
+      "license": "cc0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "creator": "D Coetzee",
+      "selectedBy": "query relevance only; manual annotation not independently verified"
+    },
+    {
+      "id": "neg_coffee",
+      "file": "images/neg_coffee.jpg",
+      "group": "negative",
+      "expectedFace": false,
+      "expectedPhone": false,
+      "note": "coffee cup; Wikimedia Commons category Category:Coffee cups: File:003Ab. Coffee cup.jpg",
+      "source": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:003Ab._Coffee_cup.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/46/003Ab._Coffee_cup.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "creator": "GAlexandrova",
+      "originalSize": [
+        2116,
+        1560
+      ]
+    },
+    {
+      "id": "neg_book",
+      "file": "images/neg_book.jpg",
+      "group": "negative",
+      "expectedFace": false,
+      "expectedPhone": false,
+      "note": "open book; Wikimedia Commons category Category:Open books: File:'De Motu Cordis', by William Harvey, Frankfurt, Germany, 162 Wellcome L0060483.jpg",
+      "source": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:%27De_Motu_Cordis%27,_by_William_Harvey,_Frankfurt,_Germany,_162_Wellcome_L0060483.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fc/%27De_Motu_Cordis%27%2C_by_William_Harvey%2C_Frankfurt%2C_Germany%2C_162_Wellcome_L0060483.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "creator": "https://wellcomeimages.org/indexplus/obf_images/b1/54/d9f548efa6525d3ad491740cccbf.jpg \n \n  Gallery:  https://wellcomeimages.org/indexplus/image/L0060483.html  \n Wellcome Collection gallery (2018-03-21):  https://wellcomecollection.org/works/fw64t8k2   CC-BY-4.0",
+      "originalSize": [
+        4256,
+        2832
+      ]
+    },
+    {
+      "id": "neg_calculator",
+      "file": "images/neg_calculator.jpg",
+      "group": "negative",
+      "expectedFace": false,
+      "expectedPhone": false,
+      "note": "calculator; Wikimedia Commons category Category:Calculators: File:1990 Matchbook calculator keyboard and display, power off (30460088886).jpg",
+      "source": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:1990_Matchbook_calculator_keyboard_and_display,_power_off_(30460088886).jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/30/1990_Matchbook_calculator_keyboard_and_display%2C_power_off_%2830460088886%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "creator": "striegel",
+      "originalSize": [
+        1298,
+        1941
+      ]
+    },
+    {
+      "id": "neg_cat",
+      "file": "images/neg_cat.jpg",
+      "group": "negative",
+      "expectedFace": false,
+      "expectedPhone": false,
+      "note": "cat; Wikimedia Commons category Category:Cats: File:'Mouse Activities'.jpg",
+      "source": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:%27Mouse_Activities%27.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9c/%27Mouse_Activities%27.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "creator": "LottieOnyx",
+      "originalSize": [
+        903,
+        751
+      ]
+    },
+    {
+      "id": "neg_puppy",
+      "file": "images/neg_puppy.jpg",
+      "group": "negative",
+      "expectedFace": false,
+      "expectedPhone": false,
+      "note": "Openverse search result 'smartphone 354' is visibly a sleeping puppy (reclassified negative after visual inspection).",
+      "source": "Openverse API result (public domain mark)",
+      "sourcePage": "https://www.flickr.com/photos/125779345@N05/18998496565",
+      "originalUrl": "https://live.staticflickr.com/3849/18998496565_d7844460e3.jpg",
+      "license": "pdm",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "creator": "phippsannarose"
+    }
+  ]
+}

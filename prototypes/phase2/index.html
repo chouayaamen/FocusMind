@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FocusMind AI — Phase 2 Isolated Prototypes</title>
+    <link rel="stylesheet" href="/src/styles.css" />
+  </head>
+  <body>
+    <div class="banner">
+      <strong>Phase 2 isolated feasibility prototypes.</strong> Not the production application. No
+      application features, production shell, or design system are implemented here. Models and
+      test images are local-only in this prototype (no third-party runtime requests).
+    </div>
+    <h1>FocusMind AI — Phase 2 Prototype Hub</h1>
+    <p>
+      Target environment for this run: see <code>research/technical-discovery/PERFORMANCE_REPORT.md</code>.
+      Every measurement is recorded in JSON under <code>research/technical-discovery/evidence/phase2/</code>.
+    </p>
+    <div class="panel">
+      <h2>Prototype pages</h2>
+      <ul>
+        <li><a href="/camera.html">Camera lifecycle prototype</a> — permission, preview, device selection, stop/track release, error mapping.</li>
+        <li><a href="/face.html">Face / eye / temporal prototype</a> — MediaPipe Face Landmarker on fixtures and worker feasibility.</li>
+        <li><a href="/phone.html">Phone detection prototype</a> — YOLOS-tiny (Transformers.js/ORT) and EfficientDet-Lite0 (MediaPipe) on an approved CC0/PD fixture set.</li>
+        <li><a href="/bench.html">Runtime / worker benchmark</a> — WASM vs WebGPU, main-thread vs worker timing, local-only asset checks.</li>
+      </ul>
+    </div>
+    <div class="panel">
+      <h2>Available fixture directories</h2>
+      <ul>
+        <li><a href="/fixtures/manifest.json">Fixture manifest</a> (local replicated copy under <code>public/fixtures</code>)</li>
+        <li><a href="/models/manifest.json">Model manifest with verified SHA-256</a></li>
+      </ul>
+    </div>
+  </body>
+</html>

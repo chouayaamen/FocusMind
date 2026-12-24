@@ -1,0 +1,504 @@
+{
+  "createdAt": "2026-12-24T23:08:22.248Z",
+  "baseUrl": "http://127.0.0.1:4173",
+  "configs": [
+    {
+      "id": "efficientdet_int8_CPU",
+      "engine": "efficientdet",
+      "options": {
+        "delegate": "CPU",
+        "modelPath": "/models/efficientdet_lite0_int8.tflite"
+      },
+      "browserName": "msedge",
+      "browserVersion": "159.0.4402.78",
+      "notes": "MediaPipe ObjectDetector, classic worker, CPU delegate, EfficientDet-Lite0 int8, fixture phone_hand_blank.",
+      "environment": {
+        "secureContext": true,
+        "crossOriginIsolated": false,
+        "hasWebGPU": true,
+        "hardwareConcurrency": 16,
+        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0"
+      },
+      "wallMs": 1657,
+      "error": null,
+      "init": {
+        "initMs": 158.5,
+        "engine": "efficientdet",
+        "delegate": "CPU",
+        "modelPath": "/models/efficientdet_lite0_int8.tflite"
+      },
+      "detectMs": [
+        51.1,
+        49.1,
+        49.5,
+        61.6,
+        50.9,
+        51,
+        49.2,
+        47.7,
+        48.7,
+        56.5,
+        47.5,
+        52.5,
+        46.6,
+        48,
+        50.7
+      ],
+      "durationStats": {
+        "count": 15,
+        "minMs": 46.6,
+        "medianMs": 49.5,
+        "meanMs": 50.71,
+        "maxMs": 61.6
+      },
+      "heartbeat": {
+        "durationMs": 784.5,
+        "tickCount": 78,
+        "maxGapMs": 11.3,
+        "meanGapMs": 10.01,
+        "gapsOver50ms": 0
+      },
+      "jsHeap": {
+        "before": {
+          "usedJSHeapSize": 1675445,
+          "totalJSHeapSize": 2916433,
+          "jsHeapSizeLimit": 4395630592
+        },
+        "afterInit": {
+          "usedJSHeapSize": 1688777,
+          "totalJSHeapSize": 2916433,
+          "jsHeapSizeLimit": 4395630592
+        },
+        "after": {
+          "usedJSHeapSize": 2015085,
+          "totalJSHeapSize": 3178577,
+          "jsHeapSizeLimit": 4395630592
+        },
+        "metric": "performance.memory JS heap (not total process RSS)"
+      },
+      "processMemory": {
+        "baselineBeforeModel": {
+          "processCount": 8,
+          "workingSetMB": 432.4,
+          "privateMB": 218.4,
+          "cpuSec": 1.7
+        },
+        "during": {
+          "sampleCount": 1,
+          "maxWorkingSetMB": 625.8,
+          "maxPrivateMB": 385.3,
+          "firstWorkingSetMB": 625.8,
+          "lastWorkingSetMB": 625.8,
+          "maxProcessCount": 8
+        },
+        "after": {
+          "processCount": 8,
+          "workingSetMB": 503.5,
+          "privateMB": 274.3,
+          "cpuSec": 3.58
+        },
+        "note": "External PowerShell sampling of chrome/msedge processes not present before launch; 500 ms cadence (may slightly perturb timing); includes browser/GPU/worker processes."
+      },
+      "telemetry": {
+        "blockedOdmlAttempts": 0,
+        "externalAttemptedUnique": []
+      },
+      "pageErrors": []
+    },
+    {
+      "id": "efficientdet_fp16_CPU",
+      "engine": "efficientdet",
+      "options": {
+        "delegate": "CPU",
+        "modelPath": "/models/efficientdet_lite0_float16.tflite"
+      },
+      "browserName": "msedge",
+      "browserVersion": "159.0.4402.78",
+      "notes": "MediaPipe ObjectDetector, classic worker, CPU delegate, EfficientDet-Lite0 float16, fixture phone_hand_blank.",
+      "environment": {
+        "secureContext": true,
+        "crossOriginIsolated": false,
+        "hasWebGPU": true,
+        "hardwareConcurrency": 16,
+        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0"
+      },
+      "wallMs": 2436,
+      "error": null,
+      "init": {
+        "initMs": 177.10000002384186,
+        "engine": "efficientdet",
+        "delegate": "CPU",
+        "modelPath": "/models/efficientdet_lite0_float16.tflite"
+      },
+      "detectMs": [
+        67.7,
+        87.6,
+        74.2,
+        66.4,
+        69.8,
+        71.5,
+        85.9,
+        74.9,
+        67.4,
+        67.6,
+        66,
+        64.8,
+        73.7,
+        71.7,
+        67
+      ],
+      "durationStats": {
+        "count": 15,
+        "minMs": 64.8,
+        "medianMs": 69.8,
+        "meanMs": 71.75,
+        "maxMs": 87.6
+      },
+      "heartbeat": {
+        "durationMs": 1101.2000000476837,
+        "tickCount": 110,
+        "maxGapMs": 11.4,
+        "meanGapMs": 10,
+        "gapsOver50ms": 0
+      },
+      "jsHeap": {
+        "before": {
+          "usedJSHeapSize": 1675453,
+          "totalJSHeapSize": 2916433,
+          "jsHeapSizeLimit": 4395630592
+        },
+        "afterInit": {
+          "usedJSHeapSize": 1691397,
+          "totalJSHeapSize": 2916433,
+          "jsHeapSizeLimit": 4395630592
+        },
+        "after": {
+          "usedJSHeapSize": 1790613,
+          "totalJSHeapSize": 3178577,
+          "jsHeapSizeLimit": 4395630592
+        },
+        "metric": "performance.memory JS heap (not total process RSS)"
+      },
+      "processMemory": {
+        "baselineBeforeModel": {
+          "processCount": 8,
+          "workingSetMB": 436.6,
+          "privateMB": 220,
+          "cpuSec": 1.97
+        },
+        "during": {
+          "sampleCount": 2,
+          "maxWorkingSetMB": 664.6,
+          "maxPrivateMB": 417.3,
+          "firstWorkingSetMB": 664.6,
+          "lastWorkingSetMB": 661.2,
+          "maxProcessCount": 8
+        },
+        "after": {
+          "processCount": 8,
+          "workingSetMB": 498.4,
+          "privateMB": 266.1,
+          "cpuSec": 4.17
+        },
+        "note": "External PowerShell sampling of chrome/msedge processes not present before launch; 500 ms cadence (may slightly perturb timing); includes browser/GPU/worker processes."
+      },
+      "telemetry": {
+        "blockedOdmlAttempts": 0,
+        "externalAttemptedUnique": []
+      },
+      "pageErrors": []
+    },
+    {
+      "id": "efficientdet_fp16_GPU",
+      "engine": "efficientdet",
+      "options": {
+        "delegate": "GPU",
+        "modelPath": "/models/efficientdet_lite0_float16.tflite"
+      },
+      "browserName": "msedge",
+      "browserVersion": "159.0.4402.78",
+      "notes": "MediaPipe ObjectDetector, classic worker, GPU delegate (WebGL2 legacy path), EfficientDet-Lite0 float16, fixture phone_hand_blank.",
+      "environment": {
+        "secureContext": true,
+        "crossOriginIsolated": false,
+        "hasWebGPU": true,
+        "hardwareConcurrency": 16,
+        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0"
+      },
+      "wallMs": 4169,
+      "error": null,
+      "init": {
+        "initMs": 186.10000002384186,
+        "engine": "efficientdet",
+        "delegate": "GPU",
+        "modelPath": "/models/efficientdet_lite0_float16.tflite"
+      },
+      "detectMs": [
+        112.1,
+        88.2,
+        98.6,
+        85.4,
+        79.7,
+        85.3,
+        91.3,
+        97.6,
+        103.1,
+        106.1
+      ],
+      "durationStats": {
+        "count": 10,
+        "minMs": 79.7,
+        "medianMs": 97.6,
+        "meanMs": 94.74,
+        "maxMs": 112.1
+      },
+      "heartbeat": {
+        "durationMs": 972.3999999761581,
+        "tickCount": 97,
+        "maxGapMs": 14.1,
+        "meanGapMs": 10,
+        "gapsOver50ms": 0
+      },
+      "jsHeap": {
+        "before": {
+          "usedJSHeapSize": 1675437,
+          "totalJSHeapSize": 2916433,
+          "jsHeapSizeLimit": 4395630592
+        },
+        "afterInit": {
+          "usedJSHeapSize": 1690245,
+          "totalJSHeapSize": 2916433,
+          "jsHeapSizeLimit": 4395630592
+        },
+        "after": {
+          "usedJSHeapSize": 1759505,
+          "totalJSHeapSize": 3178577,
+          "jsHeapSizeLimit": 4395630592
+        },
+        "metric": "performance.memory JS heap (not total process RSS)"
+      },
+      "processMemory": {
+        "baselineBeforeModel": {
+          "processCount": 8,
+          "workingSetMB": 434.6,
+          "privateMB": 221,
+          "cpuSec": 2.08
+        },
+        "during": {
+          "sampleCount": 4,
+          "maxWorkingSetMB": 883.6,
+          "maxPrivateMB": 642,
+          "firstWorkingSetMB": 657.7,
+          "lastWorkingSetMB": 883.6,
+          "maxProcessCount": 8
+        },
+        "after": {
+          "processCount": 8,
+          "workingSetMB": 882.4,
+          "privateMB": 639.3,
+          "cpuSec": 11.03
+        },
+        "note": "External PowerShell sampling of chrome/msedge processes not present before launch; 500 ms cadence (may slightly perturb timing); includes browser/GPU/worker processes."
+      },
+      "telemetry": {
+        "blockedOdmlAttempts": 0,
+        "externalAttemptedUnique": []
+      },
+      "pageErrors": []
+    },
+    {
+      "id": "yolos_wasm_q8",
+      "engine": "yolos",
+      "options": {
+        "device": "wasm",
+        "dtype": "q8"
+      },
+      "browserName": "chromium",
+      "browserVersion": "147.0.7727.15",
+      "notes": "Transformers.js/ORT Web module worker, WASM single-threaded (crossOriginIsolated=false), YOLOS-tiny q8, fixture phone_hand_blank.",
+      "environment": {
+        "secureContext": true,
+        "crossOriginIsolated": false,
+        "hasWebGPU": true,
+        "hardwareConcurrency": 16,
+        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/147.0.7727.15 Safari/537.36"
+      },
+      "wallMs": 60799,
+      "error": null,
+      "init": {
+        "initMs": 714.5,
+        "engine": "yolos",
+        "device": "wasm",
+        "dtype": "q8",
+        "supportedDevices": [
+          "webgpu",
+          "wasm"
+        ],
+        "localModelPath": "/models/",
+        "wasmPaths": "/wasm/transformers/",
+        "threads": 1
+      },
+      "detectMs": [
+        19121.8,
+        20373
+      ],
+      "durationStats": {
+        "count": 2,
+        "minMs": 19121.8,
+        "medianMs": 20373,
+        "meanMs": 19747.4,
+        "maxMs": 20373
+      },
+      "heartbeat": {
+        "durationMs": 39502.300000071526,
+        "tickCount": 3855,
+        "maxGapMs": 19.6,
+        "meanGapMs": 10.25,
+        "gapsOver50ms": 0
+      },
+      "jsHeap": {
+        "before": {
+          "usedJSHeapSize": 10600000,
+          "totalJSHeapSize": 12700000,
+          "jsHeapSizeLimit": 3760000000
+        },
+        "afterInit": {
+          "usedJSHeapSize": 10600000,
+          "totalJSHeapSize": 12700000,
+          "jsHeapSizeLimit": 3760000000
+        },
+        "after": {
+          "usedJSHeapSize": 10600000,
+          "totalJSHeapSize": 12700000,
+          "jsHeapSizeLimit": 3760000000
+        },
+        "metric": "performance.memory JS heap (not total process RSS)"
+      },
+      "processMemory": {
+        "baselineBeforeModel": {
+          "processCount": 4,
+          "workingSetMB": 219.5,
+          "privateMB": 98.1,
+          "cpuSec": 0.73
+        },
+        "during": {
+          "sampleCount": 75,
+          "maxWorkingSetMB": 1637.5,
+          "maxPrivateMB": 1522.8,
+          "firstWorkingSetMB": 483.2,
+          "lastWorkingSetMB": 1631.5,
+          "maxProcessCount": 4
+        },
+        "after": {
+          "processCount": 4,
+          "workingSetMB": 250.4,
+          "privateMB": 117.9,
+          "cpuSec": 63.81
+        },
+        "note": "External PowerShell sampling of chrome/msedge processes not present before launch; 500 ms cadence (may slightly perturb timing); includes browser/GPU/worker processes."
+      },
+      "telemetry": {
+        "blockedOdmlAttempts": 0,
+        "externalAttemptedUnique": []
+      },
+      "pageErrors": []
+    },
+    {
+      "id": "yolos_webgpu_fp16",
+      "engine": "yolos",
+      "options": {
+        "device": "webgpu",
+        "dtype": "fp16"
+      },
+      "browserName": "msedge",
+      "browserVersion": "159.0.4402.78",
+      "notes": "Transformers.js/ORT Web module worker, WebGPU EP, YOLOS-tiny fp16, fixture phone_hand_blank. Edge headless reports Intel Gen-12LP adapter.",
+      "environment": {
+        "secureContext": true,
+        "crossOriginIsolated": false,
+        "hasWebGPU": true,
+        "hardwareConcurrency": 16,
+        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0"
+      },
+      "wallMs": 28668,
+      "error": null,
+      "init": {
+        "initMs": 2074.7000000476837,
+        "engine": "yolos",
+        "device": "webgpu",
+        "dtype": "fp16",
+        "supportedDevices": [
+          "webgpu",
+          "wasm"
+        ],
+        "localModelPath": "/models/",
+        "wasmPaths": "/wasm/transformers/",
+        "threads": 1
+      },
+      "detectMs": [
+        7973.4,
+        7896.1
+      ],
+      "durationStats": {
+        "count": 2,
+        "minMs": 7896.1,
+        "medianMs": 7973.4,
+        "meanMs": 7934.75,
+        "maxMs": 7973.4
+      },
+      "heartbeat": {
+        "durationMs": 15871.799999952316,
+        "tickCount": 1580,
+        "maxGapMs": 42.2,
+        "meanGapMs": 10.04,
+        "gapsOver50ms": 0
+      },
+      "jsHeap": {
+        "before": {
+          "usedJSHeapSize": 7536964,
+          "totalJSHeapSize": 9202880,
+          "jsHeapSizeLimit": 4395630592
+        },
+        "afterInit": {
+          "usedJSHeapSize": 7547516,
+          "totalJSHeapSize": 9202880,
+          "jsHeapSizeLimit": 4395630592
+        },
+        "after": {
+          "usedJSHeapSize": 7807876,
+          "totalJSHeapSize": 9465024,
+          "jsHeapSizeLimit": 4395630592
+        },
+        "metric": "performance.memory JS heap (not total process RSS)"
+      },
+      "processMemory": {
+        "baselineBeforeModel": {
+          "processCount": 8,
+          "workingSetMB": 452.2,
+          "privateMB": 236.9,
+          "cpuSec": 1.92
+        },
+        "during": {
+          "sampleCount": 27,
+          "maxWorkingSetMB": 10193.2,
+          "maxPrivateMB": 9977.5,
+          "firstWorkingSetMB": 729.1,
+          "lastWorkingSetMB": 691.9,
+          "maxProcessCount": 8
+        },
+        "after": {
+          "processCount": 8,
+          "workingSetMB": 689.4,
+          "privateMB": 443.3,
+          "cpuSec": 16.61
+        },
+        "note": "External PowerShell sampling of chrome/msedge processes not present before launch; 500 ms cadence (may slightly perturb timing); includes browser/GPU/worker processes."
+      },
+      "telemetry": {
+        "blockedOdmlAttempts": 0,
+        "externalAttemptedUnique": []
+      },
+      "pageErrors": []
+    }
+  ]
+}

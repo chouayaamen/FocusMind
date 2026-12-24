@@ -1,0 +1,2868 @@
+{
+  "createdAt": "2026-12-24T23:00:28.643Z",
+  "environment": {
+    "secureContext": true,
+    "crossOriginIsolated": false,
+    "hasWebGPU": true,
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/147.0.7727.15 Safari/537.36",
+    "hardwareConcurrency": 16
+  },
+  "browserVersion": "147.0.7727.15",
+  "telemetryGuard": {
+    "note": "All requests to https://odml.pa.googleapis.com/** were blocked in this harness (route.abort); blockedOdmlAttempts counts attempted usage-log posts by MediaPipe tasks-vision 1.5.0.",
+    "blockedOdmlAttempts": 5,
+    "attemptedExternalNonLocalUrls": [
+      "https://odml.pa.googleapis.com/v1/log"
+    ]
+  },
+  "pageErrors": [],
+  "imageRuns": {
+    "worker_cpu_full": {
+      "run": {
+        "createdAt": "2026-12-24T23:00:24.484Z",
+        "mode": "worker",
+        "delegate": "CPU",
+        "runningMode": "IMAGE",
+        "initMs": 168.90000009536743,
+        "fixtureCount": 9
+      },
+      "results": [
+        {
+          "fixtureId": "face_open_obama",
+          "variant": "baseline",
+          "ok": true,
+          "metadata": {
+            "width": 960,
+            "height": 1199
+          },
+          "summary": {
+            "faceCount": 1,
+            "landmarkCount": 478,
+            "blendshapeCount": 52,
+            "eyeBlinkKeys": [
+              "eyeBlinkLeft",
+              "eyeBlinkRight"
+            ],
+            "eyeBlinkLeft": 0.25510042905807495,
+            "eyeBlinkRight": 0.3180914521217346,
+            "eyeBlinkAvg": 0.2865959405899048,
+            "earA": 0.21658328933579396,
+            "earB": 0.206984652058175,
+            "earAvg": 0.21178397069698449,
+            "matrixPresent": true,
+            "matrix": []
+          },
+          "inferenceMs": 99.60000002384186
+        },
+        {
+          "fixtureId": "face_open_obama",
+          "variant": "zoom_face",
+          "ok": true,
+          "metadata": {
+            "width": 960,
+            "height": 1199
+          },
+          "summary": {
+            "faceCount": 1,
+            "landmarkCount": 478,
+            "blendshapeCount": 52,
+            "eyeBlinkKeys": [
+              "eyeBlinkLeft",
+              "eyeBlinkRight"
+            ],
+            "eyeBlinkLeft": 0.21236282587051392,
+            "eyeBlinkRight": 0.2001429945230484,
+            "eyeBlinkAvg": 0.20625291019678116,
+            "earA": 0.25706743703860246,
+            "earB": 0.2369999389487519,
+            "earAvg": 0.2470336879936772,
+            "matrixPresent": true,
+            "matrix": []
+          },
+          "inferenceMs": 18.799999952316284
+        },
+        {
+          "fixtureId": "face_open_obama",
+          "variant": "small_55pct",
+          "ok": true,
+          "metadata": {
+            "width": 960,
+            "height": 1199
+          },
+          "summary": {
+            "faceCount": 0,
+            "landmarkCount": 0,
+            "blendshapeCount": 0,
+            "eyeBlinkKeys": [],
+            "eyeBlinkLeft": null,
+            "eyeBlinkRight": null,
+            "eyeBlinkAvg": null,
+            "earA": null,
+            "earB": null,
+            "earAvg": null,
+            "matrixPresent": false,
+            "matrix": null
+          },
+          "inferenceMs": 5.199999928474426
+        },
+        {
+          "fixtureId": "face_open_obama",
+          "variant": "shift_left",
+          "ok": true,
+          "metadata": {
+            "width": 960,
+            "height": 1199
+          },
+          "summary": {
+            "faceCount": 1,
+            "landmarkCount": 478,
+            "blendshapeCount": 52,
+            "eyeBlinkKeys": [
+              "eyeBlinkLeft",
+              "eyeBlinkRight"
+            ],
+            "eyeBlinkLeft": 0.24671316146850586,
+            "eyeBlinkRight": 0.2676537334918976,
+            "eyeBlinkAvg": 0.2571834474802017,
+            "earA": 0.2343639824887283,
+            "earB": 0.21438060377105098,
+            "earAvg": 0.22437229312988966,
+            "matrixPresent": true,
+            "matrix": []
+          },
+          "inferenceMs": 21.600000023841858
+        },
+        {
+          "fixtureId": "face_open_obama",
+          "variant": "shift_right",
+          "ok": true,
+          "metadata": {
+            "width": 960,
+            "height": 1199
+          },
+          "summary": {
+            "faceCount": 1,
+            "landmarkCount": 478,
+            "blendshapeCount": 52,
+            "eyeBlinkKeys": [
+              "eyeBlinkLeft",
+              "eyeBlinkRight"
+            ],
+            "eyeBlinkLeft": 0.24663807451725006,
+            "eyeBlinkRight": 0.304910272359848,
+            "eyeBlinkAvg": 0.27577417343854904,
+            "earA": 0.23585446013460531,
+            "earB": 0.21838375687204714,
+            "earAvg": 0.22711910850332623,
+            "matrixPresent": true,
+            "matrix": []
+          },
+          "inferenceMs": 17.199999928474426
+        },
+        {
+          "fixtureId": "face_open_obama",
+          "variant": "rotate_-15",
+          "ok": true,
+          "metadata": {
+            "width": 960,
+            "height": 1199
+          },
+          "summary": {
+            "faceCount": 1,
+            "landmarkCount": 478,
+            "blendshapeCount": 52,
+            "eyeBlinkKeys": [
+              "eyeBlinkLeft",
+              "eyeBlinkRight"
+            ],
+            "eyeBlinkLeft": 0.2613169252872467,
+            "eyeBlinkRight": 0.2197994440793991,
+            "eyeBlinkAvg": 0.2405581846833229,
+            "earA": 0.22879086299258752,
+            "earB": 0.21189350069438276,
+            "earAvg": 0.22034218184348514,
+            "matrixPresent": true,
+            "matrix": []
+          },
+          "inferenceMs": 17.100000023841858
+        },
+        {
+          "fixtureId": "face_open_obama",
+          "variant": "rotate_+15",
+          "ok": true,
+          "metadata": {
+            "width": 960,
+            "height": 1199
+          },
+          "summary": {
+            "faceCount": 1,
+            "landmarkCount": 478,
+            "blendshapeCount": 52,
+            "eyeBlinkKeys": [
+              "eyeBlinkLeft",
+              "eyeBlinkRight"
+            ],
+            "eyeBlinkLeft": 0.22178541123867035,
+            "eyeBlinkRight": 0.24969589710235596,
+            "eyeBlinkAvg": 0.23574065417051315,
+            "earA": 0.2137427049708508,
+            "earB": 0.23279610650718394,
+            "earAvg": 0.22326940573901738,
+            "matrixPresent": true,
+            "matrix": []
+          },
+          "inferenceMs": 16.899999976158142
+        },
+        {
+          "fixtureId": "face_open_obama",
+          "variant": "rotate_+30",
+          "ok": true,
+          "metadata": {
+            "width": 960,
+            "height": 1199
+          },
+          "summary": {
+            "faceCount": 1,
+            "landmarkCount": 478,
+            "blendshapeCount": 52,
+            "eyeBlinkKeys": [
+              "eyeBlinkLeft",
+              "eyeBlinkRight"
+            ],
+            "eyeBlinkLeft": 0.245647594332695,
+            "eyeBlinkRight": 0.24111008644104004,
+            "eyeBlinkAvg": 0.24337884038686752,
+            "earA": 0.23351559809428712,
+            "earB": 0.2387324203718891,
+            "earAvg": 0.23612400923308813,
+            "matrixPresent": true,
+            "matrix": []
+          },
+          "inferenceMs": 17.700000047683716
+        },
+        {
+          "fixtureId": "face_open_obama",
+          "variant": "dark_brightness_0.45",
+          "ok": true,
+          "metadata": {
+            "width": 960,
+            "height": 1199
+          },
+          "summary": {
+            "faceCount": 1,
+            "landmarkCount": 478,
+            "blendshapeCount": 52,
+            "eyeBlinkKeys": [
+              "eyeBlinkLeft",
+              "eyeBlinkRight"
+            ],
+            "eyeBlinkLeft": 0.2456825077533722,
+            "eyeBlinkRight": 0.31204167008399963,
+            "eyeBlinkAvg": 0.2788620889186859,
+            "earA": 0.21491564448439823,
+            "earB": 0.21483056998127495,
+            "earAvg": 0.2148731072328366,
+            "matrixPresent": true,
+            "matrix": []
+          },
+          "inferenceMs": 17.200000047683716
+        },
+        {
+          "fixtureId": "face_open_obama",
+          "variant": "bright_brightness_1.4",
+          "ok": true,
+          "metadata": {
+            "width": 960,
+            "height": 1199
+          },
+          "summary": {
+            "faceCount": 1,
+            "landmarkCount": 478,
+            "blendshapeCount": 52,
+            "eyeBlinkKeys": [
+              "eyeBlinkLeft",
+              "eyeBlinkRight"
+            ],
+            "eyeBlinkLeft": 0.25528454780578613,
+            "eyeBlinkRight": 0.34622830152511597,
+            "eyeBlinkAvg": 0.30075642466545105,
+            "earA": 0.20397801659428924,
+            "earB": 0.199715983130066,
+            "earAvg": 0.20184699986217763,
+            "matrixPresent": true,
+            "matrix": []
+          },
+          "inferenceMs": 20.100000023841858
+        },
+        {
+          "fixtureId": "face_open_obama",
+          "variant": "blur_2px",
+          "ok": true,
+          "metadata": {
+            "width": 960,
+            "height": 1199
+          },
+          "summary": {
+            "faceCount": 1,
+            "landmarkCount": 478,
+            "blendshapeCount": 52,
+            "eyeBlinkKeys": [
+              "eyeBlinkLeft",
+              "eyeBlinkRight"
+            ],
+            "eyeBlinkLeft": 0.3030410706996918,
+            "eyeBlinkRight": 0.3592008948326111,
+            "eyeBlinkAvg": 0.33112098276615143,
+            "earA": 0.16853058813935998,
+            "earB": 0.20903228784356076,
+            "earAvg": 0.18878143799146035,
+            "matrixPresent": true,
+            "matrix": []
+          },
+          "inferenceMs": 22.899999976158142
+        },
+        {
+          "fixtureId": "face_glasses_rbg",
+          "variant": "baseline",
+          "ok": true,
+          "metadata": {
+            "width": 960,
+            "height": 1200
+          },
+          "summary": {
+            "faceCount": 1,
+            "landmarkCount": 478,
+            "blendshapeCount": 52,
+            "eyeBlinkKeys": [
+              "eyeBlinkLeft",
+              "eyeBlinkRight"
+            ],
+            "eyeBlinkLeft": 0.11267250031232834,
+            "eyeBlinkRight": 0.08214787393808365,
+            "eyeBlinkAvg": 0.097410187125206,
+            "earA": 0.3328013625513899,
+            "earB": 0.3302292528197911,
+            "earAvg": 0.3315153076855905,
+            "matrixPresent": true,
+            "matrix": []
+          },
+          "inferenceMs": 17.700000047683716
+        },
+        {
+          "fixtureId": "face_glasses_rbg",
+          "variant": "zoom_face",
+          "ok": true,
+          "metadata": {
+            "width": 960,
+            "height": 1200
+          },
+          "summary": {
+            "faceCount": 1,
+            "landmarkCount": 478,
+            "blendshapeCount": 52,
+            "eyeBlinkKeys": [
+              "eyeBlinkLeft",
+              "eyeBlinkRight"
+            ],
+            "eyeBlinkLeft": 0.06118025630712509,
+            "eyeBlinkRight": 0.044368717819452286,
+            "eyeBlinkAvg": 0.05277448706328869,
+            "earA": 0.3435371634939319,
+            "earB": 0.3505054896864678,
+            "earAvg": 0.3470213265901998,
+            "matrixPresent": true,
+            "matrix": []
+          },
+          "inferenceMs": 16
+        },
+        {
+          "fixtureId": "face_glasses_rbg",
+          "variant": "dark_brightness_0.5",
+          "ok": true,
+          "metadata": {
+            "width": 960,
+            "height": 1200
+          },
+          "summary": {
+            "faceCount": 1,
+            "landmarkCount": 478,
+            "blendshapeCount": 52,
+            "eyeBlinkKeys": [
+              "eyeBlinkLeft",
+              "eyeBlinkRight"
+            ],
+            "eyeBlinkLeft": 0.07570866495370865,
+            "eyeBlinkRight": 0.04759616777300835,
+            "eyeBlinkAvg": 0.0616524163633585,
+            "earA": 0.34203619339130825,
+            "earB": 0.34259337194630074,
+            "earAvg": 0.3423147826688045,
+            "matrixPresent": true,
+            "matrix": []
+          },
+          "inferenceMs": 16.200000047683716
+        },
+        {
+          "fixtureId": "face_glasses_rbg",
+          "variant": "rotate_+15",
+          "ok": true,
+          "metadata": {
+            "width": 960,
+            "height": 1200
+          },
+          "summary": {
+            "faceCount": 1,
+            "landmarkCount": 478,
+            "blendshapeCount": 52,
+            "eyeBlinkKeys": [
+              "eyeBlinkLeft",
+              "eyeBlinkRight"
+            ],
+            "eyeBlinkLeft": 0.11019480973482132,
+            "eyeBlinkRight": 0.0906221866607666,
+            "eyeBlinkAvg": 0.10040849819779396,
+            "earA": 0.33290936812992356,
+            "earB": 0.32849931436510815,
+            "earAvg": 0.33070434124751585,
+            "matrixPresent": true,
+            "matrix": []
+          },
+          "inferenceMs": 16
+        },
+        {
+          "fixtureId": "face_glasses_hawking",
+          "variant": "baseline",
+          "ok": true,
+          "metadata": {
+            "width": 250,
+            "height": 359
+          },
+          "summary": {
+            "faceCount": 1,
+            "landmarkCount": 478,
+            "blendshapeCount": 52,
+            "eyeBlinkKeys": [
+              "eyeBlinkLeft",
+              "eyeBlinkRight"
+            ],
+            "eyeBlinkLeft": 0.09835946559906006,
+            "eyeBlinkRight": 0.12113841623067856,
+            "eyeBlinkAvg": 0.10974894091486931,
+            "earA": 0.2551647765718274,
+            "earB": 0.3454987238550161,
+            "earAvg": 0.30033175021342173,
+            "matrixPresent": true,
+            "matrix": []
+          },
+          "inferenceMs": 15.100000023841858
+        },
+        {
+          "fixtureId": "face_closed_wellcome",
+          "variant": "baseline",
+          "ok": true,
+          "metadata": {
+            "width": 960,
+            "height": 1256
+          },
+          "summary": {
+            "faceCount": 1,
+            "landmarkCount": 478,
+            "blendshapeCount": 52,
+            "eyeBlinkKeys": [
+              "eyeBlinkLeft",
+              "eyeBlinkRight"
+            ],
+            "eyeBlinkLeft": 0.7157273888587952,
+            "eyeBlinkRight": 0.6564841866493225,
+            "eyeBlinkAvg": 0.6861057877540588,
+            "earA": 0.05178396374490559,
+            "earB": 0.03889023915364469,
+            "earAvg": 0.045337101449275136,
+            "matrixPresent": true,
+            "matrix": []
+          },
+          "inferenceMs": 16.600000023841858
+        },
+        {
+          "fixtureId": "face_closed_wellcome",
+          "variant": "dark_brightness_0.6",
+          "ok": true,
+          "metadata": {
+            "width": 960,
+            "height": 1256
+          },
+          "summary": {
+            "faceCount": 1,
+            "landmarkCount": 478,
+            "blendshapeCount": 52,
+            "eyeBlinkKeys": [
+              "eyeBlinkLeft",
+              "eyeBlinkRight"
+            ],
+            "eyeBlinkLeft": 0.685585081577301,
+            "eyeBlinkRight": 0.6791535019874573,
+            "eyeBlinkAvg": 0.6823692917823792,
+            "earA": 0.04855351984849157,
+            "earB": 0.04090254538641293,
+            "earAvg": 0.04472803261745225,
+            "matrixPresent": true,
+            "matrix": []
+          },
+          "inferenceMs": 16.199999928474426
+        },
+        {
+          "fixtureId": "face_closed_wellcome",
+          "variant": "rotate_-15",
+          "ok": true,
+          "metadata": {
+            "width": 960,
+            "height": 1256
+          },
+          "summary": {
+            "faceCount": 1,
+            "landmarkCount": 478,
+            "blendshapeCount": 52,
+            "eyeBlinkKeys": [
+              "eyeBlinkLeft",
+              "eyeBlinkRight"
+            ],
+            "eyeBlinkLeft": 0.7146278619766235,
+            "eyeBlinkRight": 0.6563767790794373,
+            "eyeBlinkAvg": 0.6855023205280304,
+            "earA": 0.04835430885956123,
+            "earB": 0.032739632047262865,
+            "earAvg": 0.040546970453412046,
+            "matrixPresent": true,
+            "matrix": []
+          },
+          "inferenceMs": 15.799999952316284
+        },
+        {
+          "fixtureId": "face_closed_caroline",
+          "variant": "baseline",
+          "ok": true,
+          "metadata": {
+            "width": 960,
+            "height": 640
+          },
+          "summary": {
+            "faceCount": 1,
+            "landmarkCount": 478,
+            "blendshapeCount": 52,
+            "eyeBlinkKeys": [
+              "eyeBlinkLeft",
+              "eyeBlinkRight"
+            ],
+            "eyeBlinkLeft": 0.46494340896606445,
+            "eyeBlinkRight": 0.3720833659172058,
+            "eyeBlinkAvg": 0.41851338744163513,
+            "earA": 0.20134310270450653,
+            "earB": 0.057329346612124,
+            "earAvg": 0.12933622465831526,
+            "matrixPresent": true,
+            "matrix": []
+          },
+          "inferenceMs": 15.899999976158142
+        },
+        {
+          "fixtureId": "face_closed_caroline",
+          "variant": "zoom_face",
+          "ok": true,
+          "metadata": {
+            "width": 960,
+            "height": 640
+          },
+          "summary": {
+            "faceCount": 1,
+            "landmarkCount": 478,
+            "blendshapeCount": 52,
+            "eyeBlinkKeys": [
+              "eyeBlinkLeft",
+              "eyeBlinkRight"
+            ],
+            "eyeBlinkLeft": 0.3313986659049988,
+            "eyeBlinkRight": 0.4167621433734894,
+            "eyeBlinkAvg": 0.3740804046392441,
+            "earA": 0.24274658612014244,
+            "earB": 0.16456722303480742,
+            "earAvg": 0.20365690457747493,
+            "matrixPresent": true,
+            "matrix": []
+          },
+          "inferenceMs": 15.700000047683716
+        },
+        {
+          "fixtureId": "face_closed_dsc",
+          "variant": "baseline",
+          "ok": true,
+          "metadata": {
+            "width": 960,
+            "height": 643
+          },
+          "summary": {
+            "faceCount": 1,
+            "landmarkCount": 478,
+            "blendshapeCount": 52,
+            "eyeBlinkKeys": [
+              "eyeBlinkLeft",
+              "eyeBlinkRight"
+            ],
+            "eyeBlinkLeft": 0.5542869567871094,
+            "eyeBlinkRight": 0.3515285849571228,
+            "eyeBlinkAvg": 0.4529077708721161,
+            "earA": 0.24398588821261236,
+            "earB": 0.2611236091483516,
+            "earAvg": 0.252554748680482,
+            "matrixPresent": true,
+            "matrix": []
+          },
+          "inferenceMs": 16.600000023841858
+        },
+        {
+          "fixtureId": "neg_coffee",
+          "variant": "baseline",
+          "ok": true,
+          "metadata": {
+            "width": 960,
+            "height": 708
+          },
+          "summary": {
+            "faceCount": 0,
+            "landmarkCount": 0,
+            "blendshapeCount": 0,
+            "eyeBlinkKeys": [],
+            "eyeBlinkLeft": null,
+            "eyeBlinkRight": null,
+            "eyeBlinkAvg": null,
+            "earA": null,
+            "earB": null,
+            "earAvg": null,
+            "matrixPresent": false,
+            "matrix": null
+          },
+          "inferenceMs": 4.399999976158142
+        },
+        {
+          "fixtureId": "neg_book",
+          "variant": "baseline",
+          "ok": true,
+          "metadata": {
+            "width": 960,
+            "height": 639
+          },
+          "summary": {
+            "faceCount": 0,
+            "landmarkCount": 0,
+            "blendshapeCount": 0,
+            "eyeBlinkKeys": [],
+            "eyeBlinkLeft": null,
+            "eyeBlinkRight": null,
+            "eyeBlinkAvg": null,
+            "earA": null,
+            "earB": null,
+            "earAvg": null,
+            "matrixPresent": false,
+            "matrix": null
+          },
+          "inferenceMs": 4.100000023841858
+        },
+        {
+          "fixtureId": "neg_cat",
+          "variant": "baseline",
+          "ok": true,
+          "metadata": {
+            "width": 903,
+            "height": 751
+          },
+          "summary": {
+            "faceCount": 0,
+            "landmarkCount": 0,
+            "blendshapeCount": 0,
+            "eyeBlinkKeys": [],
+            "eyeBlinkLeft": null,
+            "eyeBlinkRight": null,
+            "eyeBlinkAvg": null,
+            "earA": null,
+            "earB": null,
+            "earAvg": null,
+            "matrixPresent": false,
+            "matrix": null
+          },
+          "inferenceMs": 13.300000071525574
+        }
+      ]
+    },
+    "worker_gpu_subset": {
+      "run": {
+        "createdAt": "2026-12-24T23:00:26.097Z",
+        "mode": "worker",
+        "delegate": "GPU",
+        "runningMode": "IMAGE",
+        "initMs": 182.69999992847443,
+        "fixtureCount": 4
+      },
+      "results": [
+        {
+          "fixtureId": "face_open_obama",
+          "variant": "baseline",
+          "ok": true,
+          "metadata": {
+            "width": 960,
+            "height": 1199
+          },
+          "summary": {
+            "faceCount": 1,
+            "landmarkCount": 478,
+            "blendshapeCount": 52,
+            "eyeBlinkKeys": [
+              "eyeBlinkLeft",
+              "eyeBlinkRight"
+            ],
+            "eyeBlinkLeft": 0.28884050250053406,
+            "eyeBlinkRight": 0.2975018620491028,
+            "eyeBlinkAvg": 0.2931711822748184,
+            "earA": 0.20637770735659894,
+            "earB": 0.20103918942234728,
+            "earAvg": 0.2037084483894731,
+            "matrixPresent": true,
+            "matrix": []
+          },
+          "inferenceMs": 1159.3999999761581
+        },
+        {
+          "fixtureId": "face_glasses_rbg",
+          "variant": "baseline",
+          "ok": true,
+          "metadata": {
+            "width": 960,
+            "height": 1200
+          },
+          "summary": {
+            "faceCount": 1,
+            "landmarkCount": 478,
+            "blendshapeCount": 52,
+            "eyeBlinkKeys": [
+              "eyeBlinkLeft",
+              "eyeBlinkRight"
+            ],
+            "eyeBlinkLeft": 0.07779355347156525,
+            "eyeBlinkRight": 0.06127609312534332,
+            "eyeBlinkAvg": 0.06953482329845428,
+            "earA": 0.3401150129270093,
+            "earB": 0.33836092593688216,
+            "earAvg": 0.33923796943194573,
+            "matrixPresent": true,
+            "matrix": []
+          },
+          "inferenceMs": 78.39999997615814
+        },
+        {
+          "fixtureId": "face_closed_wellcome",
+          "variant": "baseline",
+          "ok": true,
+          "metadata": {
+            "width": 960,
+            "height": 1256
+          },
+          "summary": {
+            "faceCount": 1,
+            "landmarkCount": 478,
+            "blendshapeCount": 52,
+            "eyeBlinkKeys": [
+              "eyeBlinkLeft",
+              "eyeBlinkRight"
+            ],
+            "eyeBlinkLeft": 0.7284258604049683,
+            "eyeBlinkRight": 0.6779724359512329,
+            "eyeBlinkAvg": 0.7031991481781006,
+            "earA": 0.03854246732190408,
+            "earB": 0.02947722311736486,
+            "earAvg": 0.03400984521963447,
+            "matrixPresent": true,
+            "matrix": []
+          },
+          "inferenceMs": 79.29999995231628
+        },
+        {
+          "fixtureId": "neg_coffee",
+          "variant": "baseline",
+          "ok": true,
+          "metadata": {
+            "width": 960,
+            "height": 708
+          },
+          "summary": {
+            "faceCount": 0,
+            "landmarkCount": 0,
+            "blendshapeCount": 0,
+            "eyeBlinkKeys": [],
+            "eyeBlinkLeft": null,
+            "eyeBlinkRight": null,
+            "eyeBlinkAvg": null,
+            "earA": null,
+            "earB": null,
+            "earAvg": null,
+            "matrixPresent": false,
+            "matrix": null
+          },
+          "inferenceMs": 19.700000047683716
+        }
+      ]
+    },
+    "main_cpu_subset": {
+      "run": {
+        "createdAt": "2026-12-24T23:00:26.475Z",
+        "mode": "main",
+        "delegate": "CPU",
+        "runningMode": "IMAGE",
+        "initMs": 168.89999997615814,
+        "fixtureCount": 4
+      },
+      "results": [
+        {
+          "fixtureId": "face_open_obama",
+          "variant": "baseline",
+          "ok": true,
+          "metadata": {
+            "width": 960,
+            "height": 1199
+          },
+          "summary": {
+            "faceCount": 1,
+            "landmarkCount": 478,
+            "blendshapeCount": 52,
+            "eyeBlinkKeys": [
+              "eyeBlinkLeft",
+              "eyeBlinkRight"
+            ],
+            "eyeBlinkLeft": 0.25510042905807495,
+            "eyeBlinkRight": 0.3180914521217346,
+            "eyeBlinkAvg": 0.2865959405899048,
+            "earA": 0.21658328933579396,
+            "earB": 0.206984652058175,
+            "earAvg": 0.21178397069698449,
+            "matrixPresent": true,
+            "matrix": []
+          },
+          "inferenceMs": 98.10000002384186
+        },
+        {
+          "fixtureId": "face_glasses_rbg",
+          "variant": "baseline",
+          "ok": true,
+          "metadata": {
+            "width": 960,
+            "height": 1200
+          },
+          "summary": {
+            "faceCount": 1,
+            "landmarkCount": 478,
+            "blendshapeCount": 52,
+            "eyeBlinkKeys": [
+              "eyeBlinkLeft",
+              "eyeBlinkRight"
+            ],
+            "eyeBlinkLeft": 0.11267250031232834,
+            "eyeBlinkRight": 0.08214787393808365,
+            "eyeBlinkAvg": 0.097410187125206,
+            "earA": 0.3328013625513899,
+            "earB": 0.3302292528197911,
+            "earAvg": 0.3315153076855905,
+            "matrixPresent": true,
+            "matrix": []
+          },
+          "inferenceMs": 19.799999952316284
+        },
+        {
+          "fixtureId": "face_closed_wellcome",
+          "variant": "baseline",
+          "ok": true,
+          "metadata": {
+            "width": 960,
+            "height": 1256
+          },
+          "summary": {
+            "faceCount": 1,
+            "landmarkCount": 478,
+            "blendshapeCount": 52,
+            "eyeBlinkKeys": [
+              "eyeBlinkLeft",
+              "eyeBlinkRight"
+            ],
+            "eyeBlinkLeft": 0.7157273888587952,
+            "eyeBlinkRight": 0.6564841866493225,
+            "eyeBlinkAvg": 0.6861057877540588,
+            "earA": 0.05178396374490559,
+            "earB": 0.03889023915364469,
+            "earAvg": 0.045337101449275136,
+            "matrixPresent": true,
+            "matrix": []
+          },
+          "inferenceMs": 18.5
+        },
+        {
+          "fixtureId": "neg_coffee",
+          "variant": "baseline",
+          "ok": true,
+          "metadata": {
+            "width": 960,
+            "height": 708
+          },
+          "summary": {
+            "faceCount": 0,
+            "landmarkCount": 0,
+            "blendshapeCount": 0,
+            "eyeBlinkKeys": [],
+            "eyeBlinkLeft": null,
+            "eyeBlinkRight": null,
+            "eyeBlinkAvg": null,
+            "earA": null,
+            "earB": null,
+            "earAvg": null,
+            "matrixPresent": false,
+            "matrix": null
+          },
+          "inferenceMs": 5.399999976158142
+        }
+      ]
+    }
+  },
+  "temporal": {
+    "config": {
+      "closedThreshold": 0.55,
+      "openThreshold": 0.4,
+      "closureDurationMs": 800,
+      "releaseDurationMs": 150,
+      "maxGapMs": 300,
+      "smoothingWindow": 3
+    },
+    "configNote": "Experimental prototype thresholds only; not product defaults or scientific claims.",
+    "videoModeFixtureSequences": {
+      "short_closed_100ms": {
+        "run": {
+          "createdAt": "2026-12-24T23:00:27.477Z",
+          "mode": "worker",
+          "delegate": "CPU",
+          "runningMode": "VIDEO",
+          "initMs": 126,
+          "openFixture": "face_open_obama",
+          "closedFixture": "face_closed_wellcome",
+          "durationMs": 2400,
+          "intervalMs": 50,
+          "closedStartMs": 700,
+          "closedEndMs": 800
+        },
+        "timeline": [
+          {
+            "timestampMs": 0,
+            "frameType": "open_fixture",
+            "ok": true,
+            "faceCount": 1,
+            "eyeBlinkLeft": 0.25510042905807495,
+            "eyeBlinkRight": 0.3180914521217346,
+            "eyeBlinkAvg": 0.2865959405899048,
+            "earAvg": 0.21178397069698449,
+            "inferenceMs": 43.3,
+            "error": null
+          },
+          {
+            "timestampMs": 50,
+            "frameType": "open_fixture",
+            "ok": true,
+            "faceCount": 1,
+            "eyeBlinkLeft": 0.25192180275917053,
+            "eyeBlinkRight": 0.31220167875289917,
+            "eyeBlinkAvg": 0.28206174075603485,
+            "earAvg": 0.21442062712690996,
+            "inferenceMs": 22.4,
+            "error": null
+          },
+          {
+            "timestampMs": 100,
+            "frameType": "open_fixture",
+            "ok": true,
+            "faceCount": 1,
+            "eyeBlinkLeft": 0.24429436028003693,
+            "eyeBlinkRight": 0.2894551753997803,
+            "eyeBlinkAvg": 0.2668747678399086,
+            "earAvg": 0.21828963027140444,
+            "inferenceMs": 15.8,
+            "error": null
+          },
+          {
+            "timestampMs": 150,
+            "frameType": "open_fixture",
+            "ok": true,
+            "faceCount": 1,
+            "eyeBlinkLeft": 0.24058252573013306,
+            "eyeBlinkRight": 0.2786298990249634,
+            "eyeBlinkAvg": 0.2596062123775482,
+            "earAvg": 0.22092938458314265,
+            "inferenceMs": 14.5,
+            "error": null
+          },
+          {
+            "timestampMs": 200,
+            "frameType": "open_fixture",
+            "ok": true,
+            "faceCount": 1,
+            "eyeBlinkLeft": 0.24018219113349915,
+            "eyeBlinkRight": 0.27242422103881836,
+            "eyeBlinkAvg": 0.25630320608615875,
+            "earAvg": 0.22294782256877216,
+            "inferenceMs": 14.2,
+            "error": null
+          },
+          {
+            "timestampMs": 250,
+            "frameType": "open_fixture",
+            "ok": true,
+            "faceCount": 1,
+            "eyeBlinkLeft": 0.2394770234823227,
+            "eyeBlinkRight": 0.2685462534427643,
+            "eyeBlinkAvg": 0.2540116384625435,
+            "earAvg": 0.22392592911188758,
+            "inferenceMs": 14.1,
+            "error": null
+          },
+          {
+            "timestampMs": 300,
+            "frameType": "open_fixture",
+            "ok": true,
+            "faceCount": 1,
+            "eyeBlinkLeft": 0.2391071319580078,
+            "eyeBlinkRight": 0.26600560545921326,
+            "eyeBlinkAvg": 0.25255636870861053,
+            "earAvg": 0.22485067888604465,
+            "inferenceMs": 15.3,
+            "error": null
+          },
+          {
+            "timestampMs": 350,
+            "frameType": "open_fixture",
+            "ok": true,
+            "faceCount": 1,
+            "eyeBlinkLeft": 0.23842674493789673,
+            "eyeBlinkRight": 0.26413244009017944,
+            "eyeBlinkAvg": 0.2512795925140381,
+            "earAvg": 0.2253944389866882,
+            "inferenceMs": 15,
+            "error": null
+          },
+          {
+            "timestampMs": 400,
+            "frameType": "open_fixture",
+            "ok": true,
+            "faceCount": 1,
+            "eyeBlinkLeft": 0.2379617989063263,
+            "eyeBlinkRight": 0.2630043029785156,
+            "eyeBlinkAvg": 0.25048305094242096,
+            "earAvg": 0.2257613995519199,
+            "inferenceMs": 15.9,
+            "error": null
+          },
+          {
+            "timestampMs": 450,
+            "frameType": "open_fixture",
+            "ok": true,
+            "faceCount": 1,
+            "eyeBlinkLeft": 0.2375319004058838,
+            "eyeBlinkRight": 0.26223495602607727,
+            "eyeBlinkAvg": 0.24988342821598053,
+            "earAvg": 0.2259979205753484,
+            "inferenceMs": 14.8,
+            "error": null
+          },
+          {
+            "timestampMs": 500,
+            "frameType": "open_fixture",
+            "ok": true,
+            "faceCount": 1,
+            "eyeBlinkLeft": 0.23718878626823425,
+            "eyeBlinkRight": 0.26164916157722473,
+            "eyeBlinkAvg": 0.2494189739227295,
+            "earAvg": 0.22618033261412696,
+            "inferenceMs": 14.5,
+            "error": null
+          },
+          {
+            "timestampMs": 550,
+            "frameType": "open_fixture",
+            "ok": true,
+            "faceCount": 1,
+            "eyeBlinkLeft": 0.23681442439556122,
+            "eyeBlinkRight": 0.2611774802207947,
+            "eyeBlinkAvg": 0.24899595230817795,
+            "earAvg": 0.22637415673051764,
+            "inferenceMs": 14.3,
+            "error": null
+          },
+          {
+            "timestampMs": 600,
+            "frameType": "open_fixture",
+            "ok": true,
+            "faceCount": 1,
+            "eyeBlinkLeft": 0.2365298867225647,
+            "eyeBlinkRight": 0.26081982254981995,
+            "eyeBlinkAvg": 0.24867485463619232,
+            "earAvg": 0.2265129998873211,
+            "inferenceMs": 13.5,
+            "error": null
+          },
+          {
+            "timestampMs": 650,
+            "frameType": "open_fixture",
+            "ok": true,
+            "faceCount": 1,
+            "eyeBlinkLeft": 0.23636312782764435,
+            "eyeBlinkRight": 0.2605522871017456,
+            "eyeBlinkAvg": 0.24845770746469498,
+            "earAvg": 0.22663596893440974,
+            "inferenceMs": 13.9,
+            "error": null
+          },
+          {
+            "timestampMs": 700,
+            "frameType": "closed_fixture",
+            "ok": true,
+            "faceCount": 0,
+            "eyeBlinkLeft": null,
+            "eyeBlinkRight": null,
+            "eyeBlinkAvg": null,
+            "earAvg": null,
+            "inferenceMs": 11,
+            "error": null
+          },
+          {
+            "timestampMs": 750,
+            "frameType": "closed_fixture",
+            "ok": true,
+            "faceCount": 1,
+            "eyeBlinkLeft": 0.7157273888587952,
+            "eyeBlinkRight": 0.6564841866493225,
+            "eyeBlinkAvg": 0.6861057877540588,
+            "earAvg": 0.045337101449275136,
+            "inferenceMs": 16.8,
+            "error": null
+          },
+          {
+            "timestampMs": 800,
+            "frameType": "open_fixture",
+            "ok": true,
+            "faceCount": 0,
+            "eyeBlinkLeft": null,
+            "eyeBlinkRight": null,
+            "eyeBlinkAvg": null,
+            "earAvg": null,
+            "inferenceMs": 11.9,
+            "error": null
+          },
+          {
+            "timestampMs": 850,
+            "frameType": "open_fixture",
+            "ok": true,
+            "faceCount": 1,
+            "eyeBlinkLeft": 0.25510042905807495,
+            "eyeBlinkRight": 0.3180914521217346,
+            "eyeBlinkAvg": 0.2865959405899048,
+            "earAvg": 0.21178397069698449,
+            "inferenceMs": 17.5,
+            "error": null
+          },
+          {
+            "timestampMs": 900,
+            "frameType": "open_fixture",
+            "ok": true,
+            "faceCount": 1,
+            "eyeBlinkLeft": 0.2512687146663666,
+            "eyeBlinkRight": 0.30866503715515137,
+            "eyeBlinkAvg": 0.27996687591075897,
+            "earAvg": 0.2151422041051796,
+            "inferenceMs": 14.6,
+            "error": null
+          },
+          {
+            "timestampMs": 950,
+            "frameType": "open_fixture",
+            "ok": true,
+            "faceCount": 1,
+            "eyeBlinkLeft": 0.2441200315952301,
+            "eyeBlinkRight": 0.2878513038158417,
+            "eyeBlinkAvg": 0.2659856677055359,
+            "earAvg": 0.21861721061061717,
+            "inferenceMs": 14.3,
+            "error": null
+          },
+          {
+            "timestampMs": 1000,
+            "frameType": "open_fixture",
+            "ok": true,
+            "faceCount": 1,
+            "eyeBlinkLeft": 0.2404414862394333,
+            "eyeBlinkRight": 0.27778682112693787,
+            "eyeBlinkAvg": 0.2591141536831856,
+            "earAvg": 0.2210689358564227,
+            "inferenceMs": 14.3,
+            "error": null
+          },
+          {
+            "timestampMs": 1050,
+            "frameType": "open_fixture",
+            "ok": true,
+            "faceCount": 1,
+            "eyeBlinkLeft": 0.24000714719295502,
+            "eyeBlinkRight": 0.2720036804676056,
+            "eyeBlinkAvg": 0.2560054138302803,
+            "earAvg": 0.22298554874192567,
+            "inferenceMs": 13.8,
+            "error": null
+          },
+          {
+            "timestampMs": 1100,
+            "frameType": "open_fixture",
+            "ok": true,
+            "faceCount": 1,
+            "eyeBlinkLeft": 0.23930314183235168,
+            "eyeBlinkRight": 0.2683551013469696,
+            "eyeBlinkAvg": 0.25382912158966064,
+            "earAvg": 0.22391771313573086,
+            "inferenceMs": 13.9,
+            "error": null
+          },
+          {
+            "timestampMs": 1150,
+            "frameType": "open_fixture",
+            "ok": true,
+            "faceCount": 1,
+            "eyeBlinkLeft": 0.23895318806171417,
+            "eyeBlinkRight": 0.2659643590450287,
+            "eyeBlinkAvg": 0.25245877355337143,
+            "earAvg": 0.22480914985443512,
+            "inferenceMs": 14.6,
+            "error": null
+          },
+          {
+            "timestampMs": 1200,
+            "frameType": "open_fixture",
+            "ok": true,
+            "faceCount": 1,
+            "eyeBlinkLeft": 0.23830805718898773,
+            "eyeBlinkRight": 0.2641644775867462,
+            "eyeBlinkAvg": 0.251236267387867,
+            "earAvg": 0.22533634248440562,
+            "inferenceMs": 14.1,
+            "error": null
+          },
+          {
+            "timestampMs": 1250,
+            "frameType": "open_fixture",
+            "ok": true,
+            "faceCount": 1,
+            "eyeBlinkLeft": 0.23785753548145294,
+            "eyeBlinkRight": 0.26307517290115356,
+            "eyeBlinkAvg": 0.25046635419130325,
+            "earAvg": 0.2256941321908195,
+            "inferenceMs": 14,
+            "error": null
+          },
+          {
+            "timestampMs": 1300,
+            "frameType": "open_fixture",
+            "ok": true,
+            "faceCount": 1,
+            "eyeBlinkLeft": 0.2374468296766281,
+            "eyeBlinkRight": 0.26232796907424927,
+            "eyeBlinkAvg": 0.2498873993754387,
+            "earAvg": 0.22592594860505463,
+            "inferenceMs": 14,
+            "error": null
+          },
+          {
+            "timestampMs": 1350,
+            "frameType": "open_fixture",
+            "ok": true,
+            "faceCount": 1,
+            "eyeBlinkLeft": 0.23711228370666504,
+            "eyeBlinkRight": 0.261759489774704,
+            "eyeBlinkAvg": 0.2494358867406845,
+            "earAvg": 0.22610597969000074,
+            "inferenceMs": 13.3,
+            "error": null
+          },
+          {
+            "timestampMs": 1400,
+            "frameType": "open_fixture",
+            "ok": true,
+            "faceCount": 1,
+            "eyeBlinkLeft": 0.2367507666349411,
+            "eyeBlinkRight": 0.26129186153411865,
+            "eyeBlinkAvg": 0.24902131408452988,
+            "earAvg": 0.22629841099176495,
+            "inferenceMs": 14.7,
+            "error": null
+          },
+          {
+            "timestampMs": 1450,
+            "frameType": "open_fixture",
+            "ok": true,
+            "faceCount": 1,
+            "eyeBlinkLeft": 0.2364666908979416,
+            "eyeBlinkRight": 0.26093631982803345,
+            "eyeBlinkAvg": 0.24870150536298752,
+            "earAvg": 0.22643645380930444,
+            "inferenceMs": 14.3,
+            "error": null
+          },
+          {
+            "timestampMs": 1500,
+            "frameType": "open_fixture",
+            "ok": true,
+            "faceCount": 1,
+            "eyeBlinkLeft": 0.2362973839044571,
+            "eyeBlinkRight": 0.2606755197048187,
+            "eyeBlinkAvg": 0.2484864518046379,
+            "earAvg": 0.22655939360902372,
+            "inferenceMs": 14.5,
+            "error": null
+          },
+          {
+            "timestampMs": 1550,
+            "frameType": "open_fixture",
+            "ok": true,
+            "faceCount": 1,
+            "eyeBlinkLeft": 0.23603294789791107,
+            "eyeBlinkRight": 0.2604224979877472,
+            "eyeBlinkAvg": 0.24822772294282913,
+            "earAvg": 0.2266954672174288,
+            "inferenceMs": 16.1,
+            "error": null
+          },
+          {
+            "timestampMs": 1600,
+            "frameType": "open_fixture",
+            "ok": true,
+            "faceCount": 1,
+            "eyeBlinkLeft": 0.23589706420898438,
+            "eyeBlinkRight": 0.26028385758399963,
+            "eyeBlinkAvg": 0.248090460896492,
+            "earAvg": 0.2267537420424771,
+            "inferenceMs": 14.5,
+            "error": null
+          },
+          {
+            "timestampMs": 1650,
+            "frameType": "open_fixture",
+            "ok": true,
+            "faceCount": 1,
+            "eyeBlinkLeft": 0.23567546904087067,
+            "eyeBlinkRight": 0.26012977957725525,
+            "eyeBlinkAvg": 0.24790262430906296,
+            "earAvg": 0.2268106987561307,
+            "inferenceMs": 14.2,
+            "error": null
+          },
+          {
+            "timestampMs": 1700,
+            "frameType": "open_fixture",
+            "ok": true,
+            "faceCount": 1,
+            "eyeBlinkLeft": 0.23552046716213226,
+            "eyeBlinkRight": 0.2599826157093048,
+            "eyeBlinkAvg": 0.24775154143571854,
+            "earAvg": 0.22689107028035926,
+            "inferenceMs": 13.8,
+            "error": null
+          },
+          {
+            "timestampMs": 1750,
+            "frameType": "open_fixture",
+            "ok": true,
+            "faceCount": 1,
+            "eyeBlinkLeft": 0.2352919727563858,
+            "eyeBlinkRight": 0.2597949206829071,
+            "eyeBlinkAvg": 0.24754344671964645,
+            "earAvg": 0.2269495551342861,
+            "inferenceMs": 15.2,
+            "error": null
+          },
+          {
+            "timestampMs": 1800,
+            "frameType": "open_fixture",
+            "ok": true,
+            "faceCount": 1,
+            "eyeBlinkLeft": 0.23513220250606537,
+            "eyeBlinkRight": 0.2596723139286041,
+            "eyeBlinkAvg": 0.24740225821733475,
+            "earAvg": 0.22699687986175304,
+            "inferenceMs": 14.2,
+            "error": null
+          },
+          {
+            "timestampMs": 1850,
+            "frameType": "open_fixture",
+            "ok": true,
+            "faceCount": 1,
+            "eyeBlinkLeft": 0.23491418361663818,
+            "eyeBlinkRight": 0.2595645785331726,
+            "eyeBlinkAvg": 0.2472393810749054,
+            "earAvg": 0.2270425165765821,
+            "inferenceMs": 13.6,
+            "error": null
+          },
+          {
+            "timestampMs": 1900,
+            "frameType": "open_fixture",
+            "ok": true,
+            "faceCount": 1,
+            "eyeBlinkLeft": 0.2346968948841095,
+            "eyeBlinkRight": 0.2594679892063141,
+            "eyeBlinkAvg": 0.2470824420452118,
+            "earAvg": 0.22710926901597614,
+            "inferenceMs": 14.7,
+            "error": null
+          },
+          {
+            "timestampMs": 1950,
+            "frameType": "open_fixture",
+            "ok": true,
+            "faceCount": 1,
+            "eyeBlinkLeft": 0.23447617888450623,
+            "eyeBlinkRight": 0.2593534290790558,
+            "eyeBlinkAvg": 0.246914803981781,
+            "earAvg": 0.22714858718908865,
+            "inferenceMs": 25.7,
+            "error": null
+          },
+          {
+            "timestampMs": 2000,
+            "frameType": "open_fixture",
+            "ok": true,
+            "faceCount": 1,
+            "eyeBlinkLeft": 0.23432497680187225,
+            "eyeBlinkRight": 0.25921618938446045,
+            "eyeBlinkAvg": 0.24677058309316635,
+            "earAvg": 0.22717106217799574,
+            "inferenceMs": 13.8,
+            "error": null
+          },
+          {
+            "timestampMs": 2050,
+            "frameType": "open_fixture",
+            "ok": true,
+            "faceCount": 1,
+            "eyeBlinkLeft": 0.23414039611816406,
+            "eyeBlinkRight": 0.2590807378292084,
+            "eyeBlinkAvg": 0.24661056697368622,
+            "earAvg": 0.22721699956941416,
+            "inferenceMs": 13.2,
+            "error": null
+          },
+          {
+            "timestampMs": 2100,
+            "frameType": "open_fixture",
+            "ok": true,
+            "faceCount": 1,
+            "eyeBlinkLeft": 0.2338666021823883,
+            "eyeBlinkRight": 0.2590208649635315,
+            "eyeBlinkAvg": 0.2464437335729599,
+            "earAvg": 0.22723311511935063,
+            "inferenceMs": 14.2,
+            "error": null
+          },
+          {
+            "timestampMs": 2150,
+            "frameType": "open_fixture",
+            "ok": true,
+            "faceCount": 1,
+            "eyeBlinkLeft": 0.233750581741333,
+            "eyeBlinkRight": 0.2588944733142853,
+            "eyeBlinkAvg": 0.24632252752780914,
+            "earAvg": 0.227284413412084,
+            "inferenceMs": 15.2,
+            "error": null
+          },
+          {
+            "timestampMs": 2200,
+            "frameType": "open_fixture",
+            "ok": true,
+            "faceCount": 1,
+            "eyeBlinkLeft": 0.23357205092906952,
+            "eyeBlinkRight": 0.25879260897636414,
+            "eyeBlinkAvg": 0.24618232995271683,
+            "earAvg": 0.22735428665184,
+            "inferenceMs": 13.9,
+            "error": null
+          },
+          {
+            "timestampMs": 2250,
+            "frameType": "open_fixture",
+            "ok": true,
+            "faceCount": 1,
+            "eyeBlinkLeft": 0.23343847692012787,
+            "eyeBlinkRight": 0.25868555903434753,
+            "eyeBlinkAvg": 0.2460620179772377,
+            "earAvg": 0.22739014415748932,
+            "inferenceMs": 14.8,
+            "error": null
+          },
+          {
+            "timestampMs": 2300,
+            "frameType": "open_fixture",
+            "ok": true,
+            "faceCount": 1,
+            "eyeBlinkLeft": 0.23330307006835938,
+            "eyeBlinkRight": 0.2585896849632263,
+            "eyeBlinkAvg": 0.24594637751579285,
+            "earAvg": 0.22742918299864562,
+            "inferenceMs": 13.4,
+            "error": null
+          },
+          {
+            "timestampMs": 2350,
+            "frameType": "open_fixture",
+            "ok": true,
+            "faceCount": 1,
+            "eyeBlinkLeft": 0.23310543596744537,
+            "eyeBlinkRight": 0.2584924101829529,
+            "eyeBlinkAvg": 0.24579892307519913,
+            "earAvg": 0.2274600483399176,
+            "inferenceMs": 13.2,
+            "error": null
+          },
+          {
+            "timestampMs": 2400,
+            "frameType": "open_fixture",
+            "ok": true,
+            "faceCount": 1,
+            "eyeBlinkLeft": 0.23297198116779327,
+            "eyeBlinkRight": 0.2584041357040405,
+            "eyeBlinkAvg": 0.2456880584359169,
+            "earAvg": 0.22751368687010765,
+            "inferenceMs": 13.8,
+            "error": null
+          }
+        ],
+        "detectorStates": [
+          {
+            "timestampMs": 0,
+            "state": "open",
+            "smoothedScore": 0.2865959405899048
+          },
+          {
+            "timestampMs": 50,
+            "state": "open",
+            "smoothedScore": 0.2843288406729698
+          },
+          {
+            "timestampMs": 100,
+            "state": "open",
+            "smoothedScore": 0.28206174075603485
+          },
+          {
+            "timestampMs": 150,
+            "state": "open",
+            "smoothedScore": 0.2668747678399086
+          },
+          {
+            "timestampMs": 200,
+            "state": "open",
+            "smoothedScore": 0.2596062123775482
+          },
+          {
+            "timestampMs": 250,
+            "state": "open",
+            "smoothedScore": 0.25630320608615875
+          },
+          {
+            "timestampMs": 300,
+            "state": "open",
+            "smoothedScore": 0.2540116384625435
+          },
+          {
+            "timestampMs": 350,
+            "state": "open",
+            "smoothedScore": 0.25255636870861053
+          },
+          {
+            "timestampMs": 400,
+            "state": "open",
+            "smoothedScore": 0.2512795925140381
+          },
+          {
+            "timestampMs": 450,
+            "state": "open",
+            "smoothedScore": 0.25048305094242096
+          },
+          {
+            "timestampMs": 500,
+            "state": "open",
+            "smoothedScore": 0.24988342821598053
+          },
+          {
+            "timestampMs": 550,
+            "state": "open",
+            "smoothedScore": 0.2494189739227295
+          },
+          {
+            "timestampMs": 600,
+            "state": "open",
+            "smoothedScore": 0.24899595230817795
+          },
+          {
+            "timestampMs": 650,
+            "state": "open",
+            "smoothedScore": 0.24867485463619232
+          },
+          {
+            "timestampMs": 700,
+            "state": "suspended",
+            "smoothedScore": null
+          },
+          {
+            "timestampMs": 750,
+            "state": "open",
+            "smoothedScore": 0.24867485463619232
+          },
+          {
+            "timestampMs": 800,
+            "state": "suspended",
+            "smoothedScore": null
+          },
+          {
+            "timestampMs": 850,
+            "state": "open",
+            "smoothedScore": 0.2865959405899048
+          },
+          {
+            "timestampMs": 900,
+            "state": "open",
+            "smoothedScore": 0.2865959405899048
+          },
+          {
+            "timestampMs": 950,
+            "state": "open",
+            "smoothedScore": 0.27996687591075897
+          },
+          {
+            "timestampMs": 1000,
+            "state": "open",
+            "smoothedScore": 0.2659856677055359
+          },
+          {
+            "timestampMs": 1050,
+            "state": "open",
+            "smoothedScore": 0.2591141536831856
+          },
+          {
+            "timestampMs": 1100,
+            "state": "open",
+            "smoothedScore": 0.2560054138302803
+          },
+          {
+            "timestampMs": 1150,
+            "state": "open",
+            "smoothedScore": 0.25382912158966064
+          },
+          {
+            "timestampMs": 1200,
+            "state": "open",
+            "smoothedScore": 0.25245877355337143
+          },
+          {
+            "timestampMs": 1250,
+            "state": "open",
+            "smoothedScore": 0.251236267387867
+          },
+          {
+            "timestampMs": 1300,
+            "state": "open",
+            "smoothedScore": 0.25046635419130325
+          },
+          {
+            "timestampMs": 1350,
+            "state": "open",
+            "smoothedScore": 0.2498873993754387
+          },
+          {
+            "timestampMs": 1400,
+            "state": "open",
+            "smoothedScore": 0.2494358867406845
+          },
+          {
+            "timestampMs": 1450,
+            "state": "open",
+            "smoothedScore": 0.24902131408452988
+          },
+          {
+            "timestampMs": 1500,
+            "state": "open",
+            "smoothedScore": 0.24870150536298752
+          },
+          {
+            "timestampMs": 1550,
+            "state": "open",
+            "smoothedScore": 0.2484864518046379
+          },
+          {
+            "timestampMs": 1600,
+            "state": "open",
+            "smoothedScore": 0.24822772294282913
+          },
+          {
+            "timestampMs": 1650,
+            "state": "open",
+            "smoothedScore": 0.248090460896492
+          },
+          {
+            "timestampMs": 1700,
+            "state": "open",
+            "smoothedScore": 0.24790262430906296
+          },
+          {
+            "timestampMs": 1750,
+            "state": "open",
+            "smoothedScore": 0.24775154143571854
+          },
+          {
+            "timestampMs": 1800,
+            "state": "open",
+            "smoothedScore": 0.24754344671964645
+          },
+          {
+            "timestampMs": 1850,
+            "state": "open",
+            "smoothedScore": 0.24740225821733475
+          },
+          {
+            "timestampMs": 1900,
+            "state": "open",
+            "smoothedScore": 0.2472393810749054
+          },
+          {
+            "timestampMs": 1950,
+            "state": "open",
+            "smoothedScore": 0.2470824420452118
+          },
+          {
+            "timestampMs": 2000,
+            "state": "open",
+            "smoothedScore": 0.246914803981781
+          },
+          {
+            "timestampMs": 2050,
+            "state": "open",
+            "smoothedScore": 0.24677058309316635
+          },
+          {
+            "timestampMs": 2100,
+            "state": "open",
+            "smoothedScore": 0.24661056697368622
+          },
+          {
+            "timestampMs": 2150,
+            "state": "open",
+            "smoothedScore": 0.2464437335729599
+          },
+          {
+            "timestampMs": 2200,
+            "state": "open",
+            "smoothedScore": 0.24632252752780914
+          },
+          {
+            "timestampMs": 2250,
+            "state": "open",
+            "smoothedScore": 0.24618232995271683
+          },
+          {
+            "timestampMs": 2300,
+            "state": "open",
+            "smoothedScore": 0.2460620179772377
+          },
+          {
+            "timestampMs": 2350,
+            "state": "open",
+            "smoothedScore": 0.24594637751579285
+          },
+          {
+            "timestampMs": 2400,
+            "state": "open",
+            "smoothedScore": 0.24579892307519913
+          }
+        ],
+        "events": [],
+        "prolongedEventCount": 0
+      },
+      "sustained_closed_1300ms": {
+        "run": {
+          "createdAt": "2026-12-24T23:00:28.634Z",
+          "mode": "worker",
+          "delegate": "CPU",
+          "runningMode": "VIDEO",
+          "initMs": 138.5,
+          "openFixture": "face_open_obama",
+          "closedFixture": "face_closed_wellcome",
+          "durationMs": 2800,
+          "intervalMs": 50,
+          "closedStartMs": 700,
+          "closedEndMs": 2000
+        },
+        "timeline": [
+          {
+            "timestampMs": 0,
+            "frameType": "open_fixture",
+            "ok": true,
+            "faceCount": 1,
+            "eyeBlinkLeft": 0.25510042905807495,
+            "eyeBlinkRight": 0.3180914521217346,
+            "eyeBlinkAvg": 0.2865959405899048,
+            "earAvg": 0.21178397069698449,
+            "inferenceMs": 42.3,
+            "error": null
+          },
+          {
+            "timestampMs": 50,
+            "frameType": "open_fixture",
+            "ok": true,
+            "faceCount": 1,
+            "eyeBlinkLeft": 0.25192180275917053,
+            "eyeBlinkRight": 0.31220167875289917,
+            "eyeBlinkAvg": 0.28206174075603485,
+            "earAvg": 0.21442062712690996,
+            "inferenceMs": 16.2,
+            "error": null
+          },
+          {
+            "timestampMs": 100,
+            "frameType": "open_fixture",
+            "ok": true,
+            "faceCount": 1,
+            "eyeBlinkLeft": 0.24429436028003693,
+            "eyeBlinkRight": 0.2894551753997803,
+            "eyeBlinkAvg": 0.2668747678399086,
+            "earAvg": 0.21828963027140444,
+            "inferenceMs": 15.2,
+            "error": null
+          },
+          {
+            "timestampMs": 150,
+            "frameType": "open_fixture",
+            "ok": true,
+            "faceCount": 1,
+            "eyeBlinkLeft": 0.24058252573013306,
+            "eyeBlinkRight": 0.2786298990249634,
+            "eyeBlinkAvg": 0.2596062123775482,
+            "earAvg": 0.22092938458314265,
+            "inferenceMs": 14.1,
+            "error": null
+          },
+          {
+            "timestampMs": 200,
+            "frameType": "open_fixture",
+            "ok": true,
+            "faceCount": 1,
+            "eyeBlinkLeft": 0.24018219113349915,
+            "eyeBlinkRight": 0.27242422103881836,
+            "eyeBlinkAvg": 0.25630320608615875,
+            "earAvg": 0.22294782256877216,
+            "inferenceMs": 13.9,
+            "error": null
+          },
+          {
+            "timestampMs": 250,
+            "frameType": "open_fixture",
+            "ok": true,
+            "faceCount": 1,
+            "eyeBlinkLeft": 0.2394770234823227,
+            "eyeBlinkRight": 0.2685462534427643,
+            "eyeBlinkAvg": 0.2540116384625435,
+            "earAvg": 0.22392592911188758,
+            "inferenceMs": 16.4,
+            "error": null
+          },
+          {
+            "timestampMs": 300,
+            "frameType": "open_fixture",
+            "ok": true,
+            "faceCount": 1,
+            "eyeBlinkLeft": 0.2391071319580078,
+            "eyeBlinkRight": 0.26600560545921326,
+            "eyeBlinkAvg": 0.25255636870861053,
+            "earAvg": 0.22485067888604465,
+            "inferenceMs": 13.8,
+            "error": null
+          },
+          {
+            "timestampMs": 350,
+            "frameType": "open_fixture",
+            "ok": true,
+            "faceCount": 1,
+            "eyeBlinkLeft": 0.23842674493789673,
+            "eyeBlinkRight": 0.26413244009017944,
+            "eyeBlinkAvg": 0.2512795925140381,
+            "earAvg": 0.2253944389866882,
+            "inferenceMs": 15.1,
+            "error": null
+          },
+          {
+            "timestampMs": 400,
+            "frameType": "open_fixture",
+            "ok": true,
+            "faceCount": 1,
+            "eyeBlinkLeft": 0.2379617989063263,
+            "eyeBlinkRight": 0.2630043029785156,
+            "eyeBlinkAvg": 0.25048305094242096,
+            "earAvg": 0.2257613995519199,
+            "inferenceMs": 14.9,
+            "error": null
+          },
+          {
+            "timestampMs": 450,
+            "frameType": "open_fixture",
+            "ok": true,
+            "faceCount": 1,
+            "eyeBlinkLeft": 0.2375319004058838,
+            "eyeBlinkRight": 0.26223495602607727,
+            "eyeBlinkAvg": 0.24988342821598053,
+            "earAvg": 0.2259979205753484,
+            "inferenceMs": 13.7,
+            "error": null
+          },
+          {
+            "timestampMs": 500,
+            "frameType": "open_fixture",
+            "ok": true,
+            "faceCount": 1,
+            "eyeBlinkLeft": 0.23718878626823425,
+            "eyeBlinkRight": 0.26164916157722473,
+            "eyeBlinkAvg": 0.2494189739227295,
+            "earAvg": 0.22618033261412696,
+            "inferenceMs": 14,
+            "error": null
+          },
+          {
+            "timestampMs": 550,
+            "frameType": "open_fixture",
+            "ok": true,
+            "faceCount": 1,
+            "eyeBlinkLeft": 0.23681442439556122,
+            "eyeBlinkRight": 0.2611774802207947,
+            "eyeBlinkAvg": 0.24899595230817795,
+            "earAvg": 0.22637415673051764,
+            "inferenceMs": 13.8,
+            "error": null
+          },
+          {
+            "timestampMs": 600,
+            "frameType": "open_fixture",
+            "ok": true,
+            "faceCount": 1,
+            "eyeBlinkLeft": 0.2365298867225647,
+            "eyeBlinkRight": 0.26081982254981995,
+            "eyeBlinkAvg": 0.24867485463619232,
+            "earAvg": 0.2265129998873211,
+            "inferenceMs": 14.6,
+            "error": null
+          },
+          {
+            "timestampMs": 650,
+            "frameType": "open_fixture",
+            "ok": true,
+            "faceCount": 1,
+            "eyeBlinkLeft": 0.23636312782764435,
+            "eyeBlinkRight": 0.2605522871017456,
+            "eyeBlinkAvg": 0.24845770746469498,
+            "earAvg": 0.22663596893440974,
+            "inferenceMs": 13.3,
+            "error": null
+          },
+          {
+            "timestampMs": 700,
+            "frameType": "closed_fixture",
+            "ok": true,
+            "faceCount": 0,
+            "eyeBlinkLeft": null,
+            "eyeBlinkRight": null,
+            "eyeBlinkAvg": null,
+            "earAvg": null,
+            "inferenceMs": 11.1,
+            "error": null
+          },
+          {
+            "timestampMs": 750,
+            "frameType": "closed_fixture",
+            "ok": true,
+            "faceCount": 1,
+            "eyeBlinkLeft": 0.7157273888587952,
+            "eyeBlinkRight": 0.6564841866493225,
+            "eyeBlinkAvg": 0.6861057877540588,
+            "earAvg": 0.045337101449275136,
+            "inferenceMs": 16.9,
+            "error": null
+          },
+          {
+            "timestampMs": 800,
+            "frameType": "closed_fixture",
+            "ok": true,
+            "faceCount": 1,
+            "eyeBlinkLeft": 0.7321012616157532,
+            "eyeBlinkRight": 0.6910598874092102,
+            "eyeBlinkAvg": 0.7115805745124817,
+            "earAvg": 0.029294896598028884,
+            "inferenceMs": 13.9,
+            "error": null
+          },
+          {
+            "timestampMs": 850,
+            "frameType": "closed_fixture",
+            "ok": true,
+            "faceCount": 1,
+            "eyeBlinkLeft": 0.7314475774765015,
+            "eyeBlinkRight": 0.6889845728874207,
+            "eyeBlinkAvg": 0.7102160751819611,
+            "earAvg": 0.02389517263946928,
+            "inferenceMs": 13.2,
+            "error": null
+          },
+          {
+            "timestampMs": 900,
+            "frameType": "closed_fixture",
+            "ok": true,
+            "faceCount": 1,
+            "eyeBlinkLeft": 0.7344510555267334,
+            "eyeBlinkRight": 0.6887156963348389,
+            "eyeBlinkAvg": 0.7115833759307861,
+            "earAvg": 0.021853922573033306,
+            "inferenceMs": 13.1,
+            "error": null
+          },
+          {
+            "timestampMs": 950,
+            "frameType": "closed_fixture",
+            "ok": true,
+            "faceCount": 1,
+            "eyeBlinkLeft": 0.7349889874458313,
+            "eyeBlinkRight": 0.6891763210296631,
+            "eyeBlinkAvg": 0.7120826542377472,
+            "earAvg": 0.02084696257590714,
+            "inferenceMs": 14.3,
+            "error": null
+          },
+          {
+            "timestampMs": 1000,
+            "frameType": "closed_fixture",
+            "ok": true,
+            "faceCount": 1,
+            "eyeBlinkLeft": 0.7373448014259338,
+            "eyeBlinkRight": 0.6881624460220337,
+            "eyeBlinkAvg": 0.7127536237239838,
+            "earAvg": 0.020777597308065436,
+            "inferenceMs": 14.1,
+            "error": null
+          },
+          {
+            "timestampMs": 1050,
+            "frameType": "closed_fixture",
+            "ok": true,
+            "faceCount": 1,
+            "eyeBlinkLeft": 0.7380963563919067,
+            "eyeBlinkRight": 0.687973141670227,
+            "eyeBlinkAvg": 0.7130347490310669,
+            "earAvg": 0.020634260100130482,
+            "inferenceMs": 13.7,
+            "error": null
+          },
+          {
+            "timestampMs": 1100,
+            "frameType": "closed_fixture",
+            "ok": true,
+            "faceCount": 1,
+            "eyeBlinkLeft": 0.7390052676200867,
+            "eyeBlinkRight": 0.6873519420623779,
+            "eyeBlinkAvg": 0.7131786048412323,
+            "earAvg": 0.020757379494155292,
+            "inferenceMs": 15.2,
+            "error": null
+          },
+          {
+            "timestampMs": 1150,
+            "frameType": "closed_fixture",
+            "ok": true,
+            "faceCount": 1,
+            "eyeBlinkLeft": 0.7393653392791748,
+            "eyeBlinkRight": 0.6868504285812378,
+            "eyeBlinkAvg": 0.7131078839302063,
+            "earAvg": 0.020942843010425052,
+            "inferenceMs": 13.8,
+            "error": null
+          },
+          {
+            "timestampMs": 1200,
+            "frameType": "closed_fixture",
+            "ok": true,
+            "faceCount": 1,
+            "eyeBlinkLeft": 0.7394834756851196,
+            "eyeBlinkRight": 0.6861591935157776,
+            "eyeBlinkAvg": 0.7128213346004486,
+            "earAvg": 0.021151245811809542,
+            "inferenceMs": 13.1,
+            "error": null
+          },
+          {
+            "timestampMs": 1250,
+            "frameType": "closed_fixture",
+            "ok": true,
+            "faceCount": 1,
+            "eyeBlinkLeft": 0.7397311925888062,
+            "eyeBlinkRight": 0.6859058141708374,
+            "eyeBlinkAvg": 0.7128185033798218,
+            "earAvg": 0.021219729381672055,
+            "inferenceMs": 13.3,
+            "error": null
+          },
+          {
+            "timestampMs": 1300,
+            "frameType": "closed_fixture",
+            "ok": true,
+            "faceCount": 1,
+            "eyeBlinkLeft": 0.7399135828018188,
+            "eyeBlinkRight": 0.6857373714447021,
+            "eyeBlinkAvg": 0.7128254771232605,
+            "earAvg": 0.021288656754320984,
+            "inferenceMs": 14.9,
+            "error": null
+          },
+          {
+            "timestampMs": 1350,
+            "frameType": "closed_fixture",
+            "ok": true,
+            "faceCount": 1,
+            "eyeBlinkLeft": 0.7399660348892212,
+            "eyeBlinkRight": 0.6855051517486572,
+            "eyeBlinkAvg": 0.7127355933189392,
+            "earAvg": 0.021354453939225602,
+            "inferenceMs": 15.5,
+            "error": null
+          },
+          {
+            "timestampMs": 1400,
+            "frameType": "closed_fixture",
+            "ok": true,
+            "faceCount": 1,
+            "eyeBlinkLeft": 0.740118145942688,
+            "eyeBlinkRight": 0.6854073405265808,
+            "eyeBlinkAvg": 0.7127627432346344,
+            "earAvg": 0.021410616536996538,
+            "inferenceMs": 19.1,
+            "error": null
+          },
+          {
+            "timestampMs": 1450,
+            "frameType": "closed_fixture",
+            "ok": true,
+            "faceCount": 1,
+            "eyeBlinkLeft": 0.7401903867721558,
+            "eyeBlinkRight": 0.685379147529602,
+            "eyeBlinkAvg": 0.7127847671508789,
+            "earAvg": 0.021450874841524793,
+            "inferenceMs": 15.5,
+            "error": null
+          },
+          {
+            "timestampMs": 1500,
+            "frameType": "closed_fixture",
+            "ok": true,
+            "faceCount": 1,
+            "eyeBlinkLeft": 0.7402716875076294,
+            "eyeBlinkRight": 0.6854113936424255,
+            "eyeBlinkAvg": 0.7128415405750275,
+            "earAvg": 0.02146918285952553,
+            "inferenceMs": 16.1,
+            "error": null
+          },
+          {
+            "timestampMs": 1550,
+            "frameType": "closed_fixture",
+            "ok": true,
+            "faceCount": 1,
+            "eyeBlinkLeft": 0.740445613861084,
+            "eyeBlinkRight": 0.6853910684585571,
+            "eyeBlinkAvg": 0.7129183411598206,
+            "earAvg": 0.021490208154950313,
+            "inferenceMs": 16.2,
+            "error": null
+          },
+          {
+            "timestampMs": 1600,
+            "frameType": "closed_fixture",
+            "ok": true,
+            "faceCount": 1,
+            "eyeBlinkLeft": 0.7404674291610718,
+            "eyeBlinkRight": 0.6852986216545105,
+            "eyeBlinkAvg": 0.7128830254077911,
+            "earAvg": 0.021543012525602617,
+            "inferenceMs": 14.7,
+            "error": null
+          },
+          {
+            "timestampMs": 1650,
+            "frameType": "closed_fixture",
+            "ok": true,
+            "faceCount": 1,
+            "eyeBlinkLeft": 0.7404748201370239,
+            "eyeBlinkRight": 0.6851886510848999,
+            "eyeBlinkAvg": 0.7128317356109619,
+            "earAvg": 0.021615346330391957,
+            "inferenceMs": 14.7,
+            "error": null
+          },
+          {
+            "timestampMs": 1700,
+            "frameType": "closed_fixture",
+            "ok": true,
+            "faceCount": 1,
+            "eyeBlinkLeft": 0.7405158281326294,
+            "eyeBlinkRight": 0.6851456761360168,
+            "eyeBlinkAvg": 0.7128307521343231,
+            "earAvg": 0.021646133848424523,
+            "inferenceMs": 16.8,
+            "error": null
+          },
+          {
+            "timestampMs": 1750,
+            "frameType": "closed_fixture",
+            "ok": true,
+            "faceCount": 1,
+            "eyeBlinkLeft": 0.7405445575714111,
+            "eyeBlinkRight": 0.6851376295089722,
+            "eyeBlinkAvg": 0.7128410935401917,
+            "earAvg": 0.021674621682721613,
+            "inferenceMs": 15.7,
+            "error": null
+          },
+          {
+            "timestampMs": 1800,
+            "frameType": "closed_fixture",
+            "ok": true,
+            "faceCount": 1,
+            "eyeBlinkLeft": 0.740606427192688,
+            "eyeBlinkRight": 0.6851363778114319,
+            "eyeBlinkAvg": 0.7128714025020599,
+            "earAvg": 0.02170324617742834,
+            "inferenceMs": 18.3,
+            "error": null
+          },
+          {
+            "timestampMs": 1850,
+            "frameType": "closed_fixture",
+            "ok": true,
+            "faceCount": 1,
+            "eyeBlinkLeft": 0.7407381534576416,
+            "eyeBlinkRight": 0.6850647926330566,
+            "eyeBlinkAvg": 0.7129014730453491,
+            "earAvg": 0.021746224618238108,
+            "inferenceMs": 16.1,
+            "error": null
+          },
+          {
+            "timestampMs": 1900,
+            "frameType": "closed_fixture",
+            "ok": true,
+            "faceCount": 1,
+            "eyeBlinkLeft": 0.7408409118652344,
+            "eyeBlinkRight": 0.6850173473358154,
+            "eyeBlinkAvg": 0.7129291296005249,
+            "earAvg": 0.021796703229842777,
+            "inferenceMs": 13.1,
+            "error": null
+          },
+          {
+            "timestampMs": 1950,
+            "frameType": "closed_fixture",
+            "ok": true,
+            "faceCount": 1,
+            "eyeBlinkLeft": 0.7408773899078369,
+            "eyeBlinkRight": 0.685011625289917,
+            "eyeBlinkAvg": 0.712944507598877,
+            "earAvg": 0.021825495734829274,
+            "inferenceMs": 13.6,
+            "error": null
+          },
+          {
+            "timestampMs": 2000,
+            "frameType": "open_fixture",
+            "ok": true,
+            "faceCount": 0,
+            "eyeBlinkLeft": null,
+            "eyeBlinkRight": null,
+            "eyeBlinkAvg": null,
+            "earAvg": null,
+            "inferenceMs": 13,
+            "error": null
+          },
+          {
+            "timestampMs": 2050,
+            "frameType": "open_fixture",
+            "ok": true,
+            "faceCount": 1,
+            "eyeBlinkLeft": 0.25510042905807495,
+            "eyeBlinkRight": 0.3180914521217346,
+            "eyeBlinkAvg": 0.2865959405899048,
+            "earAvg": 0.21178397069698449,
+            "inferenceMs": 19.2,
+            "error": null
+          },
+          {
+            "timestampMs": 2100,
+            "frameType": "open_fixture",
+            "ok": true,
+            "faceCount": 1,
+            "eyeBlinkLeft": 0.2512687146663666,
+            "eyeBlinkRight": 0.30866503715515137,
+            "eyeBlinkAvg": 0.27996687591075897,
+            "earAvg": 0.2151422041051796,
+            "inferenceMs": 17.3,
+            "error": null
+          },
+          {
+            "timestampMs": 2150,
+            "frameType": "open_fixture",
+            "ok": true,
+            "faceCount": 1,
+            "eyeBlinkLeft": 0.2441200315952301,
+            "eyeBlinkRight": 0.2878513038158417,
+            "eyeBlinkAvg": 0.2659856677055359,
+            "earAvg": 0.21861721061061717,
+            "inferenceMs": 13.8,
+            "error": null
+          },
+          {
+            "timestampMs": 2200,
+            "frameType": "open_fixture",
+            "ok": true,
+            "faceCount": 1,
+            "eyeBlinkLeft": 0.2404414862394333,
+            "eyeBlinkRight": 0.27778682112693787,
+            "eyeBlinkAvg": 0.2591141536831856,
+            "earAvg": 0.2210689358564227,
+            "inferenceMs": 13.8,
+            "error": null
+          },
+          {
+            "timestampMs": 2250,
+            "frameType": "open_fixture",
+            "ok": true,
+            "faceCount": 1,
+            "eyeBlinkLeft": 0.24000714719295502,
+            "eyeBlinkRight": 0.2720036804676056,
+            "eyeBlinkAvg": 0.2560054138302803,
+            "earAvg": 0.22298554874192567,
+            "inferenceMs": 14.5,
+            "error": null
+          },
+          {
+            "timestampMs": 2300,
+            "frameType": "open_fixture",
+            "ok": true,
+            "faceCount": 1,
+            "eyeBlinkLeft": 0.23930314183235168,
+            "eyeBlinkRight": 0.2683551013469696,
+            "eyeBlinkAvg": 0.25382912158966064,
+            "earAvg": 0.22391771313573086,
+            "inferenceMs": 14.1,
+            "error": null
+          },
+          {
+            "timestampMs": 2350,
+            "frameType": "open_fixture",
+            "ok": true,
+            "faceCount": 1,
+            "eyeBlinkLeft": 0.23895318806171417,
+            "eyeBlinkRight": 0.2659643590450287,
+            "eyeBlinkAvg": 0.25245877355337143,
+            "earAvg": 0.22480914985443512,
+            "inferenceMs": 14,
+            "error": null
+          },
+          {
+            "timestampMs": 2400,
+            "frameType": "open_fixture",
+            "ok": true,
+            "faceCount": 1,
+            "eyeBlinkLeft": 0.23830805718898773,
+            "eyeBlinkRight": 0.2641644775867462,
+            "eyeBlinkAvg": 0.251236267387867,
+            "earAvg": 0.22533634248440562,
+            "inferenceMs": 14.1,
+            "error": null
+          },
+          {
+            "timestampMs": 2450,
+            "frameType": "open_fixture",
+            "ok": true,
+            "faceCount": 1,
+            "eyeBlinkLeft": 0.23785753548145294,
+            "eyeBlinkRight": 0.26307517290115356,
+            "eyeBlinkAvg": 0.25046635419130325,
+            "earAvg": 0.2256941321908195,
+            "inferenceMs": 14,
+            "error": null
+          },
+          {
+            "timestampMs": 2500,
+            "frameType": "open_fixture",
+            "ok": true,
+            "faceCount": 1,
+            "eyeBlinkLeft": 0.2374468296766281,
+            "eyeBlinkRight": 0.26232796907424927,
+            "eyeBlinkAvg": 0.2498873993754387,
+            "earAvg": 0.22592594860505463,
+            "inferenceMs": 14.3,
+            "error": null
+          },
+          {
+            "timestampMs": 2550,
+            "frameType": "open_fixture",
+            "ok": true,
+            "faceCount": 1,
+            "eyeBlinkLeft": 0.23711228370666504,
+            "eyeBlinkRight": 0.261759489774704,
+            "eyeBlinkAvg": 0.2494358867406845,
+            "earAvg": 0.22610597969000074,
+            "inferenceMs": 14.6,
+            "error": null
+          },
+          {
+            "timestampMs": 2600,
+            "frameType": "open_fixture",
+            "ok": true,
+            "faceCount": 1,
+            "eyeBlinkLeft": 0.2367507666349411,
+            "eyeBlinkRight": 0.26129186153411865,
+            "eyeBlinkAvg": 0.24902131408452988,
+            "earAvg": 0.22629841099176495,
+            "inferenceMs": 14.2,
+            "error": null
+          },
+          {
+            "timestampMs": 2650,
+            "frameType": "open_fixture",
+            "ok": true,
+            "faceCount": 1,
+            "eyeBlinkLeft": 0.2364666908979416,
+            "eyeBlinkRight": 0.26093631982803345,
+            "eyeBlinkAvg": 0.24870150536298752,
+            "earAvg": 0.22643645380930444,
+            "inferenceMs": 13.4,
+            "error": null
+          },
+          {
+            "timestampMs": 2700,
+            "frameType": "open_fixture",
+            "ok": true,
+            "faceCount": 1,
+            "eyeBlinkLeft": 0.2362973839044571,
+            "eyeBlinkRight": 0.2606755197048187,
+            "eyeBlinkAvg": 0.2484864518046379,
+            "earAvg": 0.22655939360902372,
+            "inferenceMs": 13.5,
+            "error": null
+          },
+          {
+            "timestampMs": 2750,
+            "frameType": "open_fixture",
+            "ok": true,
+            "faceCount": 1,
+            "eyeBlinkLeft": 0.23603294789791107,
+            "eyeBlinkRight": 0.2604224979877472,
+            "eyeBlinkAvg": 0.24822772294282913,
+            "earAvg": 0.2266954672174288,
+            "inferenceMs": 13.8,
+            "error": null
+          },
+          {
+            "timestampMs": 2800,
+            "frameType": "open_fixture",
+            "ok": true,
+            "faceCount": 1,
+            "eyeBlinkLeft": 0.23589706420898438,
+            "eyeBlinkRight": 0.26028385758399963,
+            "eyeBlinkAvg": 0.248090460896492,
+            "earAvg": 0.2267537420424771,
+            "inferenceMs": 14.2,
+            "error": null
+          }
+        ],
+        "detectorStates": [
+          {
+            "timestampMs": 0,
+            "state": "open",
+            "smoothedScore": 0.2865959405899048
+          },
+          {
+            "timestampMs": 50,
+            "state": "open",
+            "smoothedScore": 0.2843288406729698
+          },
+          {
+            "timestampMs": 100,
+            "state": "open",
+            "smoothedScore": 0.28206174075603485
+          },
+          {
+            "timestampMs": 150,
+            "state": "open",
+            "smoothedScore": 0.2668747678399086
+          },
+          {
+            "timestampMs": 200,
+            "state": "open",
+            "smoothedScore": 0.2596062123775482
+          },
+          {
+            "timestampMs": 250,
+            "state": "open",
+            "smoothedScore": 0.25630320608615875
+          },
+          {
+            "timestampMs": 300,
+            "state": "open",
+            "smoothedScore": 0.2540116384625435
+          },
+          {
+            "timestampMs": 350,
+            "state": "open",
+            "smoothedScore": 0.25255636870861053
+          },
+          {
+            "timestampMs": 400,
+            "state": "open",
+            "smoothedScore": 0.2512795925140381
+          },
+          {
+            "timestampMs": 450,
+            "state": "open",
+            "smoothedScore": 0.25048305094242096
+          },
+          {
+            "timestampMs": 500,
+            "state": "open",
+            "smoothedScore": 0.24988342821598053
+          },
+          {
+            "timestampMs": 550,
+            "state": "open",
+            "smoothedScore": 0.2494189739227295
+          },
+          {
+            "timestampMs": 600,
+            "state": "open",
+            "smoothedScore": 0.24899595230817795
+          },
+          {
+            "timestampMs": 650,
+            "state": "open",
+            "smoothedScore": 0.24867485463619232
+          },
+          {
+            "timestampMs": 700,
+            "state": "suspended",
+            "smoothedScore": null
+          },
+          {
+            "timestampMs": 750,
+            "state": "open",
+            "smoothedScore": 0.24867485463619232
+          },
+          {
+            "timestampMs": 800,
+            "state": "closed_candidate",
+            "smoothedScore": 0.6861057877540588
+          },
+          {
+            "timestampMs": 850,
+            "state": "closed_candidate",
+            "smoothedScore": 0.7102160751819611
+          },
+          {
+            "timestampMs": 900,
+            "state": "closed_candidate",
+            "smoothedScore": 0.7115805745124817
+          },
+          {
+            "timestampMs": 950,
+            "state": "closed_candidate",
+            "smoothedScore": 0.7115833759307861
+          },
+          {
+            "timestampMs": 1000,
+            "state": "closed_candidate",
+            "smoothedScore": 0.7120826542377472
+          },
+          {
+            "timestampMs": 1050,
+            "state": "closed_candidate",
+            "smoothedScore": 0.7127536237239838
+          },
+          {
+            "timestampMs": 1100,
+            "state": "closed_candidate",
+            "smoothedScore": 0.7130347490310669
+          },
+          {
+            "timestampMs": 1150,
+            "state": "closed_candidate",
+            "smoothedScore": 0.7131078839302063
+          },
+          {
+            "timestampMs": 1200,
+            "state": "closed_candidate",
+            "smoothedScore": 0.7131078839302063
+          },
+          {
+            "timestampMs": 1250,
+            "state": "closed_candidate",
+            "smoothedScore": 0.7128213346004486
+          },
+          {
+            "timestampMs": 1300,
+            "state": "closed_candidate",
+            "smoothedScore": 0.7128213346004486
+          },
+          {
+            "timestampMs": 1350,
+            "state": "closed_candidate",
+            "smoothedScore": 0.7128185033798218
+          },
+          {
+            "timestampMs": 1400,
+            "state": "closed_candidate",
+            "smoothedScore": 0.7127627432346344
+          },
+          {
+            "timestampMs": 1450,
+            "state": "closed_candidate",
+            "smoothedScore": 0.7127627432346344
+          },
+          {
+            "timestampMs": 1500,
+            "state": "closed_candidate",
+            "smoothedScore": 0.7127847671508789
+          },
+          {
+            "timestampMs": 1550,
+            "state": "closed_candidate",
+            "smoothedScore": 0.7128415405750275
+          },
+          {
+            "timestampMs": 1600,
+            "state": "closed_prolonged",
+            "smoothedScore": 0.7128830254077911
+          },
+          {
+            "timestampMs": 1650,
+            "state": "closed_prolonged",
+            "smoothedScore": 0.7128830254077911
+          },
+          {
+            "timestampMs": 1700,
+            "state": "closed_prolonged",
+            "smoothedScore": 0.7128317356109619
+          },
+          {
+            "timestampMs": 1750,
+            "state": "closed_prolonged",
+            "smoothedScore": 0.7128317356109619
+          },
+          {
+            "timestampMs": 1800,
+            "state": "closed_prolonged",
+            "smoothedScore": 0.7128410935401917
+          },
+          {
+            "timestampMs": 1850,
+            "state": "closed_prolonged",
+            "smoothedScore": 0.7128714025020599
+          },
+          {
+            "timestampMs": 1900,
+            "state": "closed_prolonged",
+            "smoothedScore": 0.7129014730453491
+          },
+          {
+            "timestampMs": 1950,
+            "state": "closed_prolonged",
+            "smoothedScore": 0.7129291296005249
+          },
+          {
+            "timestampMs": 2000,
+            "state": "suspended",
+            "smoothedScore": null
+          },
+          {
+            "timestampMs": 2050,
+            "state": "closed_prolonged",
+            "smoothedScore": 0.7129291296005249
+          },
+          {
+            "timestampMs": 2100,
+            "state": "closed_prolonged",
+            "smoothedScore": 0.2865959405899048
+          },
+          {
+            "timestampMs": 2150,
+            "state": "closed_prolonged",
+            "smoothedScore": 0.27996687591075897
+          },
+          {
+            "timestampMs": 2200,
+            "state": "closed_prolonged",
+            "smoothedScore": 0.2659856677055359
+          },
+          {
+            "timestampMs": 2250,
+            "state": "open",
+            "smoothedScore": 0.2591141536831856
+          },
+          {
+            "timestampMs": 2300,
+            "state": "open",
+            "smoothedScore": 0.2560054138302803
+          },
+          {
+            "timestampMs": 2350,
+            "state": "open",
+            "smoothedScore": 0.25382912158966064
+          },
+          {
+            "timestampMs": 2400,
+            "state": "open",
+            "smoothedScore": 0.25245877355337143
+          },
+          {
+            "timestampMs": 2450,
+            "state": "open",
+            "smoothedScore": 0.251236267387867
+          },
+          {
+            "timestampMs": 2500,
+            "state": "open",
+            "smoothedScore": 0.25046635419130325
+          },
+          {
+            "timestampMs": 2550,
+            "state": "open",
+            "smoothedScore": 0.2498873993754387
+          },
+          {
+            "timestampMs": 2600,
+            "state": "open",
+            "smoothedScore": 0.2494358867406845
+          },
+          {
+            "timestampMs": 2650,
+            "state": "open",
+            "smoothedScore": 0.24902131408452988
+          },
+          {
+            "timestampMs": 2700,
+            "state": "open",
+            "smoothedScore": 0.24870150536298752
+          },
+          {
+            "timestampMs": 2750,
+            "state": "open",
+            "smoothedScore": 0.2484864518046379
+          },
+          {
+            "timestampMs": 2800,
+            "state": "open",
+            "smoothedScore": 0.24822772294282913
+          }
+        ],
+        "events": [
+          {
+            "type": "eyes_closed_prolonged",
+            "timestampMs": 1600,
+            "closedSinceMs": 800,
+            "observedDurationMs": 800,
+            "smoothedScore": 0.7128830254077911
+          }
+        ],
+        "prolongedEventCount": 1
+      }
+    },
+    "syntheticDetectorTests": [
+      {
+        "name": "normal_blink_200ms",
+        "config": {
+          "closedThreshold": 0.55,
+          "openThreshold": 0.4,
+          "closureDurationMs": 800,
+          "releaseDurationMs": 150,
+          "maxGapMs": 300,
+          "smoothingWindow": 3
+        },
+        "events": [
+          "blink_short"
+        ],
+        "prolongedEvents": 0,
+        "finalState": "open",
+        "pass": true
+      },
+      {
+        "name": "sustained_closure_1500ms",
+        "config": {
+          "closedThreshold": 0.55,
+          "openThreshold": 0.4,
+          "closureDurationMs": 800,
+          "releaseDurationMs": 150,
+          "maxGapMs": 300,
+          "smoothingWindow": 3
+        },
+        "events": [
+          "eyes_closed_prolonged"
+        ],
+        "prolongedEvents": 1,
+        "prolongedEvent": {
+          "type": "eyes_closed_prolonged",
+          "timestampMs": 1350,
+          "closedSinceMs": 550,
+          "observedDurationMs": 800,
+          "smoothedScore": 0.7
+        },
+        "finalState": "open",
+        "pass": true
+      },
+      {
+        "name": "isolated_noise_spike",
+        "config": {
+          "closedThreshold": 0.55,
+          "openThreshold": 0.4,
+          "closureDurationMs": 800,
+          "releaseDurationMs": 150,
+          "maxGapMs": 300,
+          "smoothingWindow": 3
+        },
+        "events": [],
+        "prolongedEvents": 0,
+        "pass": true
+      },
+      {
+        "name": "face_absent_gap_not_closure",
+        "config": {
+          "closedThreshold": 0.55,
+          "openThreshold": 0.4,
+          "closureDurationMs": 800,
+          "releaseDurationMs": 150,
+          "maxGapMs": 300,
+          "smoothingWindow": 3
+        },
+        "events": [
+          "blink_short"
+        ],
+        "prolongedEvents": 0,
+        "pass": true
+      }
+    ]
+  }
+}

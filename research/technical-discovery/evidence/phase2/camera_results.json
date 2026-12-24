@@ -1,0 +1,595 @@
+{
+  "createdAt": "2026-12-24T23:10:22.001Z",
+  "baseUrl": "http://127.0.0.1:4173",
+  "scenarios": [
+    {
+      "scenario": "permission_not_granted_headless",
+      "before": {
+        "phase": "idle",
+        "error": null,
+        "devices": [],
+        "stream": {
+          "present": false,
+          "active": false,
+          "tracks": []
+        },
+        "video": {
+          "width": 0,
+          "height": 0,
+          "readyState": 0,
+          "paused": true,
+          "hasSrcObject": false
+        },
+        "startedAt": null,
+        "stoppedAt": null,
+        "events": []
+      },
+      "after": {
+        "phase": "error",
+        "error": {
+          "name": "NotSupportedError",
+          "code": "not_supported_error",
+          "message": "Not supported",
+          "userMessage": "Camera capture is not supported in this browser/context (e.g. headless without a capture device)."
+        },
+        "devices": [],
+        "stream": {
+          "present": false,
+          "active": false,
+          "tracks": []
+        },
+        "video": {
+          "width": 0,
+          "height": 0,
+          "readyState": 0,
+          "paused": true,
+          "hasSrcObject": false
+        },
+        "startedAt": null,
+        "stoppedAt": null,
+        "events": [
+          {
+            "at": "2026-12-24T23:10:22.775Z",
+            "type": "request_permission",
+            "detail": {
+              "deviceId": null
+            }
+          },
+          {
+            "at": "2026-12-24T23:10:23.123Z",
+            "type": "request_failed",
+            "detail": {
+              "name": "NotSupportedError",
+              "code": "not_supported_error",
+              "message": "Not supported",
+              "userMessage": "Camera capture is not supported in this browser/context (e.g. headless without a capture device)."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "scenario": "simulated_NotFoundError",
+      "after": {
+        "phase": "error",
+        "error": {
+          "name": "NotFoundError",
+          "code": "not_found_error",
+          "message": "Requested device not found",
+          "userMessage": "No camera matching the request was found."
+        },
+        "devices": [],
+        "stream": {
+          "present": false,
+          "active": false,
+          "tracks": []
+        },
+        "video": {
+          "width": 0,
+          "height": 0,
+          "readyState": 0,
+          "paused": true,
+          "hasSrcObject": false
+        },
+        "startedAt": null,
+        "stoppedAt": null,
+        "events": [
+          {
+            "at": "2026-12-24T23:10:23.926Z",
+            "type": "request_permission",
+            "detail": {
+              "deviceId": null
+            }
+          },
+          {
+            "at": "2026-12-24T23:10:23.928Z",
+            "type": "request_failed",
+            "detail": {
+              "name": "NotFoundError",
+              "code": "not_found_error",
+              "message": "Requested device not found",
+              "userMessage": "No camera matching the request was found."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "scenario": "simulated_NotReadableError",
+      "after": {
+        "phase": "error",
+        "error": {
+          "name": "NotReadableError",
+          "code": "not_readable_error",
+          "message": "Could not start video source",
+          "userMessage": "The camera is in use or could not be read by the browser."
+        },
+        "devices": [],
+        "stream": {
+          "present": false,
+          "active": false,
+          "tracks": []
+        },
+        "video": {
+          "width": 0,
+          "height": 0,
+          "readyState": 0,
+          "paused": true,
+          "hasSrcObject": false
+        },
+        "startedAt": null,
+        "stoppedAt": null,
+        "events": [
+          {
+            "at": "2026-12-24T23:10:24.790Z",
+            "type": "request_permission",
+            "detail": {
+              "deviceId": null
+            }
+          },
+          {
+            "at": "2026-12-24T23:10:24.791Z",
+            "type": "request_failed",
+            "detail": {
+              "name": "NotReadableError",
+              "code": "not_readable_error",
+              "message": "Could not start video source",
+              "userMessage": "The camera is in use or could not be read by the browser."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "scenario": "simulated_NotAllowedError",
+      "after": {
+        "phase": "error",
+        "error": {
+          "name": "NotAllowedError",
+          "code": "not_allowed_error",
+          "message": "Permission denied",
+          "userMessage": "Camera permission was denied or blocked by the browser."
+        },
+        "devices": [],
+        "stream": {
+          "present": false,
+          "active": false,
+          "tracks": []
+        },
+        "video": {
+          "width": 0,
+          "height": 0,
+          "readyState": 0,
+          "paused": true,
+          "hasSrcObject": false
+        },
+        "startedAt": null,
+        "stoppedAt": null,
+        "events": [
+          {
+            "at": "2026-12-24T23:10:25.593Z",
+            "type": "request_permission",
+            "detail": {
+              "deviceId": null
+            }
+          },
+          {
+            "at": "2026-12-24T23:10:25.594Z",
+            "type": "request_failed",
+            "detail": {
+              "name": "NotAllowedError",
+              "code": "not_allowed_error",
+              "message": "Permission denied",
+              "userMessage": "Camera permission was denied or blocked by the browser."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "scenario": "fake_camera_granted_lifecycle",
+      "browser": "147.0.7727.15",
+      "initial": {
+        "phase": "idle",
+        "error": null,
+        "devices": [],
+        "stream": {
+          "present": false,
+          "active": false,
+          "tracks": []
+        },
+        "video": {
+          "width": 0,
+          "height": 0,
+          "readyState": 0,
+          "paused": true,
+          "hasSrcObject": false
+        },
+        "startedAt": null,
+        "stoppedAt": null,
+        "events": []
+      },
+      "beforeClickPhase": "idle",
+      "active": {
+        "phase": "active",
+        "error": null,
+        "devices": [
+          {
+            "deviceId": "eed16105b2edbb3b6b23fb44b49390e4addea59b1b5099d4273a34e0b9869d18",
+            "groupId": "ec0fcac0febf3f88ac4e2672e4f23512564a12c4bbe689b5642fffb4101e333a",
+            "label": "fake_device_0",
+            "hasLabel": true
+          }
+        ],
+        "stream": {
+          "present": true,
+          "active": true,
+          "videoTracks": 1,
+          "audioTracks": 0,
+          "tracks": [
+            {
+              "kind": "video",
+              "label": "fake_device_0",
+              "readyState": "live",
+              "enabled": true,
+              "muted": false,
+              "settings": {
+                "aspectRatio": 1.3333333333333333,
+                "deviceId": "eed16105b2edbb3b6b23fb44b49390e4addea59b1b5099d4273a34e0b9869d18",
+                "exposureMode": "manual",
+                "exposureTime": 50,
+                "focusDistance": 50,
+                "focusMode": "manual",
+                "frameRate": 20,
+                "groupId": "ec0fcac0febf3f88ac4e2672e4f23512564a12c4bbe689b5642fffb4101e333a",
+                "height": 480,
+                "resizeMode": "none",
+                "width": 640
+              }
+            }
+          ]
+        },
+        "video": {
+          "width": 0,
+          "height": 0,
+          "readyState": 0,
+          "paused": false,
+          "hasSrcObject": true
+        },
+        "startedAt": "2026-12-24T23:10:26.569Z",
+        "stoppedAt": null,
+        "events": [
+          {
+            "at": "2026-12-24T23:10:26.484Z",
+            "type": "devices",
+            "detail": {
+              "trigger": "api",
+              "count": 1
+            }
+          },
+          {
+            "at": "2026-12-24T23:10:26.540Z",
+            "type": "request_permission",
+            "detail": {
+              "deviceId": "eed16105b2edbb3b6b23fb44b49390e4addea59b1b5099d4273a34e0b9869d18"
+            }
+          }
+        ]
+      },
+      "videoInfo": {
+        "videoWidth": 640,
+        "videoHeight": 480,
+        "readyState": 4,
+        "paused": false,
+        "hasSrcObject": true
+      },
+      "stopped": {
+        "phase": "stopped",
+        "error": null,
+        "devices": [
+          {
+            "deviceId": "eed16105b2edbb3b6b23fb44b49390e4addea59b1b5099d4273a34e0b9869d18",
+            "groupId": "ec0fcac0febf3f88ac4e2672e4f23512564a12c4bbe689b5642fffb4101e333a",
+            "label": "fake_device_0",
+            "hasLabel": true
+          }
+        ],
+        "stream": {
+          "present": false,
+          "active": false,
+          "tracks": []
+        },
+        "video": {
+          "width": 0,
+          "height": 0,
+          "readyState": 0,
+          "paused": true,
+          "hasSrcObject": false
+        },
+        "startedAt": "2026-12-24T23:10:26.569Z",
+        "stoppedAt": "2026-12-24T23:10:26.673Z",
+        "events": [
+          {
+            "at": "2026-12-24T23:10:26.484Z",
+            "type": "devices",
+            "detail": {
+              "trigger": "api",
+              "count": 1
+            }
+          },
+          {
+            "at": "2026-12-24T23:10:26.540Z",
+            "type": "request_permission",
+            "detail": {
+              "deviceId": "eed16105b2edbb3b6b23fb44b49390e4addea59b1b5099d4273a34e0b9869d18"
+            }
+          },
+          {
+            "at": "2026-12-24T23:10:26.634Z",
+            "type": "video_loadedmetadata",
+            "detail": {
+              "width": 640,
+              "height": 480,
+              "readyState": 4
+            }
+          },
+          {
+            "at": "2026-12-24T23:10:26.635Z",
+            "type": "stream_started",
+            "detail": {
+              "label": "fake_device_0",
+              "settings": {
+                "aspectRatio": 1.3333333333333333,
+                "deviceId": "eed16105b2edbb3b6b23fb44b49390e4addea59b1b5099d4273a34e0b9869d18",
+                "exposureMode": "manual",
+                "exposureTime": 50,
+                "focusDistance": 50,
+                "focusMode": "manual",
+                "frameRate": 20,
+                "groupId": "ec0fcac0febf3f88ac4e2672e4f23512564a12c4bbe689b5642fffb4101e333a",
+                "height": 480,
+                "resizeMode": "none",
+                "screenPixelRatio": 1,
+                "width": 640
+              },
+              "active": true
+            }
+          },
+          {
+            "at": "2026-12-24T23:10:26.673Z",
+            "type": "stream_stopped",
+            "detail": {
+              "tracks": [
+                {
+                  "kind": "video",
+                  "readyState": "ended",
+                  "label": "fake_device_0"
+                }
+              ],
+              "allEnded": true
+            }
+          }
+        ]
+      },
+      "afterStop": {
+        "state": {
+          "phase": "stopped",
+          "error": null,
+          "devices": [
+            {
+              "deviceId": "eed16105b2edbb3b6b23fb44b49390e4addea59b1b5099d4273a34e0b9869d18",
+              "groupId": "ec0fcac0febf3f88ac4e2672e4f23512564a12c4bbe689b5642fffb4101e333a",
+              "label": "fake_device_0",
+              "hasLabel": true
+            }
+          ],
+          "stream": {
+            "present": false,
+            "active": false,
+            "tracks": []
+          },
+          "video": {
+            "width": 0,
+            "height": 0,
+            "readyState": 0,
+            "paused": true,
+            "hasSrcObject": false
+          },
+          "startedAt": "2026-12-24T23:10:26.569Z",
+          "stoppedAt": "2026-12-24T23:10:26.673Z",
+          "events": [
+            {
+              "at": "2026-12-24T23:10:26.484Z",
+              "type": "devices",
+              "detail": {
+                "trigger": "api",
+                "count": 1
+              }
+            },
+            {
+              "at": "2026-12-24T23:10:26.540Z",
+              "type": "request_permission",
+              "detail": {
+                "deviceId": "eed16105b2edbb3b6b23fb44b49390e4addea59b1b5099d4273a34e0b9869d18"
+              }
+            },
+            {
+              "at": "2026-12-24T23:10:26.634Z",
+              "type": "video_loadedmetadata",
+              "detail": {
+                "width": 640,
+                "height": 480,
+                "readyState": 4
+              }
+            },
+            {
+              "at": "2026-12-24T23:10:26.635Z",
+              "type": "stream_started",
+              "detail": {
+                "label": "fake_device_0",
+                "settings": {
+                  "aspectRatio": 1.3333333333333333,
+                  "deviceId": "eed16105b2edbb3b6b23fb44b49390e4addea59b1b5099d4273a34e0b9869d18",
+                  "exposureMode": "manual",
+                  "exposureTime": 50,
+                  "focusDistance": 50,
+                  "focusMode": "manual",
+                  "frameRate": 20,
+                  "groupId": "ec0fcac0febf3f88ac4e2672e4f23512564a12c4bbe689b5642fffb4101e333a",
+                  "height": 480,
+                  "resizeMode": "none",
+                  "screenPixelRatio": 1,
+                  "width": 640
+                },
+                "active": true
+              }
+            },
+            {
+              "at": "2026-12-24T23:10:26.673Z",
+              "type": "stream_stopped",
+              "detail": {
+                "tracks": [
+                  {
+                    "kind": "video",
+                    "readyState": "ended",
+                    "label": "fake_device_0"
+                  }
+                ],
+                "allEnded": true
+              }
+            }
+          ]
+        },
+        "video": {
+          "hasSrcObject": false,
+          "srcObjectTracks": 0
+        }
+      },
+      "restarted": {
+        "phase": "active",
+        "streamActive": true,
+        "error": null
+      },
+      "cleanup": {
+        "tracks": [
+          {
+            "kind": "video",
+            "readyState": "ended",
+            "label": "fake_device_0"
+          }
+        ],
+        "allEnded": true
+      },
+      "externalRequests": []
+    },
+    {
+      "scenario": "real_integrated_camera_edge_headless",
+      "browserVersion": "159.0.4402.78",
+      "beforePhase": "idle",
+      "finalState": {
+        "phase": "stopped",
+        "error": null,
+        "devices": [],
+        "stream": {
+          "present": false,
+          "active": false,
+          "tracks": []
+        },
+        "video": {
+          "width": 0,
+          "height": 0,
+          "readyState": 0,
+          "paused": true,
+          "hasSrcObject": false
+        },
+        "startedAt": "2026-12-24T23:10:28.553Z",
+        "stoppedAt": "2026-12-24T23:10:28.626Z",
+        "events": [
+          {
+            "at": "2026-12-24T23:10:27.817Z",
+            "type": "request_permission",
+            "detail": {
+              "deviceId": null
+            }
+          },
+          {
+            "at": "2026-12-24T23:10:28.587Z",
+            "type": "video_loadedmetadata",
+            "detail": {
+              "width": 640,
+              "height": 480,
+              "readyState": 4
+            }
+          },
+          {
+            "at": "2026-12-24T23:10:28.587Z",
+            "type": "stream_started",
+            "detail": {
+              "label": "Integrated Webcam (0bda:5522)",
+              "settings": {
+                "aspectRatio": 1.3333333333333333,
+                "brightness": 0,
+                "colorTemperature": 4340,
+                "contrast": 0,
+                "deviceId": "e1137a2817aaa9fa005b2bc5d1445211c752d8080f19e910f67cf9b997abad0a",
+                "exposureCompensation": 1,
+                "exposureMode": "continuous",
+                "exposureTime": 156.25,
+                "facingMode": "user",
+                "frameRate": 30,
+                "groupId": "9fc805e7b86194bd8a5d64522dfb2669e9138611d3eaf14ea0ed03bce9c3638f",
+                "height": 480,
+                "resizeMode": "none",
+                "saturation": 64,
+                "sharpness": 2,
+                "whiteBalanceMode": "continuous",
+                "width": 640
+              },
+              "active": true
+            }
+          },
+          {
+            "at": "2026-12-24T23:10:28.626Z",
+            "type": "stream_stopped",
+            "detail": {
+              "tracks": [
+                {
+                  "kind": "video",
+                  "readyState": "ended",
+                  "label": "Integrated Webcam (0bda:5522)"
+                }
+              ],
+              "allEnded": true
+            }
+          }
+        ]
+      },
+      "videoInfo": {
+        "videoWidth": 640,
+        "videoHeight": 480,
+        "readyState": 4,
+        "hasSrcObject": true
+      }
+    }
+  ]
+}

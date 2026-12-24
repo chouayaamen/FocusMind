@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Phase 2 — Face / eye / temporal prototype</title>
+    <link rel="stylesheet" href="/src/styles.css" />
+  </head>
+  <body>
+    <div class="banner">
+      <strong>Isolated Phase 2 face/eye prototype.</strong> Models load from this prototype's local
+      <code>/models</code> and <code>/wasm</code> paths only. This page performs no uploads and
+      stores no frames. Thresholds in the temporal prototype are experimental, not product settings.
+    </div>
+    <p><a href="/">← Prototype hub</a></p>
+    <h1>Face / eye / temporal prototype</h1>
+    <div class="panel">
+      <p id="status" class="status">Loading fixture manifest…</p>
+      <p>
+        Programmatic harness: <code>window.faceProto</code> exposes
+        <code>runImageMatrix()</code>, <code>runVideoSequence()</code> and
+        <code>environment()</code>. Automated runs are driven by
+        <code>scripts/run_face_tests.mjs</code>.
+      </p>
+      <div>
+        <button id="run-baseline" type="button">Run quick baseline (worker, CPU)</button>
+      </div>
+      <pre id="out">{}</pre>
+    </div>
+    <script type="module" src="/src/face-page.js"></script>
+  </body>
+</html>

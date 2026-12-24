@@ -1,0 +1,24 @@
+node_modules/
+dist/
+coverage/
+.vite/
+*.tsbuildinfo
+*.log
+
+# Phase 5 self-hosted vision assets (prepared by scripts/prepare-assets.mjs; binaries git-ignored)
+public/wasm/
+public/models/*
+!public/models/manifest.json
+
+# Phase 2 prototype downloaded assets and test media (kept local, not committed yet)
+prototypes/phase2/public/wasm/
+prototypes/phase2/public/models/*
+!prototypes/phase2/public/models/manifest.json
+prototypes/phase2/public/fixtures/images/
+prototypes/phase2/public/fixtures/videos/
+prototypes/phase2/.tmp/
+prototypes/phase2/test-results/
+
+# Playwright / browser artifacts
+playwright-report/
+blob-report/

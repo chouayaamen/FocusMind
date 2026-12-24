@@ -1,0 +1,2417 @@
+{
+  "createdAt": "2026-12-24T23:03:38.488Z",
+  "baseUrl": "http://127.0.0.1:4173",
+  "fixtureCount": 17,
+  "positiveCount": 6,
+  "negativeCount": 11,
+  "configs": [
+    {
+      "id": "efficientdet_fp16_CPU",
+      "engine": "efficientdet",
+      "options": {
+        "delegate": "CPU",
+        "modelPath": "/models/efficientdet_lite0_float16.tflite"
+      },
+      "browserName": "chromium",
+      "browserVersion": "147.0.7727.15",
+      "notes": "MediaPipe ObjectDetector classic worker, CPU delegate, float16 model.",
+      "wallMs": 1722,
+      "init": {
+        "initMs": 236,
+        "engine": "efficientdet",
+        "delegate": "CPU",
+        "modelPath": "/models/efficientdet_lite0_float16.tflite"
+      },
+      "error": null,
+      "telemetry": {
+        "blockedOdmlAttempts": 1,
+        "externalAttemptedUnique": [
+          "https://odml.pa.googleapis.com/v1/log"
+        ]
+      },
+      "pageErrors": [],
+      "perFixture": [
+        {
+          "fixtureId": "face_open_obama",
+          "expectedPhone": false,
+          "phoneMaxScore": 0.0594,
+          "topLabels": [
+            {
+              "label": "person",
+              "score": 0.949
+            },
+            {
+              "label": "tie",
+              "score": 0.6978
+            },
+            {
+              "label": "bottle",
+              "score": 0.2731
+            },
+            {
+              "label": "dining table",
+              "score": 0.2445
+            },
+            {
+              "label": "book",
+              "score": 0.1524
+            }
+          ],
+          "detectMs": 173.2,
+          "ok": true,
+          "error": null
+        },
+        {
+          "fixtureId": "face_glasses_rbg",
+          "expectedPhone": false,
+          "phoneMaxScore": 0,
+          "topLabels": [
+            {
+              "label": "person",
+              "score": 0.8454
+            },
+            {
+              "label": "chair",
+              "score": 0.3499
+            },
+            {
+              "label": "handbag",
+              "score": 0.0857
+            },
+            {
+              "label": "chair",
+              "score": 0.0683
+            },
+            {
+              "label": "couch",
+              "score": 0.0504
+            }
+          ],
+          "detectMs": 75.3,
+          "ok": true,
+          "error": null
+        },
+        {
+          "fixtureId": "face_glasses_hawking",
+          "expectedPhone": false,
+          "phoneMaxScore": 0.1279,
+          "topLabels": [
+            {
+              "label": "person",
+              "score": 0.7063
+            },
+            {
+              "label": "tv",
+              "score": 0.3264
+            },
+            {
+              "label": "book",
+              "score": 0.2999
+            },
+            {
+              "label": "book",
+              "score": 0.2831
+            },
+            {
+              "label": "chair",
+              "score": 0.2629
+            }
+          ],
+          "detectMs": 63.8,
+          "ok": true,
+          "error": null
+        },
+        {
+          "fixtureId": "face_closed_caroline",
+          "expectedPhone": false,
+          "phoneMaxScore": 0,
+          "topLabels": [
+            {
+              "label": "person",
+              "score": 0.9211
+            },
+            {
+              "label": "person",
+              "score": 0.0821
+            },
+            {
+              "label": "person",
+              "score": 0.0813
+            },
+            {
+              "label": "person",
+              "score": 0.0595
+            },
+            {
+              "label": "person",
+              "score": 0.0583
+            }
+          ],
+          "detectMs": 64,
+          "ok": true,
+          "error": null
+        },
+        {
+          "fixtureId": "face_closed_dsc",
+          "expectedPhone": false,
+          "phoneMaxScore": 0.0596,
+          "topLabels": [
+            {
+              "label": "person",
+              "score": 0.8298
+            },
+            {
+              "label": "person",
+              "score": 0.6788
+            },
+            {
+              "label": "backpack",
+              "score": 0.3066
+            },
+            {
+              "label": "backpack",
+              "score": 0.2752
+            },
+            {
+              "label": "chair",
+              "score": 0.1517
+            }
+          ],
+          "detectMs": 66.7,
+          "ok": true,
+          "error": null
+        },
+        {
+          "fixtureId": "face_closed_wellcome",
+          "expectedPhone": false,
+          "phoneMaxScore": 0,
+          "topLabels": [
+            {
+              "label": "person",
+              "score": 0.5967
+            },
+            {
+              "label": "tie",
+              "score": 0.5643
+            },
+            {
+              "label": "tie",
+              "score": 0.5275
+            },
+            {
+              "label": "tie",
+              "score": 0.149
+            },
+            {
+              "label": "tie",
+              "score": 0.0649
+            }
+          ],
+          "detectMs": 66.8,
+          "ok": true,
+          "error": null
+        },
+        {
+          "fixtureId": "phone_hand_artem",
+          "expectedPhone": true,
+          "phoneMaxScore": 0.5398,
+          "topLabels": [
+            {
+              "label": "cell phone",
+              "score": 0.5398
+            },
+            {
+              "label": "chair",
+              "score": 0.0792
+            },
+            {
+              "label": "person",
+              "score": 0.0689
+            },
+            {
+              "label": "person",
+              "score": 0.0667
+            },
+            {
+              "label": "car",
+              "score": 0.0341
+            }
+          ],
+          "detectMs": 65,
+          "ok": true,
+          "error": null
+        },
+        {
+          "fixtureId": "phone_burst_hold",
+          "expectedPhone": true,
+          "phoneMaxScore": 0.5976,
+          "topLabels": [
+            {
+              "label": "person",
+              "score": 0.9429
+            },
+            {
+              "label": "cell phone",
+              "score": 0.5976
+            },
+            {
+              "label": "person",
+              "score": 0.2217
+            },
+            {
+              "label": "cell phone",
+              "score": 0.1372
+            },
+            {
+              "label": "cell phone",
+              "score": 0.1316
+            }
+          ],
+          "detectMs": 66.2,
+          "ok": true,
+          "error": null
+        },
+        {
+          "fixtureId": "phone_laptop_woman",
+          "expectedPhone": true,
+          "phoneMaxScore": 0.2557,
+          "topLabels": [
+            {
+              "label": "person",
+              "score": 0.679
+            },
+            {
+              "label": "laptop",
+              "score": 0.4663
+            },
+            {
+              "label": "chair",
+              "score": 0.3432
+            },
+            {
+              "label": "dining table",
+              "score": 0.3341
+            },
+            {
+              "label": "cell phone",
+              "score": 0.2557
+            }
+          ],
+          "detectMs": 66.9,
+          "ok": true,
+          "error": null
+        },
+        {
+          "fixtureId": "phone_purple_shirt",
+          "expectedPhone": true,
+          "phoneMaxScore": 0,
+          "topLabels": [
+            {
+              "label": "person",
+              "score": 0.8406
+            },
+            {
+              "label": "laptop",
+              "score": 0.784
+            },
+            {
+              "label": "wine glass",
+              "score": 0.4955
+            },
+            {
+              "label": "chair",
+              "score": 0.4552
+            },
+            {
+              "label": "person",
+              "score": 0.4532
+            }
+          ],
+          "detectMs": 67.9,
+          "ok": true,
+          "error": null
+        },
+        {
+          "fixtureId": "phone_hand_blank",
+          "expectedPhone": true,
+          "phoneMaxScore": 0.0827,
+          "topLabels": [
+            {
+              "label": "person",
+              "score": 0.7637
+            },
+            {
+              "label": "cell phone",
+              "score": 0.0827
+            },
+            {
+              "label": "cell phone",
+              "score": 0.0267
+            },
+            {
+              "label": "person",
+              "score": 0.0178
+            },
+            {
+              "label": "person",
+              "score": 0.0143
+            }
+          ],
+          "detectMs": 65,
+          "ok": true,
+          "error": null
+        },
+        {
+          "fixtureId": "phone_desk_sodahall",
+          "expectedPhone": true,
+          "phoneMaxScore": 0,
+          "topLabels": [
+            {
+              "label": "laptop",
+              "score": 0.737
+            },
+            {
+              "label": "keyboard",
+              "score": 0.3013
+            },
+            {
+              "label": "toothbrush",
+              "score": 0.154
+            },
+            {
+              "label": "bottle",
+              "score": 0.154
+            },
+            {
+              "label": "toothbrush",
+              "score": 0.1481
+            }
+          ],
+          "detectMs": 64.2,
+          "ok": true,
+          "error": null
+        },
+        {
+          "fixtureId": "neg_coffee",
+          "expectedPhone": false,
+          "phoneMaxScore": 0,
+          "topLabels": [
+            {
+              "label": "dining table",
+              "score": 0.5441
+            },
+            {
+              "label": "dining table",
+              "score": 0.0774
+            },
+            {
+              "label": "donut",
+              "score": 0.069
+            },
+            {
+              "label": "dining table",
+              "score": 0.0238
+            },
+            {
+              "label": "bowl",
+              "score": 0.0231
+            }
+          ],
+          "detectMs": 65.8,
+          "ok": true,
+          "error": null
+        },
+        {
+          "fixtureId": "neg_book",
+          "expectedPhone": false,
+          "phoneMaxScore": 0,
+          "topLabels": [
+            {
+              "label": "book",
+              "score": 0.4195
+            },
+            {
+              "label": "tie",
+              "score": 0.143
+            },
+            {
+              "label": "toothbrush",
+              "score": 0.1099
+            },
+            {
+              "label": "dining table",
+              "score": 0.0492
+            },
+            {
+              "label": "book",
+              "score": 0.043
+            }
+          ],
+          "detectMs": 68.6,
+          "ok": true,
+          "error": null
+        },
+        {
+          "fixtureId": "neg_calculator",
+          "expectedPhone": false,
+          "phoneMaxScore": 0,
+          "topLabels": [
+            {
+              "label": "refrigerator",
+              "score": 0.142
+            },
+            {
+              "label": "bird",
+              "score": 0.0663
+            },
+            {
+              "label": "book",
+              "score": 0.0529
+            },
+            {
+              "label": "bird",
+              "score": 0.0491
+            },
+            {
+              "label": "bird",
+              "score": 0.0447
+            }
+          ],
+          "detectMs": 68.2,
+          "ok": true,
+          "error": null
+        },
+        {
+          "fixtureId": "neg_cat",
+          "expectedPhone": false,
+          "phoneMaxScore": 0,
+          "topLabels": [
+            {
+              "label": "cat",
+              "score": 0.7838
+            },
+            {
+              "label": "book",
+              "score": 0.1569
+            },
+            {
+              "label": "cat",
+              "score": 0.0794
+            },
+            {
+              "label": "person",
+              "score": 0.0547
+            },
+            {
+              "label": "book",
+              "score": 0.043
+            }
+          ],
+          "detectMs": 64.9,
+          "ok": true,
+          "error": null
+        },
+        {
+          "fixtureId": "neg_puppy",
+          "expectedPhone": false,
+          "phoneMaxScore": 0,
+          "topLabels": [
+            {
+              "label": "dog",
+              "score": 0.5608
+            },
+            {
+              "label": "dog",
+              "score": 0.5003
+            },
+            {
+              "label": "couch",
+              "score": 0.3098
+            },
+            {
+              "label": "couch",
+              "score": 0.1449
+            },
+            {
+              "label": "couch",
+              "score": 0.1009
+            }
+          ],
+          "detectMs": 62.2,
+          "ok": true,
+          "error": null
+        }
+      ],
+      "metrics": [
+        {
+          "threshold": 0.05,
+          "tp": 4,
+          "fp": 3,
+          "tn": 8,
+          "fn": 2,
+          "precision": 0.5714285714285714,
+          "recall": 0.6666666666666666,
+          "f1": 0.6154
+        },
+        {
+          "threshold": 0.1,
+          "tp": 3,
+          "fp": 1,
+          "tn": 10,
+          "fn": 3,
+          "precision": 0.75,
+          "recall": 0.5,
+          "f1": 0.6
+        },
+        {
+          "threshold": 0.2,
+          "tp": 3,
+          "fp": 0,
+          "tn": 11,
+          "fn": 3,
+          "precision": 1,
+          "recall": 0.5,
+          "f1": 0.6667
+        },
+        {
+          "threshold": 0.3,
+          "tp": 2,
+          "fp": 0,
+          "tn": 11,
+          "fn": 4,
+          "precision": 1,
+          "recall": 0.3333333333333333,
+          "f1": 0.5
+        },
+        {
+          "threshold": 0.4,
+          "tp": 2,
+          "fp": 0,
+          "tn": 11,
+          "fn": 4,
+          "precision": 1,
+          "recall": 0.3333333333333333,
+          "f1": 0.5
+        },
+        {
+          "threshold": 0.5,
+          "tp": 2,
+          "fp": 0,
+          "tn": 11,
+          "fn": 4,
+          "precision": 1,
+          "recall": 0.3333333333333333,
+          "f1": 0.5
+        },
+        {
+          "threshold": 0.6,
+          "tp": 0,
+          "fp": 0,
+          "tn": 11,
+          "fn": 6,
+          "precision": null,
+          "recall": 0,
+          "f1": 0
+        },
+        {
+          "threshold": 0.7,
+          "tp": 0,
+          "fp": 0,
+          "tn": 11,
+          "fn": 6,
+          "precision": null,
+          "recall": 0,
+          "f1": 0
+        },
+        {
+          "threshold": 0.8,
+          "tp": 0,
+          "fp": 0,
+          "tn": 11,
+          "fn": 6,
+          "precision": null,
+          "recall": 0,
+          "f1": 0
+        }
+      ]
+    },
+    {
+      "id": "efficientdet_int8_CPU",
+      "engine": "efficientdet",
+      "options": {
+        "delegate": "CPU",
+        "modelPath": "/models/efficientdet_lite0_int8.tflite"
+      },
+      "browserName": "chromium",
+      "browserVersion": "147.0.7727.15",
+      "notes": "MediaPipe ObjectDetector classic worker, CPU delegate, int8 model.",
+      "wallMs": 1421,
+      "init": {
+        "initMs": 181.20000004768372,
+        "engine": "efficientdet",
+        "delegate": "CPU",
+        "modelPath": "/models/efficientdet_lite0_int8.tflite"
+      },
+      "error": null,
+      "telemetry": {
+        "blockedOdmlAttempts": 1,
+        "externalAttemptedUnique": [
+          "https://odml.pa.googleapis.com/v1/log"
+        ]
+      },
+      "pageErrors": [],
+      "perFixture": [
+        {
+          "fixtureId": "face_open_obama",
+          "expectedPhone": false,
+          "phoneMaxScore": 0,
+          "topLabels": [
+            {
+              "label": "person",
+              "score": 0.9766
+            },
+            {
+              "label": "tie",
+              "score": 0.7383
+            },
+            {
+              "label": "book",
+              "score": 0.2109
+            },
+            {
+              "label": "dining table",
+              "score": 0.1992
+            },
+            {
+              "label": "chair",
+              "score": 0.1055
+            }
+          ],
+          "detectMs": 138.2,
+          "ok": true,
+          "error": null
+        },
+        {
+          "fixtureId": "face_glasses_rbg",
+          "expectedPhone": false,
+          "phoneMaxScore": 0,
+          "topLabels": [
+            {
+              "label": "person",
+              "score": 0.8555
+            },
+            {
+              "label": "chair",
+              "score": 0.3008
+            },
+            {
+              "label": "remote",
+              "score": 0.0625
+            },
+            {
+              "label": "person",
+              "score": 0.0508
+            },
+            {
+              "label": "bench",
+              "score": 0.043
+            }
+          ],
+          "detectMs": 64.7,
+          "ok": true,
+          "error": null
+        },
+        {
+          "fixtureId": "face_glasses_hawking",
+          "expectedPhone": false,
+          "phoneMaxScore": 0,
+          "topLabels": [
+            {
+              "label": "person",
+              "score": 0.7891
+            },
+            {
+              "label": "tv",
+              "score": 0.5234
+            },
+            {
+              "label": "book",
+              "score": 0.4531
+            },
+            {
+              "label": "chair",
+              "score": 0.2617
+            },
+            {
+              "label": "dining table",
+              "score": 0.2109
+            }
+          ],
+          "detectMs": 54.3,
+          "ok": true,
+          "error": null
+        },
+        {
+          "fixtureId": "face_closed_caroline",
+          "expectedPhone": false,
+          "phoneMaxScore": 0.0469,
+          "topLabels": [
+            {
+              "label": "person",
+              "score": 0.7695
+            },
+            {
+              "label": "person",
+              "score": 0.1133
+            },
+            {
+              "label": "bird",
+              "score": 0.0977
+            },
+            {
+              "label": "person",
+              "score": 0.082
+            },
+            {
+              "label": "person",
+              "score": 0.0586
+            }
+          ],
+          "detectMs": 53.3,
+          "ok": true,
+          "error": null
+        },
+        {
+          "fixtureId": "face_closed_dsc",
+          "expectedPhone": false,
+          "phoneMaxScore": 0.0664,
+          "topLabels": [
+            {
+              "label": "person",
+              "score": 0.8438
+            },
+            {
+              "label": "person",
+              "score": 0.6133
+            },
+            {
+              "label": "chair",
+              "score": 0.2305
+            },
+            {
+              "label": "backpack",
+              "score": 0.1836
+            },
+            {
+              "label": "handbag",
+              "score": 0.1563
+            }
+          ],
+          "detectMs": 52.4,
+          "ok": true,
+          "error": null
+        },
+        {
+          "fixtureId": "face_closed_wellcome",
+          "expectedPhone": false,
+          "phoneMaxScore": 0,
+          "topLabels": [
+            {
+              "label": "person",
+              "score": 0.832
+            },
+            {
+              "label": "tie",
+              "score": 0.3633
+            },
+            {
+              "label": "tie",
+              "score": 0.1836
+            },
+            {
+              "label": "tie",
+              "score": 0.1055
+            },
+            {
+              "label": "tie",
+              "score": 0.0898
+            }
+          ],
+          "detectMs": 57.8,
+          "ok": true,
+          "error": null
+        },
+        {
+          "fixtureId": "phone_hand_artem",
+          "expectedPhone": true,
+          "phoneMaxScore": 0.0273,
+          "topLabels": [
+            {
+              "label": "person",
+              "score": 0.6797
+            },
+            {
+              "label": "remote",
+              "score": 0.1055
+            },
+            {
+              "label": "chair",
+              "score": 0.0898
+            },
+            {
+              "label": "person",
+              "score": 0.0742
+            },
+            {
+              "label": "toothbrush",
+              "score": 0.0664
+            }
+          ],
+          "detectMs": 56.1,
+          "ok": true,
+          "error": null
+        },
+        {
+          "fixtureId": "phone_burst_hold",
+          "expectedPhone": true,
+          "phoneMaxScore": 0.7695,
+          "topLabels": [
+            {
+              "label": "cell phone",
+              "score": 0.7695
+            },
+            {
+              "label": "person",
+              "score": 0.6367
+            },
+            {
+              "label": "person",
+              "score": 0.2109
+            },
+            {
+              "label": "cell phone",
+              "score": 0.1211
+            },
+            {
+              "label": "chair",
+              "score": 0.0898
+            }
+          ],
+          "detectMs": 53.2,
+          "ok": true,
+          "error": null
+        },
+        {
+          "fixtureId": "phone_laptop_woman",
+          "expectedPhone": true,
+          "phoneMaxScore": 0.2305,
+          "topLabels": [
+            {
+              "label": "person",
+              "score": 0.7188
+            },
+            {
+              "label": "laptop",
+              "score": 0.4063
+            },
+            {
+              "label": "chair",
+              "score": 0.3867
+            },
+            {
+              "label": "chair",
+              "score": 0.2617
+            },
+            {
+              "label": "cell phone",
+              "score": 0.2305
+            }
+          ],
+          "detectMs": 55.4,
+          "ok": true,
+          "error": null
+        },
+        {
+          "fixtureId": "phone_purple_shirt",
+          "expectedPhone": true,
+          "phoneMaxScore": 0,
+          "topLabels": [
+            {
+              "label": "laptop",
+              "score": 0.7383
+            },
+            {
+              "label": "person",
+              "score": 0.7188
+            },
+            {
+              "label": "wine glass",
+              "score": 0.5703
+            },
+            {
+              "label": "bottle",
+              "score": 0.4531
+            },
+            {
+              "label": "dining table",
+              "score": 0.4297
+            }
+          ],
+          "detectMs": 55.5,
+          "ok": true,
+          "error": null
+        },
+        {
+          "fixtureId": "phone_hand_blank",
+          "expectedPhone": true,
+          "phoneMaxScore": 0.5469,
+          "topLabels": [
+            {
+              "label": "person",
+              "score": 0.7891
+            },
+            {
+              "label": "cell phone",
+              "score": 0.5469
+            },
+            {
+              "label": "person",
+              "score": 0.0234
+            },
+            {
+              "label": "cell phone",
+              "score": 0.0117
+            },
+            {
+              "label": "cell phone",
+              "score": 0.0117
+            }
+          ],
+          "detectMs": 54.7,
+          "ok": true,
+          "error": null
+        },
+        {
+          "fixtureId": "phone_desk_sodahall",
+          "expectedPhone": true,
+          "phoneMaxScore": 0,
+          "topLabels": [
+            {
+              "label": "laptop",
+              "score": 0.8438
+            },
+            {
+              "label": "keyboard",
+              "score": 0.3438
+            },
+            {
+              "label": "cup",
+              "score": 0.0977
+            },
+            {
+              "label": "couch",
+              "score": 0.0664
+            },
+            {
+              "label": "book",
+              "score": 0.0586
+            }
+          ],
+          "detectMs": 52.1,
+          "ok": true,
+          "error": null
+        },
+        {
+          "fixtureId": "neg_coffee",
+          "expectedPhone": false,
+          "phoneMaxScore": 0,
+          "topLabels": [
+            {
+              "label": "cup",
+              "score": 0.6797
+            },
+            {
+              "label": "spoon",
+              "score": 0.0742
+            },
+            {
+              "label": "cup",
+              "score": 0.0586
+            },
+            {
+              "label": "bowl",
+              "score": 0.0391
+            },
+            {
+              "label": "dining table",
+              "score": 0.0352
+            }
+          ],
+          "detectMs": 53,
+          "ok": true,
+          "error": null
+        },
+        {
+          "fixtureId": "neg_book",
+          "expectedPhone": false,
+          "phoneMaxScore": 0,
+          "topLabels": [
+            {
+              "label": "book",
+              "score": 0.5703
+            },
+            {
+              "label": "book",
+              "score": 0.0742
+            },
+            {
+              "label": "tie",
+              "score": 0.0391
+            },
+            {
+              "label": "book",
+              "score": 0.0234
+            },
+            {
+              "label": "person",
+              "score": 0.0195
+            }
+          ],
+          "detectMs": 54.4,
+          "ok": true,
+          "error": null
+        },
+        {
+          "fixtureId": "neg_calculator",
+          "expectedPhone": false,
+          "phoneMaxScore": 0,
+          "topLabels": [
+            {
+              "label": "book",
+              "score": 0.3867
+            },
+            {
+              "label": "book",
+              "score": 0.0977
+            },
+            {
+              "label": "bird",
+              "score": 0.0469
+            },
+            {
+              "label": "book",
+              "score": 0.0391
+            },
+            {
+              "label": "clock",
+              "score": 0.0352
+            }
+          ],
+          "detectMs": 56.3,
+          "ok": true,
+          "error": null
+        },
+        {
+          "fixtureId": "neg_cat",
+          "expectedPhone": false,
+          "phoneMaxScore": 0,
+          "topLabels": [
+            {
+              "label": "cat",
+              "score": 0.6563
+            },
+            {
+              "label": "book",
+              "score": 0.0625
+            },
+            {
+              "label": "book",
+              "score": 0.0586
+            },
+            {
+              "label": "suitcase",
+              "score": 0.0586
+            },
+            {
+              "label": "cat",
+              "score": 0.0391
+            }
+          ],
+          "detectMs": 52.9,
+          "ok": true,
+          "error": null
+        },
+        {
+          "fixtureId": "neg_puppy",
+          "expectedPhone": false,
+          "phoneMaxScore": 0,
+          "topLabels": [
+            {
+              "label": "dog",
+              "score": 0.5703
+            },
+            {
+              "label": "dog",
+              "score": 0.1563
+            },
+            {
+              "label": "couch",
+              "score": 0.1055
+            },
+            {
+              "label": "couch",
+              "score": 0.0586
+            },
+            {
+              "label": "couch",
+              "score": 0.0352
+            }
+          ],
+          "detectMs": 50.4,
+          "ok": true,
+          "error": null
+        }
+      ],
+      "metrics": [
+        {
+          "threshold": 0.05,
+          "tp": 3,
+          "fp": 1,
+          "tn": 10,
+          "fn": 3,
+          "precision": 0.75,
+          "recall": 0.5,
+          "f1": 0.6
+        },
+        {
+          "threshold": 0.1,
+          "tp": 3,
+          "fp": 0,
+          "tn": 11,
+          "fn": 3,
+          "precision": 1,
+          "recall": 0.5,
+          "f1": 0.6667
+        },
+        {
+          "threshold": 0.2,
+          "tp": 3,
+          "fp": 0,
+          "tn": 11,
+          "fn": 3,
+          "precision": 1,
+          "recall": 0.5,
+          "f1": 0.6667
+        },
+        {
+          "threshold": 0.3,
+          "tp": 2,
+          "fp": 0,
+          "tn": 11,
+          "fn": 4,
+          "precision": 1,
+          "recall": 0.3333333333333333,
+          "f1": 0.5
+        },
+        {
+          "threshold": 0.4,
+          "tp": 2,
+          "fp": 0,
+          "tn": 11,
+          "fn": 4,
+          "precision": 1,
+          "recall": 0.3333333333333333,
+          "f1": 0.5
+        },
+        {
+          "threshold": 0.5,
+          "tp": 2,
+          "fp": 0,
+          "tn": 11,
+          "fn": 4,
+          "precision": 1,
+          "recall": 0.3333333333333333,
+          "f1": 0.5
+        },
+        {
+          "threshold": 0.6,
+          "tp": 1,
+          "fp": 0,
+          "tn": 11,
+          "fn": 5,
+          "precision": 1,
+          "recall": 0.16666666666666666,
+          "f1": 0.2857
+        },
+        {
+          "threshold": 0.7,
+          "tp": 1,
+          "fp": 0,
+          "tn": 11,
+          "fn": 5,
+          "precision": 1,
+          "recall": 0.16666666666666666,
+          "f1": 0.2857
+        },
+        {
+          "threshold": 0.8,
+          "tp": 0,
+          "fp": 0,
+          "tn": 11,
+          "fn": 6,
+          "precision": null,
+          "recall": 0,
+          "f1": 0
+        }
+      ]
+    },
+    {
+      "id": "efficientdet_fp16_GPU",
+      "engine": "efficientdet",
+      "options": {
+        "delegate": "GPU",
+        "modelPath": "/models/efficientdet_lite0_float16.tflite"
+      },
+      "browserName": "chromium",
+      "browserVersion": "147.0.7727.15",
+      "notes": "MediaPipe ObjectDetector classic worker, GPU delegate (WebGL2 path), float16 model.",
+      "wallMs": 8618,
+      "init": {
+        "initMs": 176.80000007152557,
+        "engine": "efficientdet",
+        "delegate": "GPU",
+        "modelPath": "/models/efficientdet_lite0_float16.tflite"
+      },
+      "error": null,
+      "telemetry": {
+        "blockedOdmlAttempts": 1,
+        "externalAttemptedUnique": [
+          "https://odml.pa.googleapis.com/v1/log"
+        ]
+      },
+      "pageErrors": [],
+      "perFixture": [
+        {
+          "fixtureId": "face_open_obama",
+          "expectedPhone": false,
+          "phoneMaxScore": 0.0589,
+          "topLabels": [
+            {
+              "label": "person",
+              "score": 0.9482
+            },
+            {
+              "label": "tie",
+              "score": 0.689
+            },
+            {
+              "label": "bottle",
+              "score": 0.2649
+            },
+            {
+              "label": "dining table",
+              "score": 0.2413
+            },
+            {
+              "label": "book",
+              "score": 0.1697
+            }
+          ],
+          "detectMs": 1663.5,
+          "ok": true,
+          "error": null
+        },
+        {
+          "fixtureId": "face_glasses_rbg",
+          "expectedPhone": false,
+          "phoneMaxScore": 0.0201,
+          "topLabels": [
+            {
+              "label": "person",
+              "score": 0.8491
+            },
+            {
+              "label": "chair",
+              "score": 0.4141
+            },
+            {
+              "label": "chair",
+              "score": 0.0614
+            },
+            {
+              "label": "couch",
+              "score": 0.0587
+            },
+            {
+              "label": "handbag",
+              "score": 0.0578
+            }
+          ],
+          "detectMs": 439,
+          "ok": true,
+          "error": null
+        },
+        {
+          "fixtureId": "face_glasses_hawking",
+          "expectedPhone": false,
+          "phoneMaxScore": 0.1212,
+          "topLabels": [
+            {
+              "label": "person",
+              "score": 0.7021
+            },
+            {
+              "label": "microwave",
+              "score": 0.3179
+            },
+            {
+              "label": "book",
+              "score": 0.2964
+            },
+            {
+              "label": "book",
+              "score": 0.2754
+            },
+            {
+              "label": "chair",
+              "score": 0.2625
+            }
+          ],
+          "detectMs": 432.1,
+          "ok": true,
+          "error": null
+        },
+        {
+          "fixtureId": "face_closed_caroline",
+          "expectedPhone": false,
+          "phoneMaxScore": 0,
+          "topLabels": [
+            {
+              "label": "person",
+              "score": 0.9268
+            },
+            {
+              "label": "surfboard",
+              "score": 0.0717
+            },
+            {
+              "label": "person",
+              "score": 0.0662
+            },
+            {
+              "label": "person",
+              "score": 0.0456
+            },
+            {
+              "label": "person",
+              "score": 0.0455
+            }
+          ],
+          "detectMs": 408.4,
+          "ok": true,
+          "error": null
+        },
+        {
+          "fixtureId": "face_closed_dsc",
+          "expectedPhone": false,
+          "phoneMaxScore": 0.0588,
+          "topLabels": [
+            {
+              "label": "person",
+              "score": 0.7783
+            },
+            {
+              "label": "person",
+              "score": 0.6675
+            },
+            {
+              "label": "backpack",
+              "score": 0.3552
+            },
+            {
+              "label": "backpack",
+              "score": 0.3062
+            },
+            {
+              "label": "handbag",
+              "score": 0.1504
+            }
+          ],
+          "detectMs": 405.5,
+          "ok": true,
+          "error": null
+        },
+        {
+          "fixtureId": "face_closed_wellcome",
+          "expectedPhone": false,
+          "phoneMaxScore": 0,
+          "topLabels": [
+            {
+              "label": "person",
+              "score": 0.7241
+            },
+            {
+              "label": "tie",
+              "score": 0.3831
+            },
+            {
+              "label": "tie",
+              "score": 0.3076
+            },
+            {
+              "label": "tie",
+              "score": 0.13
+            },
+            {
+              "label": "tie",
+              "score": 0.0779
+            }
+          ],
+          "detectMs": 400.9,
+          "ok": true,
+          "error": null
+        },
+        {
+          "fixtureId": "phone_hand_artem",
+          "expectedPhone": true,
+          "phoneMaxScore": 0.5293,
+          "topLabels": [
+            {
+              "label": "cell phone",
+              "score": 0.5293
+            },
+            {
+              "label": "chair",
+              "score": 0.0969
+            },
+            {
+              "label": "person",
+              "score": 0.0685
+            },
+            {
+              "label": "person",
+              "score": 0.0685
+            },
+            {
+              "label": "car",
+              "score": 0.0352
+            }
+          ],
+          "detectMs": 426.9,
+          "ok": true,
+          "error": null
+        },
+        {
+          "fixtureId": "phone_burst_hold",
+          "expectedPhone": true,
+          "phoneMaxScore": 0.6431,
+          "topLabels": [
+            {
+              "label": "person",
+              "score": 0.9233
+            },
+            {
+              "label": "cell phone",
+              "score": 0.6431
+            },
+            {
+              "label": "person",
+              "score": 0.2681
+            },
+            {
+              "label": "scissors",
+              "score": 0.1155
+            },
+            {
+              "label": "person",
+              "score": 0.1025
+            }
+          ],
+          "detectMs": 418.8,
+          "ok": true,
+          "error": null
+        },
+        {
+          "fixtureId": "phone_laptop_woman",
+          "expectedPhone": true,
+          "phoneMaxScore": 0.2128,
+          "topLabels": [
+            {
+              "label": "person",
+              "score": 0.6821
+            },
+            {
+              "label": "laptop",
+              "score": 0.4575
+            },
+            {
+              "label": "chair",
+              "score": 0.2969
+            },
+            {
+              "label": "cell phone",
+              "score": 0.2128
+            },
+            {
+              "label": "dining table",
+              "score": 0.1801
+            }
+          ],
+          "detectMs": 391.7,
+          "ok": true,
+          "error": null
+        },
+        {
+          "fixtureId": "phone_purple_shirt",
+          "expectedPhone": true,
+          "phoneMaxScore": 0,
+          "topLabels": [
+            {
+              "label": "person",
+              "score": 0.8491
+            },
+            {
+              "label": "laptop",
+              "score": 0.7803
+            },
+            {
+              "label": "wine glass",
+              "score": 0.5
+            },
+            {
+              "label": "chair",
+              "score": 0.437
+            },
+            {
+              "label": "umbrella",
+              "score": 0.4038
+            }
+          ],
+          "detectMs": 404.6,
+          "ok": true,
+          "error": null
+        },
+        {
+          "fixtureId": "phone_hand_blank",
+          "expectedPhone": true,
+          "phoneMaxScore": 0.0742,
+          "topLabels": [
+            {
+              "label": "person",
+              "score": 0.769
+            },
+            {
+              "label": "cell phone",
+              "score": 0.0742
+            },
+            {
+              "label": "cell phone",
+              "score": 0.0246
+            },
+            {
+              "label": "person",
+              "score": 0.0173
+            },
+            {
+              "label": "person",
+              "score": 0.0141
+            }
+          ],
+          "detectMs": 414.4,
+          "ok": true,
+          "error": null
+        },
+        {
+          "fixtureId": "phone_desk_sodahall",
+          "expectedPhone": true,
+          "phoneMaxScore": 0,
+          "topLabels": [
+            {
+              "label": "laptop",
+              "score": 0.7466
+            },
+            {
+              "label": "refrigerator",
+              "score": 0.2876
+            },
+            {
+              "label": "keyboard",
+              "score": 0.2698
+            },
+            {
+              "label": "bottle",
+              "score": 0.1439
+            },
+            {
+              "label": "bottle",
+              "score": 0.1411
+            }
+          ],
+          "detectMs": 392.8,
+          "ok": true,
+          "error": null
+        },
+        {
+          "fixtureId": "neg_coffee",
+          "expectedPhone": false,
+          "phoneMaxScore": 0,
+          "topLabels": [
+            {
+              "label": "dining table",
+              "score": 0.5615
+            },
+            {
+              "label": "dining table",
+              "score": 0.0781
+            },
+            {
+              "label": "spoon",
+              "score": 0.0388
+            },
+            {
+              "label": "apple",
+              "score": 0.0349
+            },
+            {
+              "label": "dining table",
+              "score": 0.0302
+            }
+          ],
+          "detectMs": 409.6,
+          "ok": true,
+          "error": null
+        },
+        {
+          "fixtureId": "neg_book",
+          "expectedPhone": false,
+          "phoneMaxScore": 0,
+          "topLabels": [
+            {
+              "label": "book",
+              "score": 0.5444
+            },
+            {
+              "label": "book",
+              "score": 0.1968
+            },
+            {
+              "label": "tie",
+              "score": 0.0672
+            },
+            {
+              "label": "dining table",
+              "score": 0.0565
+            },
+            {
+              "label": "tie",
+              "score": 0.0559
+            }
+          ],
+          "detectMs": 414.5,
+          "ok": true,
+          "error": null
+        },
+        {
+          "fixtureId": "neg_calculator",
+          "expectedPhone": false,
+          "phoneMaxScore": 0,
+          "topLabels": [
+            {
+              "label": "microwave",
+              "score": 0.118
+            },
+            {
+              "label": "bird",
+              "score": 0.0519
+            },
+            {
+              "label": "book",
+              "score": 0.0518
+            },
+            {
+              "label": "bird",
+              "score": 0.049
+            },
+            {
+              "label": "clock",
+              "score": 0.0454
+            }
+          ],
+          "detectMs": 399.8,
+          "ok": true,
+          "error": null
+        },
+        {
+          "fixtureId": "neg_cat",
+          "expectedPhone": false,
+          "phoneMaxScore": 0,
+          "topLabels": [
+            {
+              "label": "cat",
+              "score": 0.7773
+            },
+            {
+              "label": "book",
+              "score": 0.1401
+            },
+            {
+              "label": "cat",
+              "score": 0.076
+            },
+            {
+              "label": "person",
+              "score": 0.0507
+            },
+            {
+              "label": "book",
+              "score": 0.0457
+            }
+          ],
+          "detectMs": 398.8,
+          "ok": true,
+          "error": null
+        },
+        {
+          "fixtureId": "neg_puppy",
+          "expectedPhone": false,
+          "phoneMaxScore": 0,
+          "topLabels": [
+            {
+              "label": "dog",
+              "score": 0.5664
+            },
+            {
+              "label": "dog",
+              "score": 0.4949
+            },
+            {
+              "label": "couch",
+              "score": 0.3264
+            },
+            {
+              "label": "couch",
+              "score": 0.2227
+            },
+            {
+              "label": "couch",
+              "score": 0.1608
+            }
+          ],
+          "detectMs": 410.4,
+          "ok": true,
+          "error": null
+        }
+      ],
+      "metrics": [
+        {
+          "threshold": 0.05,
+          "tp": 4,
+          "fp": 3,
+          "tn": 8,
+          "fn": 2,
+          "precision": 0.5714285714285714,
+          "recall": 0.6666666666666666,
+          "f1": 0.6154
+        },
+        {
+          "threshold": 0.1,
+          "tp": 3,
+          "fp": 1,
+          "tn": 10,
+          "fn": 3,
+          "precision": 0.75,
+          "recall": 0.5,
+          "f1": 0.6
+        },
+        {
+          "threshold": 0.2,
+          "tp": 3,
+          "fp": 0,
+          "tn": 11,
+          "fn": 3,
+          "precision": 1,
+          "recall": 0.5,
+          "f1": 0.6667
+        },
+        {
+          "threshold": 0.3,
+          "tp": 2,
+          "fp": 0,
+          "tn": 11,
+          "fn": 4,
+          "precision": 1,
+          "recall": 0.3333333333333333,
+          "f1": 0.5
+        },
+        {
+          "threshold": 0.4,
+          "tp": 2,
+          "fp": 0,
+          "tn": 11,
+          "fn": 4,
+          "precision": 1,
+          "recall": 0.3333333333333333,
+          "f1": 0.5
+        },
+        {
+          "threshold": 0.5,
+          "tp": 2,
+          "fp": 0,
+          "tn": 11,
+          "fn": 4,
+          "precision": 1,
+          "recall": 0.3333333333333333,
+          "f1": 0.5
+        },
+        {
+          "threshold": 0.6,
+          "tp": 1,
+          "fp": 0,
+          "tn": 11,
+          "fn": 5,
+          "precision": 1,
+          "recall": 0.16666666666666666,
+          "f1": 0.2857
+        },
+        {
+          "threshold": 0.7,
+          "tp": 0,
+          "fp": 0,
+          "tn": 11,
+          "fn": 6,
+          "precision": null,
+          "recall": 0,
+          "f1": 0
+        },
+        {
+          "threshold": 0.8,
+          "tp": 0,
+          "fp": 0,
+          "tn": 11,
+          "fn": 6,
+          "precision": null,
+          "recall": 0,
+          "f1": 0
+        }
+      ]
+    },
+    {
+      "id": "yolos_webgpu_fp16",
+      "engine": "yolos",
+      "options": {
+        "device": "webgpu",
+        "dtype": "fp16"
+      },
+      "browserName": "msedge",
+      "browserVersion": "159.0.4402.78",
+      "notes": "YOLOS-tiny via Transformers.js/ORT Web in module worker, WebGPU EP, fp16 weights. Edge 159 was used because bundled Chromium headless required extra WebGPU flags.",
+      "wallMs": 77672,
+      "init": {
+        "initMs": 856.1000000238419,
+        "engine": "yolos",
+        "device": "webgpu",
+        "dtype": "fp16",
+        "supportedDevices": [
+          "webgpu",
+          "wasm"
+        ],
+        "localModelPath": "/models/",
+        "wasmPaths": "/wasm/transformers/",
+        "threads": 1
+      },
+      "error": null,
+      "telemetry": {
+        "blockedOdmlAttempts": 0,
+        "externalAttemptedUnique": []
+      },
+      "pageErrors": [],
+      "perFixture": [
+        {
+          "fixtureId": "face_open_obama",
+          "expectedPhone": false,
+          "phoneMaxScore": 0,
+          "topLabels": [
+            {
+              "label": "person",
+              "score": 0.9995
+            },
+            {
+              "label": "tie",
+              "score": 0.9894
+            },
+            {
+              "label": "clock",
+              "score": 0.8449
+            }
+          ],
+          "detectMs": 6552.1,
+          "ok": true,
+          "error": null
+        },
+        {
+          "fixtureId": "face_glasses_rbg",
+          "expectedPhone": false,
+          "phoneMaxScore": 0,
+          "topLabels": [
+            {
+              "label": "person",
+              "score": 0.9976
+            },
+            {
+              "label": "tie",
+              "score": 0.9235
+            },
+            {
+              "label": "chair",
+              "score": 0.7908
+            },
+            {
+              "label": "chair",
+              "score": 0.6645
+            },
+            {
+              "label": "chair",
+              "score": 0.6104
+            }
+          ],
+          "detectMs": 5326.2,
+          "ok": true,
+          "error": null
+        },
+        {
+          "fixtureId": "face_glasses_hawking",
+          "expectedPhone": false,
+          "phoneMaxScore": 0,
+          "topLabels": [
+            {
+              "label": "tv",
+              "score": 0.8449
+            },
+            {
+              "label": "person",
+              "score": 0.8329
+            },
+            {
+              "label": "person",
+              "score": 0.8243
+            },
+            {
+              "label": "tie",
+              "score": 0.8153
+            },
+            {
+              "label": "tie",
+              "score": 0.7596
+            }
+          ],
+          "detectMs": 4213.3,
+          "ok": true,
+          "error": null
+        },
+        {
+          "fixtureId": "face_closed_caroline",
+          "expectedPhone": false,
+          "phoneMaxScore": 0,
+          "topLabels": [
+            {
+              "label": "person",
+              "score": 0.8593
+            }
+          ],
+          "detectMs": 3669.2,
+          "ok": true,
+          "error": null
+        },
+        {
+          "fixtureId": "face_closed_dsc",
+          "expectedPhone": false,
+          "phoneMaxScore": 0,
+          "topLabels": [
+            {
+              "label": "person",
+              "score": 0.9868
+            },
+            {
+              "label": "person",
+              "score": 0.9287
+            },
+            {
+              "label": "chair",
+              "score": 0.8088
+            },
+            {
+              "label": "person",
+              "score": 0.7912
+            },
+            {
+              "label": "chair",
+              "score": 0.4824
+            }
+          ],
+          "detectMs": 3642.9,
+          "ok": true,
+          "error": null
+        },
+        {
+          "fixtureId": "face_closed_wellcome",
+          "expectedPhone": false,
+          "phoneMaxScore": 0,
+          "topLabels": [
+            {
+              "label": "person",
+              "score": 0.9967
+            },
+            {
+              "label": "tie",
+              "score": 0.615
+            },
+            {
+              "label": "tie",
+              "score": 0.5553
+            }
+          ],
+          "detectMs": 4766.5,
+          "ok": true,
+          "error": null
+        },
+        {
+          "fixtureId": "phone_hand_artem",
+          "expectedPhone": true,
+          "phoneMaxScore": 0,
+          "topLabels": [
+            {
+              "label": "person",
+              "score": 0.9891
+            },
+            {
+              "label": "remote",
+              "score": 0.5165
+            }
+          ],
+          "detectMs": 3716.8,
+          "ok": true,
+          "error": null
+        },
+        {
+          "fixtureId": "phone_burst_hold",
+          "expectedPhone": true,
+          "phoneMaxScore": 0.9999,
+          "topLabels": [
+            {
+              "label": "cell phone",
+              "score": 0.9999
+            },
+            {
+              "label": "person",
+              "score": 0.9988
+            },
+            {
+              "label": "person",
+              "score": 0.9703
+            }
+          ],
+          "detectMs": 3696,
+          "ok": true,
+          "error": null
+        },
+        {
+          "fixtureId": "phone_laptop_woman",
+          "expectedPhone": true,
+          "phoneMaxScore": 0.6232,
+          "topLabels": [
+            {
+              "label": "person",
+              "score": 0.9987
+            },
+            {
+              "label": "laptop",
+              "score": 0.9895
+            },
+            {
+              "label": "cup",
+              "score": 0.949
+            },
+            {
+              "label": "dining table",
+              "score": 0.943
+            },
+            {
+              "label": "laptop",
+              "score": 0.9356
+            }
+          ],
+          "detectMs": 3652.7,
+          "ok": true,
+          "error": null
+        },
+        {
+          "fixtureId": "phone_purple_shirt",
+          "expectedPhone": true,
+          "phoneMaxScore": 0,
+          "topLabels": [
+            {
+              "label": "person",
+              "score": 0.997
+            },
+            {
+              "label": "laptop",
+              "score": 0.9966
+            },
+            {
+              "label": "bottle",
+              "score": 0.9487
+            },
+            {
+              "label": "chair",
+              "score": 0.9314
+            },
+            {
+              "label": "umbrella",
+              "score": 0.9286
+            }
+          ],
+          "detectMs": 3654.3,
+          "ok": true,
+          "error": null
+        },
+        {
+          "fixtureId": "phone_hand_blank",
+          "expectedPhone": true,
+          "phoneMaxScore": 0.9589,
+          "topLabels": [
+            {
+              "label": "person",
+              "score": 0.9991
+            },
+            {
+              "label": "cell phone",
+              "score": 0.9589
+            }
+          ],
+          "detectMs": 7857.1,
+          "ok": true,
+          "error": null
+        },
+        {
+          "fixtureId": "phone_desk_sodahall",
+          "expectedPhone": true,
+          "phoneMaxScore": 0.8622,
+          "topLabels": [
+            {
+              "label": "laptop",
+              "score": 0.994
+            },
+            {
+              "label": "cell phone",
+              "score": 0.8622
+            },
+            {
+              "label": "keyboard",
+              "score": 0.7127
+            },
+            {
+              "label": "tv",
+              "score": 0.6457
+            },
+            {
+              "label": "tv",
+              "score": 0.5837
+            }
+          ],
+          "detectMs": 3721.3,
+          "ok": true,
+          "error": null
+        },
+        {
+          "fixtureId": "neg_coffee",
+          "expectedPhone": false,
+          "phoneMaxScore": 0,
+          "topLabels": [
+            {
+              "label": "dining table",
+              "score": 0.7105
+            },
+            {
+              "label": "vase",
+              "score": 0.611
+            }
+          ],
+          "detectMs": 5406.3,
+          "ok": true,
+          "error": null
+        },
+        {
+          "fixtureId": "neg_book",
+          "expectedPhone": false,
+          "phoneMaxScore": 0,
+          "topLabels": [
+            {
+              "label": "person",
+              "score": 0.7354
+            },
+            {
+              "label": "surfboard",
+              "score": 0.63
+            },
+            {
+              "label": "person",
+              "score": 0.6137
+            }
+          ],
+          "detectMs": 3631.1,
+          "ok": true,
+          "error": null
+        },
+        {
+          "fixtureId": "neg_calculator",
+          "expectedPhone": false,
+          "phoneMaxScore": 0,
+          "topLabels": [],
+          "detectMs": 3765,
+          "ok": true,
+          "error": null
+        },
+        {
+          "fixtureId": "neg_cat",
+          "expectedPhone": false,
+          "phoneMaxScore": 0,
+          "topLabels": [
+            {
+              "label": "bear",
+              "score": 0.6281
+            },
+            {
+              "label": "cat",
+              "score": 0.5672
+            },
+            {
+              "label": "bear",
+              "score": 0.3135
+            }
+          ],
+          "detectMs": 4486.1,
+          "ok": true,
+          "error": null
+        },
+        {
+          "fixtureId": "neg_puppy",
+          "expectedPhone": false,
+          "phoneMaxScore": 0,
+          "topLabels": [
+            {
+              "label": "dog",
+              "score": 0.9723
+            },
+            {
+              "label": "couch",
+              "score": 0.9657
+            },
+            {
+              "label": "dog",
+              "score": 0.9142
+            },
+            {
+              "label": "dog",
+              "score": 0.7515
+            }
+          ],
+          "detectMs": 4699.3,
+          "ok": true,
+          "error": null
+        }
+      ],
+      "metrics": [
+        {
+          "threshold": 0.05,
+          "tp": 4,
+          "fp": 0,
+          "tn": 11,
+          "fn": 2,
+          "precision": 1,
+          "recall": 0.6666666666666666,
+          "f1": 0.8
+        },
+        {
+          "threshold": 0.1,
+          "tp": 4,
+          "fp": 0,
+          "tn": 11,
+          "fn": 2,
+          "precision": 1,
+          "recall": 0.6666666666666666,
+          "f1": 0.8
+        },
+        {
+          "threshold": 0.2,
+          "tp": 4,
+          "fp": 0,
+          "tn": 11,
+          "fn": 2,
+          "precision": 1,
+          "recall": 0.6666666666666666,
+          "f1": 0.8
+        },
+        {
+          "threshold": 0.3,
+          "tp": 4,
+          "fp": 0,
+          "tn": 11,
+          "fn": 2,
+          "precision": 1,
+          "recall": 0.6666666666666666,
+          "f1": 0.8
+        },
+        {
+          "threshold": 0.4,
+          "tp": 4,
+          "fp": 0,
+          "tn": 11,
+          "fn": 2,
+          "precision": 1,
+          "recall": 0.6666666666666666,
+          "f1": 0.8
+        },
+        {
+          "threshold": 0.5,
+          "tp": 4,
+          "fp": 0,
+          "tn": 11,
+          "fn": 2,
+          "precision": 1,
+          "recall": 0.6666666666666666,
+          "f1": 0.8
+        },
+        {
+          "threshold": 0.6,
+          "tp": 4,
+          "fp": 0,
+          "tn": 11,
+          "fn": 2,
+          "precision": 1,
+          "recall": 0.6666666666666666,
+          "f1": 0.8
+        },
+        {
+          "threshold": 0.7,
+          "tp": 3,
+          "fp": 0,
+          "tn": 11,
+          "fn": 3,
+          "precision": 1,
+          "recall": 0.5,
+          "f1": 0.6667
+        },
+        {
+          "threshold": 0.8,
+          "tp": 3,
+          "fp": 0,
+          "tn": 11,
+          "fn": 3,
+          "precision": 1,
+          "recall": 0.5,
+          "f1": 0.6667
+        }
+      ]
+    }
+  ]
+}

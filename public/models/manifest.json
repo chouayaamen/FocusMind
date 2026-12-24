@@ -1,0 +1,41 @@
+{
+  "preparedAt": "2026-12-24T23:41:55.201Z",
+  "purpose": "FocusMind AI Phase 5 self-hosted local vision assets (WASM + model weights)",
+  "mediapipeWasm": [
+    {
+      "file": "vision_bundle.js",
+      "size": 168259,
+      "sha256": "75fe3a1338859a4537546104d5eceaaab01ccbb3fe85323d9667cdcd8dd3c47f"
+    },
+    {
+      "file": "vision_wasm_internal.js",
+      "size": 345233,
+      "sha256": "67b4ad679449712b3711f2979a580f893980e05e6ccec74c89149094387ed8b4"
+    },
+    {
+      "file": "vision_wasm_internal.wasm",
+      "size": 13793926,
+      "sha256": "19a52123f13011bc106556d5c40f5deda922e01220ebb9acca9b2c7292bd0122"
+    }
+  ],
+  "models": [
+    {
+      "name": "face_landmarker.task",
+      "path": "/models/face_landmarker.task",
+      "sourceUrl": "https://huggingface.co/litert-community/MediaPipe-FaceLandmarker/resolve/main/face_landmarker.task",
+      "licenseNote": "Apache-2.0 declared by MediaPipe Face Landmarker model card (litert-community/MediaPipe-FaceLandmarker)",
+      "size": 3758596,
+      "sha256": "64184e229b263107bc2b804c6625db1341ff2bb731874b0bcc2fe6544e0bc9ff",
+      "downloadedNow": true
+    },
+    {
+      "name": "efficientdet_lite0_int8.tflite",
+      "path": "/models/efficientdet_lite0_int8.tflite",
+      "sourceUrl": "https://huggingface.co/litert-community/MediaPipe-ObjectDetector-EfficientDet-Lite0/resolve/main/efficientdet_lite0_int8.tflite",
+      "licenseNote": "Apache-2.0 declared by MediaPipe EfficientDet-Lite0 model card (litert-community/MediaPipe-ObjectDetector-EfficientDet-Lite0)",
+      "size": 4602795,
+      "sha256": "0720bf247bd76e6594ea28fa9c6f7c5242be774818997dbbeffc4da460c723bb",
+      "downloadedNow": true
+    }
+  ]
+}
