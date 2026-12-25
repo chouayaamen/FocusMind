@@ -1,0 +1,85 @@
+{
+  "date": "2026-12-25T15:58:37.556Z",
+  "appVersion": "1.0.0",
+  "environment": {
+    "platform": "win32",
+    "node": "v24.18.0",
+    "npm": "12.2.3",
+    "cleanDir": "C:\\Users\\choua\\OneDrive\\Desktop\\Projects\\FocusMind-clean-install-check"
+  },
+  "aborted": false,
+  "commands": [
+    {
+      "command": "npm ci --no-audit --no-fund",
+      "status": 0,
+      "ok": true,
+      "durationMs": 11399,
+      "outputTail": "added 284 packages in 11s"
+    },
+    {
+      "command": "npm run prepare-assets",
+      "status": 0,
+      "ok": true,
+      "durationMs": 6113,
+      "outputTail": "copied vision_bundle.js (168259 bytes)\ncopied vision_wasm_internal.js (345233 bytes)\ncopied vision_wasm_internal.wasm (13793926 bytes)\nface_landmarker.task: 3758596 bytes sha256=64184e229b263107bc2b804c6625db1341ff2bb731874b0bcc2fe6544e0bc9ff downloadedNow=true\nefficientdet_lite0_int8.tflite: 4602795 bytes sha256=0720bf247bd76e6594ea28fa9c6f7c5242be774818997dbbeffc4da460c723bb downloadedNow=true\nWrote public/models/manifest.json\n\nnpm notice run focusmind-ai@1.0.0 prepare-assets\nnpm notice run node scripts/prepare-assets.mjs"
+    },
+    {
+      "command": "npm run typecheck",
+      "status": 0,
+      "ok": true,
+      "durationMs": 5086,
+      "outputTail": "npm notice run focusmind-ai@1.0.0 typecheck\nnpm notice run tsc --noEmit"
+    },
+    {
+      "command": "npm run lint",
+      "status": 0,
+      "ok": true,
+      "durationMs": 6830,
+      "outputTail": "npm notice run focusmind-ai@1.0.0 lint\nnpm notice run eslint ."
+    },
+    {
+      "command": "npm run format:check",
+      "status": 0,
+      "ok": true,
+      "durationMs": 3073,
+      "outputTail": "Checking formatting...\nAll matched files use Prettier code style!\n\nnpm notice run focusmind-ai@1.0.0 format:check\nnpm notice run prettier --check ."
+    },
+    {
+      "command": "npm run test",
+      "status": 0,
+      "ok": true,
+      "durationMs": 13058,
+      "outputTail": "RUN  v5.1.2 C:/Users/choua/OneDrive/Desktop/Projects/FocusMind-clean-install-check\n\n\n Test Files  32 passed (32)\n      Tests  323 passed (323)\n   Start at  16:58:19\n   Duration  11.86s (environment 58%, tests 21%, setup 14%, transform 3%, import 3%)\n\nEnvironment  jsdom was created 32 times · 72.96s total, 58% of tracked time\n             create it once per worker with pool: 'vmThreads' (keeps per-file isolation) or isolate: false (shares it across files)\n             learn more: https://vitest.dev/guide/improving-performance#test-environments\n\n\nnpm notice run focusmind-ai@1.0.0 test\nnpm notice run vitest run"
+    },
+    {
+      "command": "npm run build",
+      "status": 0,
+      "ok": true,
+      "durationMs": 6332,
+      "outputTail": " chunks...\ncomputing gzip size...\ndist/index.html                               0.90 kB │ gzip:   0.56 kB\ndist/assets/index-DDR3j_eF.css               35.96 kB │ gzip:   7.72 kB\ndist/assets/DemoBadge-ClnsJ0_C.js             0.19 kB │ gzip:   0.17 kB\ndist/assets/search-CdnekfuT.js                0.20 kB │ gzip:   0.18 kB\ndist/assets/play-BTHphDUJ.js                  0.21 kB │ gzip:   0.19 kB\ndist/assets/repository-queries-BvamN88t.js    0.28 kB │ gzip:   0.22 kB\ndist/assets/trash-Dd6AlhBX.js                 0.37 kB │ gzip:   0.24 kB\ndist/assets/EmptyState-C9gqEp28.js            0.50 kB │ gzip:   0.32 kB\ndist/assets/NotFoundPage-BPfSoUGF.js          0.56 kB │ gzip:   0.34 kB\ndist/assets/StorageStatusAlert-BvIzkcUr.js    0.73 kB │ gzip:   0.40 kB\ndist/assets/card-CAPI1xPL.js                  1.29 kB │ gzip:   0.49 kB\ndist/assets/format-DfKjYZqS.js                2.67 kB │ gzip:   1.02 kB\ndist/assets/SessionsTable-DFUKfruG.js         3.38 kB │ gzip:   1.21 kB\ndist/assets/analytics-service-Dm83o0Kk.js     4.45 kB │ gzip:   1.60 kB\ndist/assets/DashboardPage-U0qmloNP.js         7.00 kB │ gzip:   2.69 kB\ndist/assets/SessionEventsList-CHQalkKU.js     7.79 kB │ gzip:   2.30 kB\ndist/assets/SessionHistoryPage-CC6gRSw0.js   14.02 kB │ gzip:   4.13 kB\ndist/assets/SettingsPage-COhPjXx-.js         16.54 kB │ gzip:   4.07 kB\ndist/assets/StudySessionPage-D8iBv1Nk.js     20.22 kB │ gzip:   4.75 kB\ndist/assets/AICoachPage-CMjKbguU.js          28.45 kB │ gzip:   7.52 kB\ndist/assets/AnalyticsPage-B60g9xQx.js        37.39 kB │ gzip:  12.51 kB\ndist/assets/StatCard-FMsChL1e.js            430.38 kB │ gzip: 120.88 kB\ndist/assets/index-B4pX28Jk.js               466.61 kB │ gzip: 141.38 kB\n\n\u001b[32m✓ built in 553ms\u001b[39m\n\nnpm notice run focusmind-ai@1.0.0 build\nnpm notice run tsc --noEmit && vite build"
+    }
+  ],
+  "prepareAssets": {
+    "modelsDownloadedInCleanDir": [
+      {
+        "name": "face_landmarker.task",
+        "size": 3758596,
+        "sha256": "64184e229b263107bc2b804c6625db1341ff2bb731874b0bcc2fe6544e0bc9ff",
+        "downloadedNow": true
+      },
+      {
+        "name": "efficientdet_lite0_int8.tflite",
+        "size": 4602795,
+        "sha256": "0720bf247bd76e6594ea28fa9c6f7c5242be774818997dbbeffc4da460c723bb",
+        "downloadedNow": true
+      }
+    ],
+    "manifestMatchesRoot": true
+  },
+  "distComparison": {
+    "rootFileCount": 30,
+    "cleanFileCount": 30,
+    "identical": true,
+    "differences": []
+  }
+}

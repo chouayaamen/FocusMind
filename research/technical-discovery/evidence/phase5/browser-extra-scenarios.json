@@ -1,0 +1,72 @@
+{
+  "permissionDenied": {
+    "cameraStatus": "Erreur caméra",
+    "error": "La caméra n’a pas pu être activée\n\nL’accès à la caméra a été refusé ou bloqué. Autorisez la caméra dans les réglages du navigateur, puis réessayez.\n\nCAMERA_PERMISSION_DENIED",
+    "previewPresent": false,
+    "activeIndicator": false,
+    "startButtonDisabled": false,
+    "startButtonText": "Activer la caméra",
+    "pageErrors": [],
+    "consoleErrors": []
+  },
+  "stopDuringAnalysis": {
+    "before": {
+      "visionStatus": "Analyse locale active",
+      "framesCaptured": "1",
+      "activeIndicator": true,
+      "cameraStatus": "Caméra active — traitement local uniquement"
+    },
+    "after": {
+      "visionStatus": "Analyse arrêtée",
+      "visionErrorPresent": false,
+      "cameraStatus": "Caméra arrêtée",
+      "previewPresent": false,
+      "activeIndicator": false,
+      "faceTilePresent": false,
+      "tracks": [
+        {
+          "kind": "video",
+          "readyState": "ended"
+        }
+      ],
+      "guardBlocked": 0
+    },
+    "later": {
+      "visionStatus": "Analyse arrêtée",
+      "activeIndicator": false,
+      "previewPresent": false
+    },
+    "externalRequests": [],
+    "pageErrors": [],
+    "consoleErrors": [
+      {
+        "type": "error",
+        "text": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU."
+      },
+      {
+        "type": "error",
+        "text": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU."
+      }
+    ],
+    "unexpectedConsoleErrors": []
+  },
+  "modelFailure": {
+    "visionStatus": "Analyse interrompue",
+    "error": "L’analyse locale n’a pas pu continuer\n\nLe chargement des modèles locaux a échoué.\n\nLa caméra a été arrêtée pour libérer les ressources. Vérifiez que les fichiers WASM et modèles locaux sont présents (npm run prepare-assets), puis réactivez la caméra et relancez l’analyse.\n\nVISION_MODEL_LOAD_FAILED",
+    "cameraStatus": "Caméra arrêtée",
+    "previewPresent": false,
+    "activeIndicator": false,
+    "startAnalysisDisabled": true,
+    "tracks": [
+      {
+        "kind": "video",
+        "readyState": "ended"
+      }
+    ],
+    "guardBlocked": 0,
+    "externalRequests": [],
+    "pageErrors": [],
+    "consoleErrors": [],
+    "unexpectedConsoleErrors": []
+  }
+}

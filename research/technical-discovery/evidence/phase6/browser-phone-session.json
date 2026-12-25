@@ -1,0 +1,189 @@
+{
+  "scenario": "phone_fixture_alert_sound_unlock_partial_score",
+  "browserVersion": "159.0.4402.78",
+  "fixture": "phone_burst_hold.y4m",
+  "settings": {
+    "thresholds": {
+      "minScorableActiveMs": "5000",
+      "minFaceObservedMs": "1000",
+      "soundState": "Son non activé sur cette page.",
+      "toggleChecked": false
+    },
+    "sound": {
+      "soundState": "Son activé sur cette page.",
+      "toggleChecked": true,
+      "error": null,
+      "stateLabel": "status"
+    }
+  },
+  "atAlert": {
+    "alertCount": 1,
+    "alerts": [
+      {
+        "type": "phone_detected",
+        "role": "alert",
+        "text": "Téléphone détectéUn téléphone est visible dans le champ de la caméra. Cela ne signifie pas qu’il est utilisé.Son joué."
+      }
+    ],
+    "scoreStatus": "Données insuffisantes",
+    "scoreValue": "—",
+    "events": [
+      "Téléphone détectéEn coursScore max 0,801 · 4/5 échantillons positifsConfirmé à 01:53:01"
+    ],
+    "frames": "4",
+    "alertsCounter": "1",
+    "bodyHasUseClaim": false
+  },
+  "alertStillPresentBeforeEnd": 0,
+  "livePartial": {
+    "activeCard": true,
+    "monitoringBadge": "Surveillance active — traitement local",
+    "elapsed": "00:05",
+    "remaining": null,
+    "cameraBadge": "Surveillance active — traitement local",
+    "shellIndicator": true,
+    "scoreStatus": "Estimation partielle",
+    "scoreValue": "0",
+    "scoreActiveTime": "00:05",
+    "scoreFaceObserved": "00:00",
+    "scoreCoverage": "0,0 %",
+    "scorePhoneExposure": "100,0 %",
+    "scoreWeights": "Téléphone 100 % · Yeux 0 %",
+    "events": [
+      "Téléphone détectéEn coursScore max 0,801 · 5/5 échantillons positifsConfirmé à 01:53:01",
+      "Visage non détecté (indicateurs faciaux en pause)En coursSeuil 1,5 s · indicateurs faciaux suspendusConfirmé à 01:53:02"
+    ],
+    "frames": "22",
+    "alertsIssuedCounter": "1",
+    "video": {
+      "width": 640,
+      "height": 480,
+      "readyState": 4,
+      "paused": false,
+      "hasStream": true
+    },
+    "streams": 1,
+    "gumCalls": 1
+  },
+  "summary": {
+    "summaryPresent": true,
+    "summaryText": "Session terminéeRésumé conservé en mémoire — il ne sera pas retrouvé après rechargement tant que l’historique local n’est pas implémenté (Phase 7).Nouvelle sessionTest téléphoneTemps actif00:05Temps en pause00:00Durée prévueNon définieRésumé conservé en mémoire uniquement — aucune donnée enregistrée pour l’instant.Score de focusScore final de cette session (en mémoire).Estimation partielle0/ 100Formule focus-score-v1 · Calculé à 01:53:06Estimation comportementale basée sur les événements observés. Ne mesure pas l’attention, la fatigue ou l’état mental.Composante visage indisponible (temps avec visage observé insuffisant, couverture d’observation du visage insuffisante) : seul le téléphone visible est pris en compte, avec une pondération renormalisée à 100.Composantes du calculTout est calculé à partir des événements confirmés et de la couverture d’observation ; aucune pénalité cachée.Temps actif00:05Temps avec visage observé00:00Couverture du visage0,0 %Temps avec téléphone visible5,5 sTemps de fermeture prolongée des yeux0,0 sExposition téléphone100,0 %Exposition fermeture des yeux—Pondération utiliséeTéléphone 100 % · Yeux 0 %Points retirés — téléphone99,96Points retirés — yeux0,00Total des points retirés99,96Temps de concentration estimé (dérivé)00:00Événements confirmés comptabilisésTéléphone 1 · Yeux 0 · Visage absent 1 · Orientation 0Alertes émises1Événements confirmésSeu",
+    "scoreStatus": "Estimation partielle",
+    "scoreValue": "0",
+    "scoreBadge": "Estimation partielle",
+    "scoreActiveTime": "00:05",
+    "scoreFaceObserved": "00:00",
+    "scoreCoverage": "0,0 %",
+    "scorePhoneExposure": "100,0 %",
+    "scoreEyeExposure": "—",
+    "scoreWeights": "Téléphone 100 % · Yeux 0 %",
+    "scoreEstimated": "00:00",
+    "partialNote": "Composante visage indisponible (temps avec visage observé insuffisant, couverture d’observation du visage insuffisante) : seul le téléphone visible est pris en compte, avec une pondération renormalisée à 100.",
+    "eventsSummary": "Événements confirmésSeuls les événements confirmés après persistance temporelle apparaissent ici. Une détection isolée ne déclenche ni événement, ni alerte, ni comptage.Téléphone détectéTerminéScore max 0,801 · 5/5 échantillons positifsConfirmé à 01:53:01 · Durée observée : 5,5 sVisage non détecté (indicateurs faciaux en pause)TerminéSeuil 1,5 s · indicateurs faciaux suspendusConfirmé à 01:53:02 · Durée observée : 5,5 s",
+    "alertsSummary": "Téléphone détecté01:53:01Affichée · Son : Joué",
+    "limits": "Limites à garder en têteLe score est une estimation comportementale fondée uniquement sur le téléphone visible et la fermeture prolongée des yeux, pondérés par la couverture d’observation. La caméra n",
+    "summaryBlocks": [
+      "Temps actif00:05",
+      "Temps en pause00:00",
+      "Durée prévueNon définie",
+      "Temps actif00:05",
+      "Temps avec visage observé00:00",
+      "Couverture du visage0,0 %",
+      "Temps avec téléphone visible5,5 s",
+      "Temps de fermeture prolongée des yeux0,0 s",
+      "Exposition téléphone100,0 %",
+      "Exposition fermeture des yeux—",
+      "Pondération utiliséeTéléphone 100 % · Yeux 0 %",
+      "Points retirés — téléphone99,96",
+      "Points retirés — yeux0,00",
+      "Total des points retirés99,96",
+      "Temps de concentration estimé (dérivé)00:00",
+      "Événements confirmés comptabilisésTéléphone 1 · Yeux 0 · Visage absent 1 · Orientation 0",
+      "Alertes émises1"
+    ],
+    "activeCard": false,
+    "livePanel": false,
+    "shellIndicator": false,
+    "guardBlocked": 0
+  },
+  "finalTracks": [
+    [
+      "ended"
+    ]
+  ],
+  "network": {
+    "requestCount": 17,
+    "externalRequests": [],
+    "headerReports": [
+      {
+        "path": "/workers/vision.worker.js",
+        "status": 200,
+        "csp": "default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self'; connect-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; media-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'none'; frame-ancestors 'none'",
+        "coop": "same-origin",
+        "coep": "require-corp"
+      },
+      {
+        "path": "/wasm/mediapipe/vision_bundle.js",
+        "status": 200,
+        "csp": "default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self'; connect-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; media-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'none'; frame-ancestors 'none'",
+        "coop": "same-origin",
+        "coep": "require-corp"
+      },
+      {
+        "path": "/wasm/mediapipe/vision_wasm_internal.js",
+        "status": 200,
+        "csp": "default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self'; connect-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; media-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'none'; frame-ancestors 'none'",
+        "coop": "same-origin",
+        "coep": "require-corp"
+      },
+      {
+        "path": "/wasm/mediapipe/vision_wasm_internal.wasm",
+        "status": 200,
+        "csp": "default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self'; connect-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; media-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'none'; frame-ancestors 'none'",
+        "coop": "same-origin",
+        "coep": "require-corp"
+      },
+      {
+        "path": "/models/face_landmarker.task",
+        "status": 200,
+        "csp": "default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self'; connect-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; media-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'none'; frame-ancestors 'none'",
+        "coop": "same-origin",
+        "coep": "require-corp"
+      },
+      {
+        "path": "/wasm/mediapipe/vision_wasm_internal.js",
+        "status": 200,
+        "csp": "default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self'; connect-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; media-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'none'; frame-ancestors 'none'",
+        "coop": "same-origin",
+        "coep": "require-corp"
+      },
+      {
+        "path": "/wasm/mediapipe/vision_wasm_internal.wasm",
+        "status": 200,
+        "csp": "default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self'; connect-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; media-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'none'; frame-ancestors 'none'",
+        "coop": "same-origin",
+        "coep": "require-corp"
+      },
+      {
+        "path": "/models/efficientdet_lite0_int8.tflite",
+        "status": 200,
+        "csp": "default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self'; connect-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; media-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'none'; frame-ancestors 'none'",
+        "coop": "same-origin",
+        "coep": "require-corp"
+      }
+    ]
+  },
+  "consoleErrors": [
+    {
+      "type": "error",
+      "text": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU."
+    },
+    {
+      "type": "error",
+      "text": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU."
+    }
+  ],
+  "unexpectedConsoleErrors": [],
+  "pageErrors": [],
+  "guardBlocked": 0
+}

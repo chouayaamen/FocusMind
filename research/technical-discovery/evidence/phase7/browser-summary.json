@@ -1,0 +1,70 @@
+{
+  "phase": 7,
+  "date": "2026-12-25T15:18:11.575Z",
+  "environment": {
+    "platform": "win32",
+    "baseUrl": "http://127.0.0.1:4173",
+    "fixture": "face_open_obama.y4m",
+    "browserVersion": "159.0.4402.78"
+  },
+  "assertions": [
+    {
+      "name": "settings: thresholds + retention configured in the real Settings UI and persisted across a full reload",
+      "passed": true
+    },
+    {
+      "name": "session: active UI exposes Phase 7 scope note, saved checkpoint status and live available score",
+      "passed": true
+    },
+    {
+      "name": "session: completed summary is marked saved locally, score 100 available, camera tracks released",
+      "passed": true
+    },
+    {
+      "name": "indexeddb: only structured stores exist (no blobs/files) and no forbidden media keys are persisted",
+      "passed": true
+    },
+    {
+      "name": "lock: a second tab cannot start a session while another tab owns the cross-tab lock (real Web Locks), shows the French error and never opens the camera",
+      "passed": true
+    },
+    {
+      "name": "recovery: abrupt reload finalizes the active session as completed/interrupted from the last checkpoint (activeMs > 0, no extrapolation)",
+      "passed": true
+    },
+    {
+      "name": "restart: settings + completed and recovered sessions remain available after a full browser restart",
+      "passed": true
+    },
+    {
+      "name": "retention: old closed session is pruned on startup when retentionDays=7 and never appears in history",
+      "passed": true
+    },
+    {
+      "name": "export: JSON download has the local filename, ExportBundleV1 structure, sessions/settings, no media keys and no import",
+      "passed": true
+    },
+    {
+      "name": "delete: single-session deletion requires confirmation, cascades session/events/alerts, keeps settings and persists after reload",
+      "passed": true
+    },
+    {
+      "name": "delete-all: requires confirmation, clears sessions/events/alerts, restores default settings and persists after reload",
+      "passed": true
+    },
+    {
+      "name": "privacy/network: zero external requests, strict CSP/COOP/COEP on worker/WASM/model responses, no guard leaks, no app errors",
+      "passed": true
+    }
+  ],
+  "passed": 12,
+  "total": 12,
+  "externalRequests": [],
+  "unexpectedConsoleErrors": [],
+  "pageErrors": [],
+  "network": {
+    "launch1Requests": 65,
+    "launch2Requests": 106,
+    "headerReports": 16
+  }
+}

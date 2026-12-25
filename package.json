@@ -1,9 +1,9 @@
 {
   "name": "focusmind-ai",
   "private": true,
-  "version": "0.4.0",
+  "version": "1.0.0",
   "type": "module",
-  "description": "FocusMind AI — local-first study companion (Phase 4 application foundation)",
+  "description": "FocusMind AI - local-first study companion (v1.0.0 release candidate, QA and documentation)",
   "scripts": {
     "prepare-assets": "node scripts/prepare-assets.mjs",
     "dev": "vite",
@@ -40,6 +40,7 @@
     "eslint": "10.17.0",
     "eslint-plugin-react-hooks": "7.1.1",
     "eslint-plugin-react-refresh": "0.5.8",
+    "fake-indexeddb": "6.2.9",
     "globals": "17.15.1",
     "jsdom": "31.3.0",
     "prettier": "3.10.3",

@@ -1,0 +1,362 @@
+{
+  "scenario": "phase8_local_coach_real_sessions_and_assistant",
+  "browserVersion": "159.0.4402.78",
+  "fixture": "face_open_obama.y4m",
+  "emptyCoach": {
+    "emptyPresent": true,
+    "emptyText": "Pas encore assez de données pour le coachTerminez au moins une session d’étude pour obtenir des résumés et des recommandations fondés sur vos données locales. Le coach n’invente aucune donnée.Démarrer une session",
+    "localOnlyText": "Coach local déterministe — aucun LLM externe connectéLes recommandations, résumés et réponses de l’assistant sont calculés dans votre navigateur à partir de vos données locales. Aucune donnée n’est envoyée à un service externe et aucune image ni vidéo n’est utilisée. Un LLM externe optionnel n’est pas proposé dans cette version.",
+    "demoBanner": false,
+    "demoBadgeCount": 0,
+    "assistantPresent": false,
+    "recommendationsPresent": false,
+    "bodyHasDemonstration": false
+  },
+  "thresholds": {
+    "minActive": "5000",
+    "minFace": "1000"
+  },
+  "sessionOne": {
+    "live": {
+      "scoreStatus": "Estimation comportementale",
+      "scoreValue": "100",
+      "persistenceState": "saved",
+      "events": 0
+    },
+    "summary": {
+      "saveStatus": "Session enregistrée localementVous pouvez la retrouver dans l’historique de ce navigateur.",
+      "historyHref": "/history?session=7bf843b8-0b51-4ebe-9e6a-2a1869862538",
+      "scoreStatus": "Estimation comportementale",
+      "scoreValue": "100",
+      "summaryText": "Session terminéeSession terminée — retrouvez-la dans l’historique local.Voir le rapport dans l’historiqueNouvelle sessionMathématiquesRéviser le chapitre 4Temps actif00:05Temps en pause00:00Durée prévue10 minSession enregistrée localementVous pouvez la retrouver dans l’historique de ce navigateur.Score de focusScore final de cette session, enregistré localement.Estimation comportementale100/ 100Formule focus-score-v1 · Calculé à 16:33:38Estimation comportementale basée sur les événements observés. Ne mesure pas l’attention, la fatigue ou l’état mental.Composantes du calculTout est calculé à pa"
+    },
+    "trackStates": [
+      [
+        "ended"
+      ]
+    ]
+  },
+  "sessionTwo": {
+    "live": {
+      "scoreStatus": "Estimation comportementale",
+      "scoreValue": "100",
+      "persistenceState": "saved",
+      "events": 0
+    },
+    "summary": {
+      "saveStatus": "Session enregistrée localementVous pouvez la retrouver dans l’historique de ce navigateur.",
+      "historyHref": "/history?session=79edc4a0-dcd6-4b75-a467-66dcb1661350",
+      "scoreStatus": "Estimation comportementale",
+      "scoreValue": "100",
+      "summaryText": "Session terminéeSession terminée — retrouvez-la dans l’historique local.Voir le rapport dans l’historiqueNouvelle sessionPhysiqueFiches de révisionTemps actif00:05Temps en pause00:00Durée prévue10 minSession enregistrée localementVous pouvez la retrouver dans l’historique de ce navigateur.Score de focusScore final de cette session, enregistré localement.Estimation comportementale100/ 100Formule focus-score-v1 · Calculé à 16:33:44Estimation comportementale basée sur les événements observés. Ne mesure pas l’attention, la fatigue ou l’état mental.Composantes du calculTout est calculé à partir des"
+    },
+    "trackStates": [
+      [
+        "ended"
+      ]
+    ]
+  },
+  "storedSessions": [
+    {
+      "id": "79edc4a0-dcd6-4b75-a467-66dcb1661350",
+      "state": "completed",
+      "subject": "Physique",
+      "activeMs": 5058.9800000190735,
+      "score": 100,
+      "scoreStatus": "available",
+      "createdAt": 1798212818953
+    },
+    {
+      "id": "7bf843b8-0b51-4ebe-9e6a-2a1869862538",
+      "state": "completed",
+      "subject": "Mathématiques",
+      "activeMs": 5055.235000014305,
+      "score": 100,
+      "scoreStatus": "available",
+      "createdAt": 1798212812253
+    }
+  ],
+  "overview": {
+    "daily": {
+      "sessions": "2",
+      "active": "00:10",
+      "score": "100 / 100",
+      "estimatedFocus": "00:10",
+      "phoneEvents": "0",
+      "eyeEvents": "0"
+    },
+    "weeklyText": "Tendance hebdomadaireSemaine ISO en cours (lundi à dimanche, heure locale) comparée à la semaine précédente.Tendance hebdomadaireIndicateurCette semaineSemaine précédenteÉcartSessions20+2Temps actif00:1000:00+10,1 sScore100 / 100Données insuffisantes—Téléphone000Yeux fermés000Écart = cette semaine − semaine précédente.Quatre dernières semainesQuatre dernières semainesSemaine duSessionsTemps actifScoreTéléphoneYeux fermésSemaine du 30/11/2026000:00Données insuffisantes00Semaine du 07/12/2026000:00Données insuffisantes00Semaine du 14/12/2026000:00Données insuffisantes00Semaine du 21/12/2026200:10100 / 10000",
+    "weeklyComparisonText": "Tendance hebdomadaireIndicateurCette semaineSemaine précédenteÉcartSessions20+2Temps actif00:1000:00+10,1 sScore100 / 100Données insuffisantes—Téléphone000Yeux fermés000",
+    "fourWeekRows": 4,
+    "ruleIds": [
+      "positive_routine"
+    ],
+    "recommendation": {
+      "title": "Aucun événement pénalisant observé",
+      "text": "Aucun événement pénalisant observéObservationSur 2 session(s) notée(s) des 14 derniers jours, le score pondéré est de 100 / 100, sans événement « téléphone détecté » ni « yeux fermés de façon prolongée » confirmé.Piste de méthodeVous pourriez conserver votre préparation actuelle (matière et objectif renseignés avant de démarrer). Ce score reste une estimation comportementale basée sur les événements observés, pas une mesure de l’attention.Sources localesSession du 25/12/2026 — MathématiquesSession du 25/12/2026 — Physique",
+      "observation": "ObservationSur 2 session(s) notée(s) des 14 derniers jours, le score pondéré est de 100 / 100, sans événement « téléphone détecté » ni « yeux fermés de façon prolongée » confirmé.",
+      "suggestion": "Piste de méthodeVous pourriez conserver votre préparation actuelle (matière et objectif renseignés avant de démarrer). Ce score reste une estimation comportementale basée sur les événements observés, pas une mesure de l’attention.",
+      "sourceLinks": [
+        {
+          "text": "Session du 25/12/2026 — Mathématiques",
+          "href": "/history?session=7bf843b8-0b51-4ebe-9e6a-2a1869862538"
+        },
+        {
+          "text": "Session du 25/12/2026 — Physique",
+          "href": "/history?session=79edc4a0-dcd6-4b75-a467-66dcb1661350"
+        }
+      ],
+      "sourcesText": "Sources localesSession du 25/12/2026 — MathématiquesSession du 25/12/2026 — Physique"
+    },
+    "localOnlyText": "Coach local déterministe — aucun LLM externe connectéLes recommandations, résumés et réponses de l’assistant sont calculés dans votre navigateur à partir de vos données locales. Aucune donnée n’est envoyée à un service externe et aucune image ni vidéo n’est utilisée. Un LLM externe optionnel n’est pas proposé dans cette version.",
+    "disclaimerText": "Prudence des formulationsLe coach ne prétend pas connaître votre état mental. Les observations reposent uniquement sur les événements confirmés et les statistiques enregistrées localement ; les pistes sont des suggestions de méthode, pas un diagnostic ni une garantie de résultat.",
+    "demoBanner": false,
+    "demoBadgeCount": 0,
+    "assistantDescription": "Réponses déterministes calculées à partir de vos sessions locales uniquement. Aucun modèle externe, aucune requête réseau ; l’assistant indique quand les données sont insuffisantes.",
+    "assistantText": "Assistant localRéponses déterministes calculées à partir de vos sessions locales uniquement. Aucun modèle externe, aucune requête réseau ; l’assistant indique quand les données sont insuffisantes.Posez une question sur vos sessions locales : résumé du jour, semaine, matières, téléphone visible, yeux fermés, couverture du visage, score ou recommandations.Votre question sur vos sessions localesDemanderExemples de questionsRésume ma semaineCombien d’événements téléphone ?Quelle est ma couverture du visage ?Quelles recommandations ?"
+  },
+  "assistantWeekly": {
+    "exchangeCount": 1,
+    "questionText": "VousRésume ma semaineCoach localCette semaine : 2 session(s) terminée(s), 00:10 de temps actif, score 100 / 100. La semaine précédente : 0 session(s), 00:00, score Données insuffisantes. Écart de temps actif : +10,1 s ; écart de score : —.Sessions et événements locaux utilisésSession du 25/12/2026 —",
+    "answer": "Cette semaine : 2 session(s) terminée(s), 00:10 de temps actif, score 100 / 100. La semaine précédente : 0 session(s), 00:00, score Données insuffisantes. Écart de temps actif : +10,1 s ; écart de score : —.",
+    "sourceLinks": [
+      {
+        "text": "Session du 25/12/2026 — Mathématiques",
+        "href": "/history?session=7bf843b8-0b51-4ebe-9e6a-2a1869862538"
+      },
+      {
+        "text": "Session du 25/12/2026 — Physique",
+        "href": "/history?session=79edc4a0-dcd6-4b75-a467-66dcb1661350"
+      }
+    ],
+    "sourcesText": "Sessions et événements locaux utilisésSession du 25/12/2026 — MathématiquesSession du 25/12/2026 — Physique",
+    "subjectsText": null,
+    "recommendationsText": null,
+    "noExternalText": true
+  },
+  "assistantPhone": {
+    "exchangeCount": 2,
+    "questionText": "VousCombien d'événements téléphone ?Coach localSur les 14 derniers jours : 0 événement(s) « téléphone détecté » confirmé(s), sur 0 session(s) parmi 2 session(s) terminée(s), pour 00:00 avec téléphone visible dans le champ. Cela ne signifie pas qu’il est utilisé ; hors champ, il n’est pas détecté.Rép",
+    "answer": "Sur les 14 derniers jours : 0 événement(s) « téléphone détecté » confirmé(s), sur 0 session(s) parmi 2 session(s) terminée(s), pour 00:00 avec téléphone visible dans le champ. Cela ne signifie pas qu’il est utilisé ; hors champ, il n’est pas détecté.",
+    "sourceLinks": [],
+    "sourcesText": null,
+    "subjectsText": null,
+    "recommendationsText": null,
+    "noExternalText": true
+  },
+  "assistantRecommendations": {
+    "exchangeCount": 3,
+    "questionText": "VousQuelles recommandations ?Coach localSur les 14 derniers jours, 1 recommandation(s) sont déclenchées par les données locales :Aucun événement pénalisant observéSessions et événements locaux utilisésSession du 25/12/2026 — MathématiquesSession du 25/12/2026 — PhysiqueRéponse produite localement — ",
+    "answer": "Sur les 14 derniers jours, 1 recommandation(s) sont déclenchées par les données locales :",
+    "sourceLinks": [
+      {
+        "text": "Session du 25/12/2026 — Mathématiques",
+        "href": "/history?session=7bf843b8-0b51-4ebe-9e6a-2a1869862538"
+      },
+      {
+        "text": "Session du 25/12/2026 — Physique",
+        "href": "/history?session=79edc4a0-dcd6-4b75-a467-66dcb1661350"
+      }
+    ],
+    "sourcesText": "Sessions et événements locaux utilisésSession du 25/12/2026 — MathématiquesSession du 25/12/2026 — Physique",
+    "subjectsText": null,
+    "recommendationsText": "Aucun événement pénalisant observé",
+    "noExternalText": true
+  },
+  "assistantUnknown": {
+    "exchangeCount": 4,
+    "questionText": "VousRaconte-moi une blagueCoach localJe ne peux pas répondre de façon fiable à cette question avec les règles locales du coach. Essayez par exemple : « Résume ma semaine », « Combien d’événements téléphone ? », « Quelle est ma couverture du visage ? » ou « Quelles recommandations ? ».Réponse produit",
+    "answer": "Je ne peux pas répondre de façon fiable à cette question avec les règles locales du coach. Essayez par exemple : « Résume ma semaine », « Combien d’événements téléphone ? », « Quelle est ma couverture du visage ? » ou « Quelles recommandations ? ».",
+    "sourceLinks": [],
+    "sourcesText": null,
+    "subjectsText": null,
+    "recommendationsText": null,
+    "noExternalText": true
+  },
+  "assistantScore": {
+    "exchangeCount": 5,
+    "questionText": "VousQuel est mon score ?Coach localSur les 14 derniers jours : score de période 100 / 100, calculé sur 2 session(s) notée(s) (dont 0 partielle(s)) ; 0 session(s) exclue(s) faute de données suffisantes. Estimation comportementale basée sur les événements observés — ne mesure pas l’attention.Sessions ",
+    "answer": "Sur les 14 derniers jours : score de période 100 / 100, calculé sur 2 session(s) notée(s) (dont 0 partielle(s)) ; 0 session(s) exclue(s) faute de données suffisantes. Estimation comportementale basée sur les événements observés — ne mesure pas l’attention.",
+    "sourceLinks": [
+      {
+        "text": "Session du 25/12/2026 — Mathématiques",
+        "href": "/history?session=7bf843b8-0b51-4ebe-9e6a-2a1869862538"
+      },
+      {
+        "text": "Session du 25/12/2026 — Physique",
+        "href": "/history?session=79edc4a0-dcd6-4b75-a467-66dcb1661350"
+      }
+    ],
+    "sourcesText": "Sessions et événements locaux utilisésSession du 25/12/2026 — MathématiquesSession du 25/12/2026 — Physique",
+    "subjectsText": null,
+    "recommendationsText": null,
+    "noExternalText": true
+  },
+  "assistantSubjects": {
+    "exchangeCount": 6,
+    "questionText": "VousQuelles matières ai-je travaillées ?Coach localRépartition des 2 session(s) terminée(s) des 14 derniers jours par matière :Physique : 1 session(s), 00:05 de temps actif, score 100 / 100Mathématiques : 1 session(s), 00:05 de temps actif, score 100 / 100Sessions et événements locaux utilisésSessio",
+    "answer": "Répartition des 2 session(s) terminée(s) des 14 derniers jours par matière :",
+    "sourceLinks": [
+      {
+        "text": "Session du 25/12/2026 — Mathématiques",
+        "href": "/history?session=7bf843b8-0b51-4ebe-9e6a-2a1869862538"
+      },
+      {
+        "text": "Session du 25/12/2026 — Physique",
+        "href": "/history?session=79edc4a0-dcd6-4b75-a467-66dcb1661350"
+      }
+    ],
+    "sourcesText": "Sessions et événements locaux utilisésSession du 25/12/2026 — MathématiquesSession du 25/12/2026 — Physique",
+    "subjectsText": "Physique : 1 session(s), 00:05 de temps actif, score 100 / 100Mathématiques : 1 session(s), 00:05 de temps actif, score 100 / 100",
+    "recommendationsText": null,
+    "noExternalText": true
+  },
+  "guardBlocked": 0,
+  "trackStates": [
+    [
+      "ended"
+    ],
+    [
+      "ended"
+    ]
+  ],
+  "finalScroll": 0,
+  "consoleErrors": [
+    {
+      "type": "error",
+      "text": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU."
+    },
+    {
+      "type": "error",
+      "text": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU."
+    },
+    {
+      "type": "error",
+      "text": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU."
+    },
+    {
+      "type": "error",
+      "text": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU."
+    }
+  ],
+  "unexpectedConsoleErrors": [],
+  "pageErrors": [],
+  "network": {
+    "requestCount": 65,
+    "externalRequests": [],
+    "headerReports": [
+      {
+        "path": "/workers/vision.worker.js",
+        "status": 200,
+        "csp": "default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self'; connect-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; media-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'none'; frame-ancestors 'none'",
+        "coop": "same-origin",
+        "coep": "require-corp"
+      },
+      {
+        "path": "/wasm/mediapipe/vision_bundle.js",
+        "status": 200,
+        "csp": "default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self'; connect-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; media-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'none'; frame-ancestors 'none'",
+        "coop": "same-origin",
+        "coep": "require-corp"
+      },
+      {
+        "path": "/wasm/mediapipe/vision_wasm_internal.js",
+        "status": 200,
+        "csp": "default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self'; connect-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; media-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'none'; frame-ancestors 'none'",
+        "coop": "same-origin",
+        "coep": "require-corp"
+      },
+      {
+        "path": "/wasm/mediapipe/vision_wasm_internal.wasm",
+        "status": 200,
+        "csp": "default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self'; connect-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; media-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'none'; frame-ancestors 'none'",
+        "coop": "same-origin",
+        "coep": "require-corp"
+      },
+      {
+        "path": "/models/face_landmarker.task",
+        "status": 200,
+        "csp": "default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self'; connect-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; media-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'none'; frame-ancestors 'none'",
+        "coop": "same-origin",
+        "coep": "require-corp"
+      },
+      {
+        "path": "/wasm/mediapipe/vision_wasm_internal.js",
+        "status": 200,
+        "csp": "default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self'; connect-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; media-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'none'; frame-ancestors 'none'",
+        "coop": "same-origin",
+        "coep": "require-corp"
+      },
+      {
+        "path": "/wasm/mediapipe/vision_wasm_internal.wasm",
+        "status": 200,
+        "csp": "default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self'; connect-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; media-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'none'; frame-ancestors 'none'",
+        "coop": "same-origin",
+        "coep": "require-corp"
+      },
+      {
+        "path": "/models/efficientdet_lite0_int8.tflite",
+        "status": 200,
+        "csp": "default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self'; connect-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; media-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'none'; frame-ancestors 'none'",
+        "coop": "same-origin",
+        "coep": "require-corp"
+      },
+      {
+        "path": "/workers/vision.worker.js",
+        "status": 200,
+        "csp": "default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self'; connect-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; media-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'none'; frame-ancestors 'none'",
+        "coop": "same-origin",
+        "coep": "require-corp"
+      },
+      {
+        "path": "/wasm/mediapipe/vision_bundle.js",
+        "status": 200,
+        "csp": "default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self'; connect-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; media-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'none'; frame-ancestors 'none'",
+        "coop": "same-origin",
+        "coep": "require-corp"
+      },
+      {
+        "path": "/wasm/mediapipe/vision_wasm_internal.js",
+        "status": 200,
+        "csp": "default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self'; connect-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; media-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'none'; frame-ancestors 'none'",
+        "coop": "same-origin",
+        "coep": "require-corp"
+      },
+      {
+        "path": "/wasm/mediapipe/vision_wasm_internal.wasm",
+        "status": 200,
+        "csp": "default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self'; connect-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; media-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'none'; frame-ancestors 'none'",
+        "coop": "same-origin",
+        "coep": "require-corp"
+      },
+      {
+        "path": "/models/face_landmarker.task",
+        "status": 200,
+        "csp": "default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self'; connect-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; media-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'none'; frame-ancestors 'none'",
+        "coop": "same-origin",
+        "coep": "require-corp"
+      },
+      {
+        "path": "/wasm/mediapipe/vision_wasm_internal.js",
+        "status": 200,
+        "csp": "default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self'; connect-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; media-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'none'; frame-ancestors 'none'",
+        "coop": "same-origin",
+        "coep": "require-corp"
+      },
+      {
+        "path": "/wasm/mediapipe/vision_wasm_internal.wasm",
+        "status": 200,
+        "csp": "default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self'; connect-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; media-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'none'; frame-ancestors 'none'",
+        "coop": "same-origin",
+        "coep": "require-corp"
+      },
+      {
+        "path": "/models/efficientdet_lite0_int8.tflite",
+        "status": 200,
+        "csp": "default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self'; connect-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; media-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'none'; frame-ancestors 'none'",
+        "coop": "same-origin",
+        "coep": "require-corp"
+      }
+    ]
+  }
+}

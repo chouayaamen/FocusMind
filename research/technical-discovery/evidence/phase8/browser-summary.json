@@ -1,0 +1,65 @@
+{
+  "phase": 8,
+  "date": "2026-12-25T15:33:46.614Z",
+  "environment": {
+    "platform": "win32",
+    "baseUrl": "http://127.0.0.1:4173",
+    "fixture": "face_open_obama.y4m",
+    "browserVersion": "159.0.4402.78"
+  },
+  "assertions": [
+    {
+      "name": "coach empty state before data: local-only disclosure, no demo banner/badge, no invented recommendation or assistant",
+      "passed": true
+    },
+    {
+      "name": "real sessions: two clean face-fixture sessions are persisted as completed with an available score 100",
+      "passed": true
+    },
+    {
+      "name": "coach daily summary: 2 real sessions today, score 100, estimated focus present, 0 phone/eye events",
+      "passed": true
+    },
+    {
+      "name": "coach weekly trend: current week (2 sessions, score 100) vs previous week (0 / insufficient), 4-week table rendered",
+      "passed": true
+    },
+    {
+      "name": "recommendation: positive_routine is triggered only by the real data and cites both actual session IDs/dates/subjects with separated observation and method suggestion",
+      "passed": true
+    },
+    {
+      "name": "coach page has no demo data/banner and explicitly states local deterministic/no external LLM operation",
+      "passed": true
+    },
+    {
+      "name": "assistant weekly answer uses real local data and cites both actual session links",
+      "passed": true
+    },
+    {
+      "name": "assistant phone answer reports 0 confirmed phone events with cautious non-use wording",
+      "passed": true
+    },
+    {
+      "name": "assistant recommendations answer lists the local rule recommendation and score/subject answers use local values",
+      "passed": true
+    },
+    {
+      "name": "assistant refuses an unknown question without inventing facts or recommendations and without sources",
+      "passed": true
+    },
+    {
+      "name": "privacy/network: zero external requests during coach/assistant usage, strict CSP/COOP/COEP headers, guard blocked 0, no app errors, tracks released",
+      "passed": true
+    }
+  ],
+  "passed": 11,
+  "total": 11,
+  "externalRequests": [],
+  "unexpectedConsoleErrors": [],
+  "pageErrors": [],
+  "network": {
+    "requestCount": 65,
+    "headerReports": 16
+  }
+}

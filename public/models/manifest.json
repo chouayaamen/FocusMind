@@ -1,5 +1,5 @@
 {
-  "preparedAt": "2026-12-24T23:41:55.201Z",
+  "preparedAt": "2026-12-25T00:12:09.832Z",
   "purpose": "FocusMind AI Phase 5 self-hosted local vision assets (WASM + model weights)",
   "mediapipeWasm": [
     {
@@ -26,7 +26,7 @@
       "licenseNote": "Apache-2.0 declared by MediaPipe Face Landmarker model card (litert-community/MediaPipe-FaceLandmarker)",
       "size": 3758596,
       "sha256": "64184e229b263107bc2b804c6625db1341ff2bb731874b0bcc2fe6544e0bc9ff",
-      "downloadedNow": true
+      "downloadedNow": false
     },
     {
       "name": "efficientdet_lite0_int8.tflite",
@@ -35,7 +35,7 @@
       "licenseNote": "Apache-2.0 declared by MediaPipe EfficientDet-Lite0 model card (litert-community/MediaPipe-ObjectDetector-EfficientDet-Lite0)",
       "size": 4602795,
       "sha256": "0720bf247bd76e6594ea28fa9c6f7c5242be774818997dbbeffc4da460c723bb",
-      "downloadedNow": true
+      "downloadedNow": false
     }
   ]
 }

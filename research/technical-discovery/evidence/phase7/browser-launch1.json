@@ -1,0 +1,332 @@
+{
+  "browserVersion": "159.0.4402.78",
+  "settingsConfigured": {
+    "minScorableActiveMs": "5000",
+    "minFaceObservedMs": "1000",
+    "retention": "7",
+    "exportEnabled": true,
+    "deleteAllEnabled": true,
+    "rulesPersistenceNote": "Les règles et seuils sont enregistrés localement dans ce navigateur et appliqués aux nouvelles sessions."
+  },
+  "settingsAfterReload": {
+    "minScorableActiveMs": "5000",
+    "minFaceObservedMs": "1000",
+    "retention": "7",
+    "exportEnabled": true,
+    "deleteAllEnabled": true,
+    "rulesPersistenceNote": "Les règles et seuils sont enregistrés localement dans ce navigateur et appliqués aux nouvelles sessions."
+  },
+  "sessionOne": {
+    "liveState": {
+      "activeCard": true,
+      "elapsed": "00:05",
+      "persistenceStatus": "Enregistrée localement — dernier point de contrôle à 16:17:47.",
+      "persistenceState": "saved",
+      "scoreStatus": "Estimation comportementale",
+      "scoreValue": "100",
+      "scopeNoteTitle": "Périmètre de cette page (Phase 7)La session, les alertes et le score fonctionnent réellement. La session est enregistrée localement dans ce navigateur (IndexedDB) par points de contrôle et à la fin ; rien n’est envoyé en ligne.Aucune image ni vidéo n’est envoyée ou conservée.",
+      "streams": 1,
+      "gumCalls": 1
+    },
+    "pausedTracks": [
+      [
+        "ended"
+      ]
+    ],
+    "summaryState": {
+      "summaryPresent": true,
+      "saveStatusTestId": true,
+      "saveStatus": "Session enregistrée localementVous pouvez la retrouver dans l’historique de ce navigateur.",
+      "summaryText": "Session terminéeSession terminée — retrouvez-la dans l’historique local.Voir le rapport dans l’historiqueNouvelle sessionMathématiquesRéviser le chapitre 4Temps actif00:06Temps en pause00:00Durée prévue25 minSession enregistrée localementVous pouvez la retrouver dans l’historique de ce navigateur.Score de focusScore final de cette session, enregistré localement.Estimation comportementale100/ 100Formule focus-score-v1 · Calculé à 16:17:49Estimation comportementale basée sur les événements observés. Ne mesure pas l’attention, la fatigue ou l’état mental.Composantes du calculTout est calculé à partir des événements confirmés et de la couverture d’observation ; aucune pénalité cachée.Temps actif00:06Temps avec visage observé00:06Couverture du visage93,5 %Temps avec téléphone visible0,0 sTemps de fermeture prolongée des yeux0,0 sExposition téléphone0,0 %Exposition fermeture des yeux0,0 %Pondération utiliséeTéléphone 60 % · Yeux 40 %Points retirés — téléphone0,00Points retirés — yeux0,00Total des points retirés0,00Temps de concentration estimé (dérivé)00:06Événements confirmés comptabilisésTéléphone 0 · Yeux 0 · Visage absent 0 · Orientation 0Alertes émises0Événements confirmésSeuls les ",
+      "scoreStatus": "Estimation comportementale",
+      "scoreValue": "100",
+      "eventsSummary": "Événements confirmésSeuls les événements confirmés après persistance temporelle apparaissent ici. Une détection isolée ne déclenche ni événement, ni alerte, ni comptage.Aucun événement confirmé pendant cette session. Une observation propre ne prouve pas l’absence de distraction hors champ.",
+      "alertsSummary": "Aucune alerte émise pendant cette session.",
+      "historyHref": "/history?session=11cb195e-128d-4f01-ab1c-c08d3c5d7cc7",
+      "livePanel": false,
+      "activeCard": false,
+      "streams": 2
+    },
+    "trackStatesAfterSummary": [
+      [
+        "ended"
+      ],
+      [
+        "ended"
+      ]
+    ],
+    "sessionOneId": "11cb195e-128d-4f01-ab1c-c08d3c5d7cc7",
+    "completedRecord": {
+      "id": "11cb195e-128d-4f01-ab1c-c08d3c5d7cc7",
+      "state": "completed",
+      "endReason": "user",
+      "activeMs": 6958.930000066757,
+      "pausedMs": 367.2999999523163,
+      "createdAt": 1798211860368,
+      "appVersion": "0.7.0",
+      "score": {
+        "score": 100,
+        "status": "available",
+        "formulaVersion": "focus-score-v1",
+        "inputs": {
+          "activeMs": 6958.930000066757,
+          "faceObservedMs": 6506,
+          "phoneDetectedMs": 0,
+          "prolongedEyesClosedMs": 0
+        },
+        "faceCoverageRatio": 0.9349138445044839,
+        "phoneExposure": 0,
+        "eyeClosureExposure": 0,
+        "effectiveWeights": {
+          "phone": 60,
+          "eyes": 40
+        },
+        "penalty": {
+          "phonePoints": 0,
+          "eyePoints": 0,
+          "totalPoints": 0
+        },
+        "coverage": {
+          "activeMs": 6958.930000066757,
+          "faceObservedMs": 6506,
+          "faceCoverageRatio": 0.9349138445044839,
+          "faceComponentAvailable": true,
+          "faceComponentReasons": [
+            "face_component_available"
+          ]
+        },
+        "estimatedFocusMs": 6959,
+        "computedAt": 1798211869628
+      }
+    }
+  },
+  "idbAfterSessionOne": {
+    "stores": [
+      "alerts",
+      "events",
+      "meta",
+      "sessions",
+      "settings"
+    ],
+    "forbiddenKeys": [],
+    "sessionCount": 1,
+    "eventCount": 0,
+    "alertCount": 0
+  },
+  "lockAttempt": {
+    "errorText": "Une session est déjà active dans un autre onglet. Terminez-la avant d’en démarrer une nouvelle ici.",
+    "activeCard": false,
+    "gumCalls": 0,
+    "selectedSessionError": "Une session est déjà active dans un autre onglet. Terminez-la avant d’en démarrer une nouvelle ici."
+  },
+  "sessionTwoBeforeReload": {
+    "activeCard": true,
+    "elapsed": "00:07",
+    "persistenceStatus": "Enregistrée localement — dernier point de contrôle à 16:17:55.",
+    "persistenceState": "saved",
+    "scoreStatus": "Estimation comportementale",
+    "scoreValue": "100",
+    "scopeNoteTitle": "Périmètre de cette page (Phase 7)La session, les alertes et le score fonctionnent réellement. La session est enregistrée localement dans ce navigateur (IndexedDB) par points de contrôle et à la fin ; rien n’est envoyé en ligne.Aucune image ni vidéo n’est envoyée ou conservée.",
+    "streams": 3,
+    "gumCalls": 3
+  },
+  "reloadIdb": {
+    "sessionCount": 2,
+    "nonTerminal": 0,
+    "recovered": {
+      "id": "da610051-f08d-49e5-92ca-804b62221a72",
+      "state": "completed",
+      "endReason": "interrupted",
+      "recoveredAt": 1798211878356,
+      "endedAt": 1798211875681,
+      "lastCheckpointAt": 1798211875681,
+      "activeMs": 5004.370000004768,
+      "pausedMs": 0,
+      "computedAt": 1798211875681,
+      "score": {
+        "score": 100,
+        "status": "available",
+        "formulaVersion": "focus-score-v1",
+        "inputs": {
+          "activeMs": 5004.370000004768,
+          "faceObservedMs": 4755,
+          "phoneDetectedMs": 0,
+          "prolongedEyesClosedMs": 0
+        },
+        "faceCoverageRatio": 0.9501695518108112,
+        "phoneExposure": 0,
+        "eyeClosureExposure": 0,
+        "effectiveWeights": {
+          "phone": 60,
+          "eyes": 40
+        },
+        "penalty": {
+          "phonePoints": 0,
+          "eyePoints": 0,
+          "totalPoints": 0
+        },
+        "coverage": {
+          "activeMs": 5004.370000004768,
+          "faceObservedMs": 4755,
+          "faceCoverageRatio": 0.9501695518108112,
+          "faceComponentAvailable": true,
+          "faceComponentReasons": [
+            "face_component_available"
+          ]
+        },
+        "estimatedFocusMs": 5004,
+        "computedAt": 1798211875681
+      }
+    }
+  },
+  "recoveredNotice": {
+    "present": true,
+    "text": "Sessions récupérées1 session(s) interrompue(s) ont été récupérées au dernier point de contrôle et ajoutées à l’historique."
+  },
+  "tracks": [
+    [
+      "ended"
+    ],
+    [
+      "ended"
+    ]
+  ],
+  "collectors": {
+    "requestCount": 65,
+    "externalRequests": [],
+    "headerReports": [
+      {
+        "path": "/workers/vision.worker.js",
+        "status": 200,
+        "csp": "default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self'; connect-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; media-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'none'; frame-ancestors 'none'",
+        "coop": "same-origin",
+        "coep": "require-corp"
+      },
+      {
+        "path": "/wasm/mediapipe/vision_bundle.js",
+        "status": 200,
+        "csp": "default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self'; connect-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; media-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'none'; frame-ancestors 'none'",
+        "coop": "same-origin",
+        "coep": "require-corp"
+      },
+      {
+        "path": "/wasm/mediapipe/vision_wasm_internal.js",
+        "status": 200,
+        "csp": "default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self'; connect-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; media-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'none'; frame-ancestors 'none'",
+        "coop": "same-origin",
+        "coep": "require-corp"
+      },
+      {
+        "path": "/wasm/mediapipe/vision_wasm_internal.wasm",
+        "status": 200,
+        "csp": "default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self'; connect-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; media-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'none'; frame-ancestors 'none'",
+        "coop": "same-origin",
+        "coep": "require-corp"
+      },
+      {
+        "path": "/models/face_landmarker.task",
+        "status": 200,
+        "csp": "default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self'; connect-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; media-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'none'; frame-ancestors 'none'",
+        "coop": "same-origin",
+        "coep": "require-corp"
+      },
+      {
+        "path": "/wasm/mediapipe/vision_wasm_internal.js",
+        "status": 200,
+        "csp": "default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self'; connect-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; media-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'none'; frame-ancestors 'none'",
+        "coop": "same-origin",
+        "coep": "require-corp"
+      },
+      {
+        "path": "/wasm/mediapipe/vision_wasm_internal.wasm",
+        "status": 200,
+        "csp": "default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self'; connect-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; media-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'none'; frame-ancestors 'none'",
+        "coop": "same-origin",
+        "coep": "require-corp"
+      },
+      {
+        "path": "/models/efficientdet_lite0_int8.tflite",
+        "status": 200,
+        "csp": "default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self'; connect-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; media-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'none'; frame-ancestors 'none'",
+        "coop": "same-origin",
+        "coep": "require-corp"
+      },
+      {
+        "path": "/workers/vision.worker.js",
+        "status": 200,
+        "csp": "default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self'; connect-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; media-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'none'; frame-ancestors 'none'",
+        "coop": "same-origin",
+        "coep": "require-corp"
+      },
+      {
+        "path": "/wasm/mediapipe/vision_bundle.js",
+        "status": 200,
+        "csp": "default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self'; connect-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; media-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'none'; frame-ancestors 'none'",
+        "coop": "same-origin",
+        "coep": "require-corp"
+      },
+      {
+        "path": "/wasm/mediapipe/vision_wasm_internal.js",
+        "status": 200,
+        "csp": "default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self'; connect-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; media-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'none'; frame-ancestors 'none'",
+        "coop": "same-origin",
+        "coep": "require-corp"
+      },
+      {
+        "path": "/wasm/mediapipe/vision_wasm_internal.wasm",
+        "status": 200,
+        "csp": "default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self'; connect-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; media-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'none'; frame-ancestors 'none'",
+        "coop": "same-origin",
+        "coep": "require-corp"
+      },
+      {
+        "path": "/models/face_landmarker.task",
+        "status": 200,
+        "csp": "default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self'; connect-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; media-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'none'; frame-ancestors 'none'",
+        "coop": "same-origin",
+        "coep": "require-corp"
+      },
+      {
+        "path": "/wasm/mediapipe/vision_wasm_internal.js",
+        "status": 200,
+        "csp": "default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self'; connect-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; media-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'none'; frame-ancestors 'none'",
+        "coop": "same-origin",
+        "coep": "require-corp"
+      },
+      {
+        "path": "/wasm/mediapipe/vision_wasm_internal.wasm",
+        "status": 200,
+        "csp": "default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self'; connect-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; media-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'none'; frame-ancestors 'none'",
+        "coop": "same-origin",
+        "coep": "require-corp"
+      },
+      {
+        "path": "/models/efficientdet_lite0_int8.tflite",
+        "status": 200,
+        "csp": "default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self'; connect-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; media-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'none'; frame-ancestors 'none'",
+        "coop": "same-origin",
+        "coep": "require-corp"
+      }
+    ],
+    "consoleErrors": [
+      {
+        "type": "error",
+        "text": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU."
+      },
+      {
+        "type": "error",
+        "text": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU."
+      },
+      {
+        "type": "error",
+        "text": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU."
+      },
+      {
+        "type": "error",
+        "text": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU."
+      }
+    ],
+    "unexpectedConsoleErrors": [],
+    "pageErrors": []
+  }
+}

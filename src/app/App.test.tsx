@@ -16,12 +16,12 @@ const routeCases = [
 
 describe('App shell and routing', () => {
   it.each(routeCases)(
-    'renders $path with its French page title and mandatory demo disclosure',
+    'renders $path with its French page title and no demo-disclosure banner',
     async ({ path, heading }) => {
       renderWithRouter(<AppRoutes />, [path]);
 
       expect(await screen.findByRole('heading', { level: 1, name: heading })).toBeInTheDocument();
-      expect(screen.getByTestId('demo-banner')).toHaveTextContent(copy.demo.bannerTitle);
+      expect(screen.queryByTestId('demo-banner')).not.toBeInTheDocument();
       expect(screen.getByRole('navigation', { name: copy.nav.label })).toBeInTheDocument();
       expect(screen.getByRole('main')).toHaveAttribute('id', 'main-content');
       expect(screen.getByRole('link', { name: copy.nav.skipToContent })).toHaveAttribute(
@@ -80,26 +80,22 @@ describe('App shell and routing', () => {
     expect(screen.getByRole('link', { name: copy.errors.backHome })).toHaveAttribute('href', '/');
   });
 
-  it('filters demo history sessions and shows an empty state when nothing matches', async () => {
-    const user = userEvent.setup();
+  it('shows the real empty state on History when no session is stored', async () => {
     renderWithRouter(<AppRoutes />, ['/history']);
     await screen.findByRole('heading', { level: 1, name: copy.pages.history.title });
-
-    const filter = screen.getByRole('searchbox', { name: copy.pages.history.filterLabel });
-    await user.type(filter, 'Histoire');
-    expect(screen.getByText('Chronologie Guerre froide')).toBeInTheDocument();
-    expect(screen.queryByText('Réviser les intégrales')).not.toBeInTheDocument();
-
-    await user.clear(filter);
-    await user.type(filter, 'introuvable-xyz');
-    expect(screen.getByText(copy.pages.history.noResultsTitle)).toBeInTheDocument();
+    expect(await screen.findByText(copy.pages.history.emptyTitle)).toBeInTheDocument();
+    expect(screen.queryByTestId('demo-banner')).not.toBeInTheDocument();
   });
 
-  it('shows clearly labeled demo values on the dashboard', async () => {
+  it('shows real zero/insufficient values and no demo disclosure on an empty Dashboard', async () => {
     renderWithRouter(<AppRoutes />, ['/']);
     await screen.findByRole('heading', { level: 1, name: copy.pages.dashboard.title });
-    expect(screen.getAllByText(copy.demo.badge).length).toBeGreaterThan(0);
-    expect(screen.getByText('82 / 100')).toBeInTheDocument();
+    expect(await screen.findByTestId('dashboard-period-score')).toHaveTextContent(
+      copy.score.notAvailable,
+    );
+    expect(screen.getByText(copy.pages.dashboard.recentSessionsEmptyTitle)).toBeInTheDocument();
     expect(screen.getByText(copy.common.scoreDisclaimer)).toBeInTheDocument();
+    expect(screen.queryByTestId('demo-banner')).not.toBeInTheDocument();
+    expect(screen.queryByText(copy.demo.badge)).not.toBeInTheDocument();
   });
 });

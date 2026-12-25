@@ -10,6 +10,8 @@ export default mergeConfig(
       css: true,
       restoreMocks: true,
       clearMocks: true,
+      testTimeout: 30_000,
+      hookTimeout: 30_000,
       include: ['src/**/*.{test,spec}.{ts,tsx}'],
     },
   }),

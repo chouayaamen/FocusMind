@@ -1,0 +1,93 @@
+{
+  "createdAt": "2026-12-25T00:53:08.096Z",
+  "baseUrl": "http://127.0.0.1:4173",
+  "browsers": {
+    "face": "159.0.4402.78",
+    "phone": "159.0.4402.78"
+  },
+  "passed": true,
+  "passedCount": 20,
+  "totalCount": 20,
+  "assertions": [
+    {
+      "name": "face: settings thresholds configured in memory through the Settings UI (5000 ms active / 1000 ms face)",
+      "passed": true
+    },
+    {
+      "name": "face: live session shows monitoring active, 640x480 preview, shell stop indicator and 4 Hz frames",
+      "passed": true
+    },
+    {
+      "name": "face: live and final Focus Score available (100) with face coverage, no confirmed events and no alert on clean face fixture",
+      "passed": true
+    },
+    {
+      "name": "face: live score exposes explainable components, weights and disclaimer",
+      "passed": true
+    },
+    {
+      "name": "face: pause releases camera tracks, removes shell indicator, freezes active timer and shows paused state",
+      "passed": true
+    },
+    {
+      "name": "face: resume acquires a second explicit camera stream, previous tracks stay ended, worker is reused and timer continues",
+      "passed": true
+    },
+    {
+      "name": "face: ending finalizes the in-memory summary with active/paused times, score and memory-only notes; all tracks released",
+      "passed": true
+    },
+    {
+      "name": "face: hidden-tab visibilitychange auto-pauses (tab_hidden reason), releases camera and never auto-resumes on visible",
+      "passed": true
+    },
+    {
+      "name": "face: zero external network requests and no guard-blocked leaks",
+      "passed": true
+    },
+    {
+      "name": "face: strict CSP + COOP/COEP headers present on worker, WASM and model responses",
+      "passed": true
+    },
+    {
+      "name": "face: every acquired camera track is released (readyState ended)",
+      "passed": true
+    },
+    {
+      "name": "phone: explicit click unlocks audio (preference ON, unlocked state shown) before any session",
+      "passed": true
+    },
+    {
+      "name": "phone: confirmed visible-phone event raises exactly one accessible visual alert with cautious wording and played sound",
+      "passed": true
+    },
+    {
+      "name": "phone: visual alert is dismissible and stays dismissed for the same event occurrence (no repeat alert)",
+      "passed": true
+    },
+    {
+      "name": "phone: live and final score are partial (face unavailable), phone exposure > 50 % and weights renormalized to phone 100",
+      "passed": true
+    },
+    {
+      "name": "phone: summary lists ended phone and face-absent events and the alert delivery channels (visual shown + sound played)",
+      "passed": true
+    },
+    {
+      "name": "phone: ending releases all camera tracks and removes live monitoring UI",
+      "passed": true
+    },
+    {
+      "name": "phone: zero external network requests and no guard-blocked leaks",
+      "passed": true
+    },
+    {
+      "name": "phone: strict CSP + COOP/COEP headers present on worker, WASM and model responses",
+      "passed": true
+    },
+    {
+      "name": "phone: every acquired camera track is released (readyState ended)",
+      "passed": true
+    }
+  ]
+}

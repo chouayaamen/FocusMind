@@ -2,7 +2,7 @@
 
 | Field | Value |
 | --- | --- |
-| Status | Phase 2 prototypes executed 2026-12-24/25 — **Gate 2 pending owner decisions (OQ-31 telemetry, revised OQ-18 detector, OQ-20 corpus); Phase 3 not started** |
+| Status | Phases 1–8 completed and owner-approved (Gates 1–8); Phases 9–10 implemented and verified locally — **Gates 9–10 pending owner sign-off**; see `PHASE8_VALIDATION.md`, `PHASE9_VALIDATION.md`, `PHASE10_VALIDATION.md` |
 | Scope | Phase 1 technical research and license verification for FocusMind AI |
 | Rule | No package installs, no model/large-dataset downloads, no application code until the relevant phase and decision are approved |
 

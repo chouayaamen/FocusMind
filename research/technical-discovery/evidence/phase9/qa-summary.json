@@ -1,0 +1,134 @@
+{
+  "phase": 9,
+  "date": "2026-12-25T15:49:32.034Z",
+  "environment": {
+    "platform": "win32",
+    "baseUrl": "http://127.0.0.1:4173",
+    "browserVersion": "159.0.4402.78"
+  },
+  "assertions": [
+    {
+      "name": "camera errors: permission denied, missing camera and busy/unreadable each show the specific French message + code, no active indicator and discard returns to form",
+      "passed": true
+    },
+    {
+      "name": "camera stream loss mid-session: track ended maps to CAMERA_TRACK_ENDED, releases all tracks and discard returns to form",
+      "passed": true
+    },
+    {
+      "name": "baseline clean face session: available score 100, > 5 Hz-equivalent sampled frames, zero worker/stale errors, tracks ended",
+      "passed": true
+    },
+    {
+      "name": "accessibility: all six routes (4 viewports) have one h1, labelled landmarks/skip link, accessible control names, labelled fields and labelled charts",
+      "passed": true
+    },
+    {
+      "name": "accessibility: no horizontal overflow at 1440/1024/768/390 px across all routes and no text contrast violations",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "accessibility: keyboard Tab starts at the skip link, reaches distinct interactive controls with focus-visible, and mobile menu opens/closes (Escape)",
+      "passed": true
+    },
+    {
+      "name": "robustness: all 9 local fixture scenarios run cleanly (frames sampled, 0 worker errors, tracks released, zero external requests/errors)",
+      "passed": true
+    },
+    {
+      "name": "robustness: glasses, far face, low light and rotated-pose fixtures produce no false phone/eye events and no worker errors",
+      "passed": true
+    },
+    {
+      "name": "robustness: closed-eyes fixture confirms sustained eyes_closed_prolonged event with cautious text and no phone event",
+      "passed": true
+    },
+    {
+      "name": "phone positive control (phone_burst_hold): visual alert appears with cautious wording, exactly one phone event, track released",
+      "passed": true
+    },
+    {
+      "name": "phone limitation documented: alternate-position positive fixture (phone_hand_artem, corpus score 0.027 < 0.20) produces no confirmed phone event and no error (known model recall limit)",
+      "passed": true
+    },
+    {
+      "name": "no-face/no-phone scene: face_absent informational event confirmed, no phone/eye events, no penalty-only error",
+      "passed": true
+    },
+    {
+      "name": "performance (normal CPU): clean 10 s session completes available score 100, effective sampling >= 2.5 fps, 0 worker errors, no stale frames, tracks released",
+      "passed": true
+    },
+    {
+      "name": "performance (normal CPU): skipped ratio <= 25 %, main-thread long tasks <= 5, post-GC heap growth bounded (< 30 MB) and task CPU ratio recorded",
+      "passed": true
+    },
+    {
+      "name": "performance (4x CPU throttling emulated modest device): session remains functional, completes and saves, >= 1.0 fps equivalent, 0 worker errors/page errors, tracks released",
+      "passed": true
+    },
+    {
+      "name": "network/privacy: zero external requests across all scenarios, strict CSP/COOP/COEP on worker/WASM/model responses, guard blocked 0, no app errors",
+      "passed": true
+    }
+  ],
+  "passed": 16,
+  "total": 16,
+  "externalRequests": [],
+  "unexpectedConsoleErrors": [],
+  "pageErrors": [],
+  "network": {
+    "headerReports": 104
+  },
+  "performance": {
+    "normal": {
+      "effectiveFps": 4.02,
+      "skippedRatio": 0,
+      "longTasks": {
+        "count": 0,
+        "maxDurationMs": 0
+      },
+      "heapDeltaAfterGcBytes": 164104,
+      "taskCpuRatio": 0.026,
+      "activeMs": 10947.069999933243
+    },
+    "throttled4x": {
+      "effectiveFps": 4.04,
+      "skippedRatio": 0,
+      "longTasks": {
+        "count": 0,
+        "maxDurationMs": 0
+      },
+      "heapDeltaAfterGcBytes": 197476,
+      "taskCpuRatio": 0.141,
+      "activeMs": 9645.985000014305
+    }
+  },
+  "accessibility": {
+    "routesAudited": 6,
+    "viewports": [
+      1440,
+      1024,
+      768,
+      390
+    ],
+    "unnamedControls": 0,
+    "unlabeledFields": 0,
+    "chartLabelIssues": 0,
+    "horizontalOverflow": 0,
+    "contrastIssues": 0,
+    "keyboardStops": [
+      "Aller au contenu principal",
+      "Tableau de bord",
+      "Session d’étude",
+      "Analytique",
+      "Historique",
+      "Coach IA",
+      "Paramètres",
+      "",
+      "",
+      ""
+    ]
+  }
+}

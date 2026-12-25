@@ -1,0 +1,117 @@
+{
+  "createdAt": "2026-12-25T00:11:24.294Z",
+  "baseUrl": "http://127.0.0.1:4173",
+  "browsers": {
+    "face": "159.0.4402.78",
+    "phone": "159.0.4402.78"
+  },
+  "passed": true,
+  "passedCount": 26,
+  "totalCount": 26,
+  "assertions": [
+    {
+      "name": "face: secure local-only runtime (secure context, cross-origin isolated, guard installed)",
+      "passed": true
+    },
+    {
+      "name": "face: one explicit getUserMedia call with video-only 640x480 ideal constraints",
+      "passed": true
+    },
+    {
+      "name": "face: worker and both models initialize and analysis reaches running state",
+      "passed": true
+    },
+    {
+      "name": "face: frames are sampled near 4 Hz (>= 8 frames in the ~3.6 s sampling window)",
+      "passed": true
+    },
+    {
+      "name": "face: stopping analysis keeps the camera active and removes live tiles",
+      "passed": true
+    },
+    {
+      "name": "face: global stop releases the track and clears preview + active indicator",
+      "passed": true
+    },
+    {
+      "name": "face: zero external network requests (network guard + CSP)",
+      "passed": true
+    },
+    {
+      "name": "face: strict CSP + COOP/COEP headers on worker, WASM and model responses",
+      "passed": true
+    },
+    {
+      "name": "face: no page errors or unexpected console errors (only vendor TFLite INFO logs)",
+      "passed": true
+    },
+    {
+      "name": "phone: secure local-only runtime (secure context, cross-origin isolated, guard installed)",
+      "passed": true
+    },
+    {
+      "name": "phone: one explicit getUserMedia call with video-only 640x480 ideal constraints",
+      "passed": true
+    },
+    {
+      "name": "phone: worker and both models initialize and analysis reaches running state",
+      "passed": true
+    },
+    {
+      "name": "phone: frames are sampled near 4 Hz (>= 8 frames in the ~3.6 s sampling window)",
+      "passed": true
+    },
+    {
+      "name": "phone: stopping analysis keeps the camera active and removes live tiles",
+      "passed": true
+    },
+    {
+      "name": "phone: global stop releases the track and clears preview + active indicator",
+      "passed": true
+    },
+    {
+      "name": "phone: zero external network requests (network guard + CSP)",
+      "passed": true
+    },
+    {
+      "name": "phone: strict CSP + COOP/COEP headers on worker, WASM and model responses",
+      "passed": true
+    },
+    {
+      "name": "phone: no page errors or unexpected console errors (only vendor TFLite INFO logs)",
+      "passed": true
+    },
+    {
+      "name": "face fixture: face detected and cautious eye indicators exposed (blink average + EAR)",
+      "passed": true
+    },
+    {
+      "name": "face fixture: no phone false positive at threshold 0.20 (Phase 2 fixture score 0.0)",
+      "passed": true
+    },
+    {
+      "name": "phone fixture: visible phone confirmed as observation after multi-frame persistence (never \"in use\")",
+      "passed": true
+    },
+    {
+      "name": "phone fixture: absence of face confirmed as informational after 1.5 s and suspended face indicators",
+      "passed": true
+    },
+    {
+      "name": "phone fixture: active events are closed as ended when analysis stops",
+      "passed": true
+    },
+    {
+      "name": "extra: denied permission shows a precise recoverable CAMERA_PERMISSION_DENIED error with no preview or monitoring indicator",
+      "passed": true
+    },
+    {
+      "name": "extra: stopping from the shell indicator while analysis runs stops worker + camera, releases the track and shows no error",
+      "passed": true
+    },
+    {
+      "name": "extra: missing local model yields explicit VISION_MODEL_LOAD_FAILED, stops camera, releases track and makes zero external requests",
+      "passed": true
+    }
+  ]
+}

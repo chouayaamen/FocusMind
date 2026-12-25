@@ -23,7 +23,7 @@ const iconByVariant: Record<AlertVariant, ReactNode> = {
 export interface AlertProps extends Omit<HTMLAttributes<HTMLDivElement>, 'role'> {
   variant?: AlertVariant;
   title?: string;
-  role?: 'status' | 'alert' | 'note';
+  role?: 'status' | 'alert' | 'note' | 'alertdialog';
 }
 
 export function Alert({

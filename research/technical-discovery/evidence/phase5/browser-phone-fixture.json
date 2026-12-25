@@ -1,0 +1,272 @@
+{
+  "fixture": "phone_burst_hold.y4m",
+  "browserVersion": "159.0.4402.78",
+  "baseUrl": "http://127.0.0.1:4173",
+  "initial": {
+    "isSecureContext": true,
+    "crossOriginIsolated": true,
+    "guardInstalled": true,
+    "guardBlocked": 0,
+    "visionStatus": "Analyse arrêtée"
+  },
+  "cameraActive": {
+    "cameraStatus": "Caméra active — traitement local uniquement",
+    "activeIndicator": "Caméra active — traitement localArrêter la caméra",
+    "gumCalls": 1,
+    "constraints": {
+      "audio": false,
+      "video": {
+        "width": {
+          "ideal": 640
+        },
+        "height": {
+          "ideal": 480
+        }
+      }
+    },
+    "video": {
+      "width": 640,
+      "height": 480,
+      "readyState": 4,
+      "paused": false,
+      "muted": true
+    }
+  },
+  "runningAfterMs": 856,
+  "samples": [
+    {
+      "visionStatus": "Analyse locale active",
+      "initSummary": "Initialisation : 794 ms (visage 561 ms, téléphone 233 ms) — worker classique.",
+      "face": "VisageNon détectéAbsence en cours de vérificationL’absence de visage n’est pas comptée comme une distraction.",
+      "eyes": "YeuxIndicateurs suspendus (visage non détecté)Clignements (moyenne lissée)—Ouverture des yeux (EAR lissé)—Un clignement normal court n’est jamais signalé.",
+      "phone": "Téléphone visibleTéléphone détecté (observation)Score max sur la fenêtre0,801Dernier score0,801Seuil0,20Seuil 0,20 et persistance multi-images. Un téléphone visible n’implique pas qu’il soit utilisé ; hors champ, il n’est pas détecté.",
+      "perf": "Performance et filesInférence visage11 msInférence téléphone75 msAller-retour86 msImages analysées3Ignorées (occupé)0Obsolètes ignorées0Erreurs worker0",
+      "framesCaptured": "3",
+      "events": [
+        "Téléphone détectéEn coursScore max 0,801 · 3/5 échantillons positifsConfirmé à 01:11:11"
+      ]
+    },
+    {
+      "visionStatus": "Analyse locale active",
+      "initSummary": "Initialisation : 794 ms (visage 561 ms, téléphone 233 ms) — worker classique.",
+      "face": "VisageNon détectéAbsence en cours de vérificationL’absence de visage n’est pas comptée comme une distraction.",
+      "eyes": "YeuxIndicateurs suspendus (visage non détecté)Clignements (moyenne lissée)—Ouverture des yeux (EAR lissé)—Un clignement normal court n’est jamais signalé.",
+      "phone": "Téléphone visibleTéléphone détecté (observation)Score max sur la fenêtre0,801Dernier score0,801Seuil0,20Seuil 0,20 et persistance multi-images. Un téléphone visible n’implique pas qu’il soit utilisé ; hors champ, il n’est pas détecté.",
+      "perf": "Performance et filesInférence visage10 msInférence téléphone82 msAller-retour92 msImages analysées4Ignorées (occupé)0Obsolètes ignorées0Erreurs worker0",
+      "framesCaptured": "4",
+      "events": [
+        "Téléphone détectéEn coursScore max 0,801 · 3/5 échantillons positifsConfirmé à 01:11:11"
+      ]
+    },
+    {
+      "visionStatus": "Analyse locale active",
+      "initSummary": "Initialisation : 794 ms (visage 561 ms, téléphone 233 ms) — worker classique.",
+      "face": "VisageNon détectéAbsence en cours de vérificationL’absence de visage n’est pas comptée comme une distraction.",
+      "eyes": "YeuxIndicateurs suspendus (visage non détecté)Clignements (moyenne lissée)—Ouverture des yeux (EAR lissé)—Un clignement normal court n’est jamais signalé.",
+      "phone": "Téléphone visibleTéléphone détecté (observation)Score max sur la fenêtre0,801Dernier score0,801Seuil0,20Seuil 0,20 et persistance multi-images. Un téléphone visible n’implique pas qu’il soit utilisé ; hors champ, il n’est pas détecté.",
+      "perf": "Performance et filesInférence visage10 msInférence téléphone68 msAller-retour78 msImages analysées6Ignorées (occupé)0Obsolètes ignorées0Erreurs worker0",
+      "framesCaptured": "6",
+      "events": [
+        "Téléphone détectéEn coursScore max 0,801 · 3/5 échantillons positifsConfirmé à 01:11:11"
+      ]
+    },
+    {
+      "visionStatus": "Analyse locale active",
+      "initSummary": "Initialisation : 794 ms (visage 561 ms, téléphone 233 ms) — worker classique.",
+      "face": "VisageNon détectéAbsence confirmée : indicateurs faciaux suspendusL’absence de visage n’est pas comptée comme une distraction.",
+      "eyes": "YeuxIndicateurs suspendus (visage non détecté)Clignements (moyenne lissée)—Ouverture des yeux (EAR lissé)—Un clignement normal court n’est jamais signalé.",
+      "phone": "Téléphone visibleTéléphone détecté (observation)Score max sur la fenêtre0,801Dernier score0,801Seuil0,20Seuil 0,20 et persistance multi-images. Un téléphone visible n’implique pas qu’il soit utilisé ; hors champ, il n’est pas détecté.",
+      "perf": "Performance et filesInférence visage9 msInférence téléphone67 msAller-retour77 msImages analysées7Ignorées (occupé)0Obsolètes ignorées0Erreurs worker0",
+      "framesCaptured": "7",
+      "events": [
+        "Visage absent (indicateurs faciaux en pause)En coursSeuil 1,5 s · indicateurs faciaux suspendusConfirmé à 01:11:12",
+        "Téléphone détectéEn coursScore max 0,801 · 3/5 échantillons positifsConfirmé à 01:11:11"
+      ]
+    },
+    {
+      "visionStatus": "Analyse locale active",
+      "initSummary": "Initialisation : 794 ms (visage 561 ms, téléphone 233 ms) — worker classique.",
+      "face": "VisageNon détectéAbsence confirmée : indicateurs faciaux suspendusL’absence de visage n’est pas comptée comme une distraction.",
+      "eyes": "YeuxIndicateurs suspendus (visage non détecté)Clignements (moyenne lissée)—Ouverture des yeux (EAR lissé)—Un clignement normal court n’est jamais signalé.",
+      "phone": "Téléphone visibleTéléphone détecté (observation)Score max sur la fenêtre0,801Dernier score0,801Seuil0,20Seuil 0,20 et persistance multi-images. Un téléphone visible n’implique pas qu’il soit utilisé ; hors champ, il n’est pas détecté.",
+      "perf": "Performance et filesInférence visage11 msInférence téléphone72 msAller-retour84 msImages analysées9Ignorées (occupé)0Obsolètes ignorées0Erreurs worker0",
+      "framesCaptured": "9",
+      "events": [
+        "Visage absent (indicateurs faciaux en pause)En coursSeuil 1,5 s · indicateurs faciaux suspendusConfirmé à 01:11:12",
+        "Téléphone détectéEn coursScore max 0,801 · 3/5 échantillons positifsConfirmé à 01:11:11"
+      ]
+    },
+    {
+      "visionStatus": "Analyse locale active",
+      "initSummary": "Initialisation : 794 ms (visage 561 ms, téléphone 233 ms) — worker classique.",
+      "face": "VisageNon détectéAbsence confirmée : indicateurs faciaux suspendusL’absence de visage n’est pas comptée comme une distraction.",
+      "eyes": "YeuxIndicateurs suspendus (visage non détecté)Clignements (moyenne lissée)—Ouverture des yeux (EAR lissé)—Un clignement normal court n’est jamais signalé.",
+      "phone": "Téléphone visibleTéléphone détecté (observation)Score max sur la fenêtre0,801Dernier score0,801Seuil0,20Seuil 0,20 et persistance multi-images. Un téléphone visible n’implique pas qu’il soit utilisé ; hors champ, il n’est pas détecté.",
+      "perf": "Performance et filesInférence visage10 msInférence téléphone73 msAller-retour83 msImages analysées11Ignorées (occupé)0Obsolètes ignorées0Erreurs worker0",
+      "framesCaptured": "11",
+      "events": [
+        "Visage absent (indicateurs faciaux en pause)En coursSeuil 1,5 s · indicateurs faciaux suspendusConfirmé à 01:11:12",
+        "Téléphone détectéEn coursScore max 0,801 · 3/5 échantillons positifsConfirmé à 01:11:11"
+      ]
+    },
+    {
+      "visionStatus": "Analyse locale active",
+      "initSummary": "Initialisation : 794 ms (visage 561 ms, téléphone 233 ms) — worker classique.",
+      "face": "VisageNon détectéAbsence confirmée : indicateurs faciaux suspendusL’absence de visage n’est pas comptée comme une distraction.",
+      "eyes": "YeuxIndicateurs suspendus (visage non détecté)Clignements (moyenne lissée)—Ouverture des yeux (EAR lissé)—Un clignement normal court n’est jamais signalé.",
+      "phone": "Téléphone visibleTéléphone détecté (observation)Score max sur la fenêtre0,801Dernier score0,801Seuil0,20Seuil 0,20 et persistance multi-images. Un téléphone visible n’implique pas qu’il soit utilisé ; hors champ, il n’est pas détecté.",
+      "perf": "Performance et filesInférence visage10 msInférence téléphone70 msAller-retour80 msImages analysées12Ignorées (occupé)0Obsolètes ignorées0Erreurs worker0",
+      "framesCaptured": "12",
+      "events": [
+        "Visage absent (indicateurs faciaux en pause)En coursSeuil 1,5 s · indicateurs faciaux suspendusConfirmé à 01:11:12",
+        "Téléphone détectéEn coursScore max 0,801 · 3/5 échantillons positifsConfirmé à 01:11:11"
+      ]
+    },
+    {
+      "visionStatus": "Analyse locale active",
+      "initSummary": "Initialisation : 794 ms (visage 561 ms, téléphone 233 ms) — worker classique.",
+      "face": "VisageNon détectéAbsence confirmée : indicateurs faciaux suspendusL’absence de visage n’est pas comptée comme une distraction.",
+      "eyes": "YeuxIndicateurs suspendus (visage non détecté)Clignements (moyenne lissée)—Ouverture des yeux (EAR lissé)—Un clignement normal court n’est jamais signalé.",
+      "phone": "Téléphone visibleTéléphone détecté (observation)Score max sur la fenêtre0,801Dernier score0,801Seuil0,20Seuil 0,20 et persistance multi-images. Un téléphone visible n’implique pas qu’il soit utilisé ; hors champ, il n’est pas détecté.",
+      "perf": "Performance et filesInférence visage10 msInférence téléphone60 msAller-retour70 msImages analysées14Ignorées (occupé)0Obsolètes ignorées0Erreurs worker0",
+      "framesCaptured": "14",
+      "events": [
+        "Visage absent (indicateurs faciaux en pause)En coursSeuil 1,5 s · indicateurs faciaux suspendusConfirmé à 01:11:12",
+        "Téléphone détectéEn coursScore max 0,801 · 3/5 échantillons positifsConfirmé à 01:11:11"
+      ]
+    },
+    {
+      "visionStatus": "Analyse locale active",
+      "initSummary": "Initialisation : 794 ms (visage 561 ms, téléphone 233 ms) — worker classique.",
+      "face": "VisageNon détectéAbsence confirmée : indicateurs faciaux suspendusL’absence de visage n’est pas comptée comme une distraction.",
+      "eyes": "YeuxIndicateurs suspendus (visage non détecté)Clignements (moyenne lissée)—Ouverture des yeux (EAR lissé)—Un clignement normal court n’est jamais signalé.",
+      "phone": "Téléphone visibleTéléphone détecté (observation)Score max sur la fenêtre0,801Dernier score0,801Seuil0,20Seuil 0,20 et persistance multi-images. Un téléphone visible n’implique pas qu’il soit utilisé ; hors champ, il n’est pas détecté.",
+      "perf": "Performance et filesInférence visage9 msInférence téléphone63 msAller-retour72 msImages analysées16Ignorées (occupé)0Obsolètes ignorées0Erreurs worker0",
+      "framesCaptured": "16",
+      "events": [
+        "Visage absent (indicateurs faciaux en pause)En coursSeuil 1,5 s · indicateurs faciaux suspendusConfirmé à 01:11:12",
+        "Téléphone détectéEn coursScore max 0,801 · 3/5 échantillons positifsConfirmé à 01:11:11"
+      ]
+    }
+  ],
+  "afterStopAnalysis": {
+    "visionStatus": "Analyse arrêtée",
+    "faceTilePresent": false,
+    "cameraStillActive": true,
+    "eventsAfterStop": [
+      "Visage absent (indicateurs faciaux en pause)TerminéSeuil 1,5 s · indicateurs faciaux suspendusConfirmé à 01:11:12 · Durée observée : 4,2 s",
+      "Téléphone détectéTerminéScore max 0,801 · 5/5 échantillons positifsConfirmé à 01:11:11 · Durée observée : 4,2 s"
+    ]
+  },
+  "afterStopCamera": {
+    "cameraStatus": "Caméra arrêtée",
+    "videoPresent": false,
+    "activeIndicator": false,
+    "tracks": [
+      {
+        "kind": "video",
+        "readyState": "ended"
+      }
+    ],
+    "guardBlocked": 0
+  },
+  "network": {
+    "requestCount": 16,
+    "localPaths": [
+      "/assets/DemoBadge-BrdA-Y3w.js",
+      "/assets/StudySessionPage-Cq6hoGLG.js",
+      "/assets/card-DGHMP_uP.js",
+      "/assets/index-Chlrrci2.css",
+      "/assets/index-HK4_ujxH.js",
+      "/assets/play-7VvNHqiC.js",
+      "/assets/smartphone-BoK76ILL.js",
+      "/models/efficientdet_lite0_int8.tflite",
+      "/models/face_landmarker.task",
+      "/session",
+      "/wasm/mediapipe/vision_bundle.js",
+      "/wasm/mediapipe/vision_wasm_internal.js",
+      "/wasm/mediapipe/vision_wasm_internal.wasm",
+      "/workers/vision.worker.js"
+    ],
+    "externalRequests": [],
+    "headerReports": [
+      {
+        "path": "/workers/vision.worker.js",
+        "status": 200,
+        "csp": "default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self'; connect-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; media-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'none'; frame-ancestors 'none'",
+        "coop": "same-origin",
+        "coep": "require-corp",
+        "contentType": "text/javascript"
+      },
+      {
+        "path": "/wasm/mediapipe/vision_bundle.js",
+        "status": 200,
+        "csp": "default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self'; connect-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; media-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'none'; frame-ancestors 'none'",
+        "coop": "same-origin",
+        "coep": "require-corp",
+        "contentType": "text/javascript"
+      },
+      {
+        "path": "/wasm/mediapipe/vision_wasm_internal.js",
+        "status": 200,
+        "csp": "default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self'; connect-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; media-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'none'; frame-ancestors 'none'",
+        "coop": "same-origin",
+        "coep": "require-corp",
+        "contentType": "text/javascript"
+      },
+      {
+        "path": "/wasm/mediapipe/vision_wasm_internal.wasm",
+        "status": 200,
+        "csp": "default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self'; connect-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; media-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'none'; frame-ancestors 'none'",
+        "coop": "same-origin",
+        "coep": "require-corp",
+        "contentType": "application/wasm"
+      },
+      {
+        "path": "/models/face_landmarker.task",
+        "status": 200,
+        "csp": "default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self'; connect-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; media-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'none'; frame-ancestors 'none'",
+        "coop": "same-origin",
+        "coep": "require-corp",
+        "contentType": null
+      },
+      {
+        "path": "/wasm/mediapipe/vision_wasm_internal.js",
+        "status": 200,
+        "csp": "default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self'; connect-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; media-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'none'; frame-ancestors 'none'",
+        "coop": "same-origin",
+        "coep": "require-corp",
+        "contentType": "text/javascript"
+      },
+      {
+        "path": "/wasm/mediapipe/vision_wasm_internal.wasm",
+        "status": 200,
+        "csp": "default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self'; connect-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; media-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'none'; frame-ancestors 'none'",
+        "coop": "same-origin",
+        "coep": "require-corp",
+        "contentType": "application/wasm"
+      },
+      {
+        "path": "/models/efficientdet_lite0_int8.tflite",
+        "status": 200,
+        "csp": "default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self'; connect-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; media-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'none'; frame-ancestors 'none'",
+        "coop": "same-origin",
+        "coep": "require-corp",
+        "contentType": null
+      }
+    ]
+  },
+  "consoleErrors": [
+    {
+      "type": "error",
+      "text": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU."
+    },
+    {
+      "type": "error",
+      "text": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU."
+    }
+  ],
+  "unexpectedConsoleErrors": [],
+  "consoleWarnings": [],
+  "pageErrors": []
+}

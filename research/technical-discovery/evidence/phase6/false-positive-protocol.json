@@ -1,0 +1,349 @@
+{
+  "protocolVersion": "phase6-alert-fp-v1",
+  "generatedAt": "2026-12-25T16:02:38.745Z",
+  "description": "Deterministic virtual-time protocol: ground-truth-negative scenarios simulated for one hour each at 4 Hz through the real FocusEngine + AlertManager with approved default configs. Zero false-positive events/alerts expected. Synthetic protocol, not a field study with real users.",
+  "simulation": {
+    "samplingHz": 4,
+    "observationIntervalMs": 250,
+    "durationPerScenarioMs": 3600000,
+    "samplesPerScenario": 14400,
+    "temporalConfig": {
+      "analysisIntervalMs": 250,
+      "observationGapResetMs": 1000,
+      "staleObservationThresholdMs": 1000,
+      "workerStartupTimeoutMs": 15000,
+      "faceDetectionConfidence": 0.5,
+      "facePresenceConfidence": 0.5,
+      "faceTrackingConfidence": 0.5,
+      "faceAbsentConfirmMs": 1500,
+      "eyeBlinkClosedThreshold": 0.55,
+      "eyeClosureEarThreshold": 0.12,
+      "eyeBlinkOpenThreshold": 0.35,
+      "eyeOpenEarThreshold": 0.2,
+      "eyeSmoothingWindow": 3,
+      "prolongedClosureMs": 1500,
+      "eyeReleaseMs": 250,
+      "phoneScoreThreshold": 0.2,
+      "phoneMinPositiveSamples": 3,
+      "phoneWindowSamples": 5,
+      "phoneClearSamples": 3,
+      "headOrientation": {
+        "enabled": false,
+        "yawThresholdDeg": 30,
+        "pitchThresholdDeg": 25,
+        "rollThresholdDeg": 30,
+        "minDurationMs": 1500,
+        "releaseMs": 250
+      }
+    },
+    "alertsConfig": {
+      "configVersion": "alerts-config-v1",
+      "audioEnabledByPreference": false,
+      "volume": 0.7,
+      "visualAlertDurationMs": 6000,
+      "rules": {
+        "phone_detected": {
+          "eventType": "phone_detected",
+          "enabledForAlerts": true,
+          "visual": true,
+          "sound": true,
+          "cooldownMs": 60000
+        },
+        "eyes_closed_prolonged": {
+          "eventType": "eyes_closed_prolonged",
+          "enabledForAlerts": true,
+          "visual": true,
+          "sound": true,
+          "cooldownMs": 60000
+        },
+        "face_absent": {
+          "eventType": "face_absent",
+          "enabledForAlerts": false,
+          "visual": false,
+          "sound": false,
+          "cooldownMs": 120000
+        },
+        "head_orientation_changed": {
+          "eventType": "head_orientation_changed",
+          "enabledForAlerts": false,
+          "visual": false,
+          "sound": false,
+          "cooldownMs": 120000
+        }
+      },
+      "treatNewOccurrenceAfterClearOnly": true
+    },
+    "deterministic": true
+  },
+  "negativeScenarios": [
+    {
+      "id": "clean_open_face",
+      "description": "Open-eyed, face detected in every frame, no phone object (score 0.02).",
+      "groundTruth": "No phone exposure, no prolonged eye closure, no face absence.",
+      "samples": 14400,
+      "confirmedEventCounts": {
+        "face_absent": 0,
+        "eyes_closed_prolonged": 0,
+        "phone_detected": 0,
+        "head_orientation_changed": 0
+      },
+      "alertsIssued": 0,
+      "alertsByType": {
+        "face_absent": 0,
+        "eyes_closed_prolonged": 0,
+        "phone_detected": 0,
+        "head_orientation_changed": 0
+      }
+    },
+    {
+      "id": "normal_blinks_every_4s",
+      "description": "Normal blink (2 closed samples = 500 ms) every 4 s, open face otherwise.",
+      "groundTruth": "Normal blinks (< prolongedClosureMs) must never confirm an eye-closure event.",
+      "samples": 14400,
+      "confirmedEventCounts": {
+        "face_absent": 0,
+        "eyes_closed_prolonged": 0,
+        "phone_detected": 0,
+        "head_orientation_changed": 0
+      },
+      "alertsIssued": 0,
+      "alertsByType": {
+        "face_absent": 0,
+        "eyes_closed_prolonged": 0,
+        "phone_detected": 0,
+        "head_orientation_changed": 0
+      }
+    },
+    {
+      "id": "isolated_phone_glitches_every_10s",
+      "description": "One isolated high-score phone frame (0.75) every 10 s, negative otherwise.",
+      "groundTruth": "Single-frame phone detection is below multi-frame persistence.",
+      "samples": 14400,
+      "confirmedEventCounts": {
+        "face_absent": 0,
+        "eyes_closed_prolonged": 0,
+        "phone_detected": 0,
+        "head_orientation_changed": 0
+      },
+      "alertsIssued": 0,
+      "alertsByType": {
+        "face_absent": 0,
+        "eyes_closed_prolonged": 0,
+        "phone_detected": 0,
+        "head_orientation_changed": 0
+      }
+    },
+    {
+      "id": "two_frame_phone_noise_every_15s",
+      "description": "Two consecutive positive phone frames (0.68) every 15 s, negative otherwise.",
+      "groundTruth": "Two positives are below the approved 3-of-5 persistence threshold.",
+      "samples": 14400,
+      "confirmedEventCounts": {
+        "face_absent": 0,
+        "eyes_closed_prolonged": 0,
+        "phone_detected": 0,
+        "head_orientation_changed": 0
+      },
+      "alertsIssued": 0,
+      "alertsByType": {
+        "face_absent": 0,
+        "eyes_closed_prolonged": 0,
+        "phone_detected": 0,
+        "head_orientation_changed": 0
+      }
+    },
+    {
+      "id": "continuous_sub_threshold_phone_score",
+      "description": "Every frame has phone score 0.19 (just below the 0.20 threshold).",
+      "groundTruth": "Sub-threshold scores never count as positive evidence.",
+      "samples": 14400,
+      "confirmedEventCounts": {
+        "face_absent": 0,
+        "eyes_closed_prolonged": 0,
+        "phone_detected": 0,
+        "head_orientation_changed": 0
+      },
+      "alertsIssued": 0,
+      "alertsByType": {
+        "face_absent": 0,
+        "eyes_closed_prolonged": 0,
+        "phone_detected": 0,
+        "head_orientation_changed": 0
+      }
+    },
+    {
+      "id": "brief_face_absences_and_missing_analyzer",
+      "description": "1 s face-absence runs every 20 s plus isolated missing-analyzer frames (face=null) every 7 s; no phone.",
+      "groundTruth": "Absences shorter than faceAbsentConfirmMs (1.5 s) and missing frames must not confirm face_absent or any eye alert.",
+      "samples": 14400,
+      "confirmedEventCounts": {
+        "face_absent": 0,
+        "eyes_closed_prolonged": 0,
+        "phone_detected": 0,
+        "head_orientation_changed": 0
+      },
+      "alertsIssued": 0,
+      "alertsByType": {
+        "face_absent": 0,
+        "eyes_closed_prolonged": 0,
+        "phone_detected": 0,
+        "head_orientation_changed": 0
+      }
+    },
+    {
+      "id": "head_orientation_movements_feature_disabled",
+      "description": "Repeated large head-pose deviations (yaw ±45°, reliable) every 5 s while the optional feature is disabled by default.",
+      "groundTruth": "head_orientation_changed is disabled by default: no event, no alert.",
+      "samples": 14400,
+      "confirmedEventCounts": {
+        "face_absent": 0,
+        "eyes_closed_prolonged": 0,
+        "phone_detected": 0,
+        "head_orientation_changed": 0
+      },
+      "alertsIssued": 0,
+      "alertsByType": {
+        "face_absent": 0,
+        "eyes_closed_prolonged": 0,
+        "phone_detected": 0,
+        "head_orientation_changed": 0
+      }
+    }
+  ],
+  "positiveControls": [
+    {
+      "id": "positive_phone_control",
+      "description": "Three consecutive positive phone frames (0.8) followed by negatives.",
+      "expectedEventType": "phone_detected",
+      "confirmedEventCounts": {
+        "face_absent": 0,
+        "eyes_closed_prolonged": 0,
+        "phone_detected": 1,
+        "head_orientation_changed": 0
+      },
+      "alertsIssued": 1,
+      "alertsByType": {
+        "face_absent": 0,
+        "eyes_closed_prolonged": 0,
+        "phone_detected": 1,
+        "head_orientation_changed": 0
+      },
+      "firstEvent": {
+        "id": "positive_phone_control-event-1",
+        "sessionId": "protocol-positive-phone",
+        "type": "phone_detected",
+        "certainty": "confirmed",
+        "lifecycle": "ended",
+        "startedAt": 1700000000000,
+        "confirmedAt": 1700000000500,
+        "endedAt": 1700000000750,
+        "durationMs": 750,
+        "createdAt": 1700000000000,
+        "updatedAt": 1700000000000,
+        "configVersion": "event-config-v1",
+        "details": {
+          "kind": "phone_detected",
+          "maxScore": 0.8,
+          "meanScore": 0.8,
+          "supportingSamples": 3,
+          "windowSamples": 5,
+          "positiveScores": [
+            0.8,
+            0.8,
+            0.8
+          ],
+          "thresholds": {
+            "phoneScoreThreshold": 0.2,
+            "phoneMinPositiveSamples": 3,
+            "phoneWindowSamples": 5,
+            "phoneClearSamples": 3
+          }
+        }
+      },
+      "firstAlert": {
+        "id": "positive_phone_control-alert-1",
+        "sessionId": "protocol-positive-phone",
+        "eventId": "positive_phone_control-event-1",
+        "eventType": "phone_detected",
+        "triggeredAt": 1700000000500,
+        "channels": {
+          "visual": "shown",
+          "sound": "not_configured"
+        },
+        "cooldownMs": 60000,
+        "configVersion": "alerts-config-v1",
+        "createdAt": 1700000000500
+      }
+    },
+    {
+      "id": "positive_eyes_control",
+      "description": "Three open warm-up frames followed by 8 closed frames (median-smoothed); confirm at 1500 ms.",
+      "expectedEventType": "eyes_closed_prolonged",
+      "confirmedEventCounts": {
+        "face_absent": 0,
+        "eyes_closed_prolonged": 1,
+        "phone_detected": 0,
+        "head_orientation_changed": 0
+      },
+      "alertsIssued": 1,
+      "alertsByType": {
+        "face_absent": 0,
+        "eyes_closed_prolonged": 1,
+        "phone_detected": 0,
+        "head_orientation_changed": 0
+      },
+      "firstEvent": {
+        "id": "positive_eyes_control-event-1",
+        "sessionId": "protocol-positive-eyes",
+        "type": "eyes_closed_prolonged",
+        "certainty": "confirmed",
+        "lifecycle": "ended",
+        "startedAt": 1700000001000,
+        "confirmedAt": 1700000002500,
+        "endedAt": 1700000003250,
+        "durationMs": 2250,
+        "createdAt": 1700000000000,
+        "updatedAt": 1700000000000,
+        "configVersion": "event-config-v1",
+        "details": {
+          "kind": "eyes_closed_prolonged",
+          "closedSince": 1700000001000,
+          "observedDurationAtConfirmMs": 1500,
+          "observedDurationAtEndMs": 2250,
+          "peakEyeBlinkAvg": 0.69,
+          "minEarAvg": 0.05,
+          "meanEyeBlinkAvg": 0.69,
+          "sampleCount": 7,
+          "thresholds": {
+            "eyeBlinkClosedThreshold": 0.55,
+            "eyeClosureEarThreshold": 0.12,
+            "eyeSmoothingWindow": 3,
+            "prolongedClosureMs": 1500,
+            "eyeReleaseMs": 250
+          }
+        }
+      },
+      "firstAlert": {
+        "id": "positive_eyes_control-alert-1",
+        "sessionId": "protocol-positive-eyes",
+        "eventId": "positive_eyes_control-event-1",
+        "eventType": "eyes_closed_prolonged",
+        "triggeredAt": 1700000002500,
+        "channels": {
+          "visual": "shown",
+          "sound": "not_configured"
+        },
+        "cooldownMs": 60000,
+        "configVersion": "alerts-config-v1",
+        "createdAt": 1700000002500
+      }
+    }
+  ],
+  "totals": {
+    "negativeScenarioHours": 7,
+    "negativeSamples": 100800,
+    "falsePositiveConfirmedEvents": 0,
+    "falsePositiveAlerts": 0,
+    "falsePositiveAlertsPerHour": 0
+  }
+}

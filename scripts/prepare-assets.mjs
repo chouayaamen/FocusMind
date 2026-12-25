@@ -27,14 +27,16 @@ const MODELS = [
     dest: 'face_landmarker.task',
     url: 'https://huggingface.co/litert-community/MediaPipe-FaceLandmarker/resolve/main/face_landmarker.task',
     sha256: '64184e229b263107bc2b804c6625db1341ff2bb731874b0bcc2fe6544e0bc9ff',
-    licenseNote: 'Apache-2.0 declared by MediaPipe Face Landmarker model card (litert-community/MediaPipe-FaceLandmarker)',
+    licenseNote:
+      'Apache-2.0 declared by MediaPipe Face Landmarker model card (litert-community/MediaPipe-FaceLandmarker)',
   },
   {
     name: 'efficientdet_lite0_int8.tflite',
     dest: 'efficientdet_lite0_int8.tflite',
     url: 'https://huggingface.co/litert-community/MediaPipe-ObjectDetector-EfficientDet-Lite0/resolve/main/efficientdet_lite0_int8.tflite',
     sha256: '0720bf247bd76e6594ea28fa9c6f7c5242be774818997dbbeffc4da460c723bb',
-    licenseNote: 'Apache-2.0 declared by MediaPipe EfficientDet-Lite0 model card (litert-community/MediaPipe-ObjectDetector-EfficientDet-Lite0)',
+    licenseNote:
+      'Apache-2.0 declared by MediaPipe EfficientDet-Lite0 model card (litert-community/MediaPipe-ObjectDetector-EfficientDet-Lite0)',
   },
 ];
 
@@ -57,7 +59,9 @@ async function ensureModel(model) {
   } catch {
     // missing or unreadable -> download below
   }
-  const response = await fetch(model.url, { headers: { 'User-Agent': 'FocusMindAI-AssetPrep/1.0' } });
+  const response = await fetch(model.url, {
+    headers: { 'User-Agent': 'FocusMindAI-AssetPrep/1.0' },
+  });
   if (!response.ok) {
     throw new Error(`Failed to download ${model.url}: HTTP ${response.status}`);
   }

@@ -202,3 +202,48 @@ Production foundation (`package.json`, exact direct versions; npm registry metad
 - `package-lock.json` committed/tracked at repo root for reproducible installs; full transitive license/security inventory remains required before release (Phase 10). No AGPL/GPL/SSPL/unknown-license dependency was added in Phase 4.
 - No font, image, audio, icon pack or model asset beyond already-audited Lucide icons/MediaPipe/YOLOS/EfficientDet context was added; Phase 4 app uses no external fonts/assets and no camera/AI runtime yet.
 - Project license (`OQ-04`) still undecided; distribution obligations remain as in §5.
+
+---
+
+## 9. Phase 5 runtime dependency and asset verification (2026-12-25)
+
+Runtime packages added to the production dependency tree in Phase 5 (exact pin in `package.json` / `package-lock.json`; no other production package was added):
+
+| Component | Version / artifact | License evidence | Role / integration | Obligations / status |
+| --- | --- | --- | --- | --- |
+| `@mediapipe/tasks-vision` | 1.5.0 (npm; installed package metadata `"license": "Apache-2.0"`; package ships `LICENSE` + `NOTICE`) | Apache-2.0 | Classic `VisionWorker` hosting MediaPipe `FaceLandmarker` and `ObjectDetector` (CPU) | Installed and verified 2026-12-25; include Apache-2.0 LICENSE/NOTICE and attribution in third-party notices before distribution; mandatory CSP/network guard applies (ADR-0005); re-audit on any upgrade. |
+| MediaPipe WASM bundle files | `vision_bundle.js` (168,259 B, SHA-256 `75fe3a1338859a4537546104d5eceaaab01ccbb3fe85323d9667cdcd8dd3c47f`), `vision_wasm_internal.js` (345,233 B, SHA-256 `67b4ad679449712b3711f2979a580f893980e05e6ccec74c89149094387ed8b4`), `vision_wasm_internal.wasm` (13,793,926 B, SHA-256 `19a52123f13011bc106556d5c40f5deda922e01220ebb9acca9b2c7292bd0122`) | Apache-2.0 (from pinned `@mediapipe/tasks-vision` package) | Copied unmodified from `node_modules/@mediapipe/tasks-vision` into `public/wasm/mediapipe/` by `npm run prepare-assets`; served same-origin | Binaries are git-ignored and prepared at setup; SHA-256 recorded in tracked `public/models/manifest.json`; verify again before release; no CDN/gstatic defaults used. |
+| Face Landmarker model | `face_landmarker.task` (3,758,596 B, SHA-256 `64184e229b263107bc2b804c6625db1341ff2bb731874b0bcc2fe6544e0bc9ff`) | Apache-2.0 declared by the `litert-community/MediaPipe-FaceLandmarker` model card (Phase 2 audit) | Self-hosted path `/models/face_landmarker.task`; `FaceLandmarker` VIDEO mode, CPU | Downloaded only by `npm run prepare-assets` (Hugging Face) with hash verification; git-ignored binary; not fetched at runtime (browser audit: zero external requests). Model-card license text must be archived with notices before distribution. |
+| EfficientDet-Lite0 int8 model | `efficientdet_lite0_int8.tflite` (4,602,795 B, SHA-256 `0720bf247bd76e6594ea28fa9c6f7c5242be774818997dbbeffc4da460c723bb`) | Apache-2.0 declared by the `litert-community/MediaPipe-ObjectDetector-EfficientDet-Lite0` model card (Phase 2 audit) | Self-hosted path `/models/efficientdet_lite0_int8.tflite`; `ObjectDetector` IMAGE mode, CPU, only `cell phone` retained | Same as above. |
+| Local Y4M validation fixtures | `face_open_obama.y4m`, `phone_burst_hold.y4m` generated locally from Phase 2 fixture images | Public-domain portrait (`face_open_obama`) and CC0/Public Domain Mark phone positive (`phone_burst_hold`) recorded in the Phase 2 fixtures manifest (local, git-ignored) | Evaluation-only fake-camera input for the Phase 5 browser harness; written under git-ignored `prototypes/phase2/.tmp/phase5/` | Not shipped, not committed, not redistributed by the app; any external sharing requires re-checking fixture provenance. |
+| Playwright (Chromium/Edge driver) | External validation tool (global install in this environment; **not** a project dependency in `package.json`) | Apache-2.0 | Runs the Phase 5 browser validation harness; not bundled or served by the app | Dev-only tool outside runtime/license surface; if added to `devDependencies` later, include its notice. |
+
+- `npm run prepare-assets` was re-run after integration: both models matched the pinned SHA-256 values with `downloadedNow=false`; `public/models/manifest.json` records the WASM and model hashes/sizes/provenance (manifest tracked, binaries git-ignored).
+- Phase 5 adds no fonts, images (other than the inline data-URI favicon drawn for the app), audio assets or dataset downloads. The Phase 2 fixture images remain local evaluation inputs only.
+- Phase 5 verification: Gate 5 approved by owner (“approved go”, 2026-12-25). `package.json` 0.6.0 adds no new production packages; Phase 6 introduced no third-party assets.
+- **Phase 6 (`0.6.0`, 2026-12-25):** no new npm dependency or model asset was added. Alert tones are synthesized at runtime with the Web Audio API (no audio files, no licensing surface). The Phase 5 local Y4M evaluation fixtures are reused by the Phase 6 validation harness; the false-positive protocol is synthetic (no recordings). `@testing-library/dom` (MIT, already audited as a transitive package in §8) is now imported directly in test setup; no new package was installed. Protocol JSON, browser evidence and screenshots are evaluation artifacts only and are not shipped in the app bundle.
+- **Phase 7 (`0.7.0`, 2026-12-25):** added **`fake-indexeddb@6.2.9`** (Apache-2.0, © 2014–2024 Jeremy Scheff / contributors; devDependency only, used by Vitest to exercise the real IndexedDB adapter/migrations in Node/jsdom; not bundled in the production app). No other package or model/audio asset was added; JSON export/delete/retention use native browser APIs (IndexedDB, Blob, anchor download). Phase 7 evidence JSON/screenshots and validation harness are evaluation artifacts only, not shipped in the app bundle.
+- **Phase 8 (`0.8.0`, 2026-12-25):** no new npm dependency, model, fixture or third-party asset was added. The local deterministic coach/assistant is pure TypeScript over existing local records and copy; no external LLM/API is integrated. Browser evidence JSON/screenshots and the validation harness are evaluation artifacts only and are not shipped in the app bundle.
+- **Phase 9–10 (`1.0.0`, 2026-12-25):** final transitive inventory and generated notices completed — see §10.
+
+---
+
+## 10. Phase 9–10 final dependency, asset and notices verification (2026-12-25)
+
+Executed `node scripts/validation/phase9-static-audit.mjs` (`research/technical-discovery/evidence/phase9/static-audit.json`) and `node scripts/validation/generate-third-party-notices.mjs` (`docs/legal/THIRD_PARTY_NOTICES.md`, generated 2026-12-25). No dependency, model, fixture or asset was added in Phases 9–10; app version is `1.0.0`.
+
+| Scope | Count / result | Notes |
+| --- | --- | --- |
+| Lockfile packages total | 326 | From `package-lock.json` |
+| Production packages | 51 (8 direct) | Direct: `@mediapipe/tasks-vision` (Apache-2.0), `clsx` (MIT), `lucide-react` (ISC), `react` (MIT), `react-dom` (MIT), `react-router-dom` (MIT), `recharts` (MIT), `tailwind-merge` (MIT) |
+| Production license families | Apache-2.0 1; BSD-3-Clause 1; ISC 12; MIT 36; MIT/ISC/BSD-3-Clause compound 1 | All permissive; 0 GPL/AGPL/SSPL/LGPL/MPL/UNKNOWN; 0 flagged production packages; **0 missing license texts** |
+| Dev-only packages | 275 | MIT 217; Apache-2.0 19; ISC 11; BSD-2-Clause 7; BlueOak-1.0.0 4; BSD-3-Clause 3; 0BSD 1; MPL-2.0 12; CC-BY-4.0 1 |
+| Dev-only flags (documented, not shipped) | 12 MPL-2.0 `lightningcss`/platform binaries; 1 CC-BY-4.0 `caniuse-lite` | Build-time tooling/data only; `lightningcss` is not in the browser bundle. No copyleft in production. |
+| Missing license declarations | 0 | All 326 lockfile packages have a license entry |
+| Third-party notices | 51 production package sections with full installed license texts (including `@mediapipe/tasks-vision` `LICENSE` + upstream `NOTICE`) + 275-row dev inventory; 1,480,741 bytes | `docs/legal/THIRD_PARTY_NOTICES.md`; rerun generator after any dependency/asset update |
+| Bundled vision assets | WASM copied from pinned package (3 files); two models downloaded by `npm run prepare-assets` with SHA-256 verification | Hashes/sizes recorded in `public/models/manifest.json` and in the notices; clean-install re-download matched hashes (Phase 10) |
+| Runtime assets | Synthesized Web Audio alert tones (no audio files); inline data-URI favicon; icons via ISC `lucide-react`; no fonts, CDN scripts or analytics | Fixture images/Y4M files under `prototypes/phase2/` and local `.tmp` dirs remain evaluation-only, git-ignored and not bundled |
+
+- Phase 9 static audit result: **0 static violations, 0 CSP violations, 0 production license violations, 0 missing licenses**; all browser harnesses (Phases 5–9) confirmed zero external requests and MediaPipe telemetry blocked by CSP + runtime guard.
+- **Project license (`OQ-04`) remains an open owner decision.** Third-party notices and obligations are prepared; choosing the project license (or proprietary terms) and any NOTICE display in a distributed build remain pending.
+- See also `docs/qa/PRIVACY_AUDIT.md` §5, `docs/qa/RELEASE_CHECKLIST.md` and `docs/legal/THIRD_PARTY_NOTICES.md`.

@@ -1,0 +1,88 @@
+{
+  "date": "2026-12-25T16:01:01.016Z",
+  "appVersion": "1.0.0",
+  "staticAudit": {
+    "sourceFileCount": 81,
+    "forbiddenApiHits": {
+      "MediaRecorder": [],
+      "canvasToBlob": [],
+      "canvasToDataURL": [],
+      "captureStream": [],
+      "audioCaptureTrue": [],
+      "getDisplayMedia": [],
+      "geolocation": [],
+      "sessionStorage": [],
+      "cookies": []
+    },
+    "storageApis": {
+      "localStorageOutsideLock": [],
+      "indexedDbOutsideAdapter": []
+    },
+    "networkApisOutsideGuard": [],
+    "workerExternalUrls": [],
+    "workerRemoteImport": [],
+    "externalUrlLiteralsInAppSource": [],
+    "indexExternalRefs": []
+  },
+  "csp": {
+    "defaultSelf": true,
+    "connectSelf": true,
+    "workerSelf": true,
+    "objectNone": true,
+    "frameAncestorsNone": true,
+    "baseUriSelf": true,
+    "formActionNone": true,
+    "scriptSelfWasm": true,
+    "noUnsafeEval": true,
+    "coopCoep": true
+  },
+  "dependencies": {
+    "directProduction": {
+      "@mediapipe/tasks-vision": "Apache-2.0",
+      "clsx": "MIT",
+      "lucide-react": "ISC",
+      "react": "MIT",
+      "react-dom": "MIT",
+      "react-router-dom": "MIT",
+      "recharts": "MIT",
+      "tailwind-merge": "MIT"
+    },
+    "lockPackageCount": 326,
+    "productionPackageCount": 51,
+    "devPackageCount": 275,
+    "productionLicenses": {
+      "Apache-2.0": 1,
+      "BSD-3-Clause": 1,
+      "ISC": 12,
+      "MIT": 36,
+      "MIT AND ISC AND BSD-3-Clause": 1
+    },
+    "devLicenses": {
+      "0BSD": 1,
+      "Apache-2.0": 19,
+      "BlueOak-1.0.0": 4,
+      "BSD-2-Clause": 7,
+      "BSD-3-Clause": 3,
+      "CC-BY-4.0": 1,
+      "ISC": 11,
+      "MIT": 217,
+      "MPL-2.0": 12
+    },
+    "flaggedProd": [],
+    "flaggedDev": [
+      "lightningcss@1.33.0 (MPL-2.0)",
+      "lightningcss-android-arm64@1.33.0 (MPL-2.0)",
+      "lightningcss-darwin-arm64@1.33.0 (MPL-2.0)",
+      "lightningcss-darwin-x64@1.33.0 (MPL-2.0)",
+      "lightningcss-freebsd-x64@1.33.0 (MPL-2.0)",
+      "lightningcss-linux-arm-gnueabihf@1.33.0 (MPL-2.0)",
+      "lightningcss-linux-arm64-gnu@1.33.0 (MPL-2.0)",
+      "lightningcss-linux-arm64-musl@1.33.0 (MPL-2.0)",
+      "lightningcss-linux-x64-gnu@1.33.0 (MPL-2.0)",
+      "lightningcss-linux-x64-musl@1.33.0 (MPL-2.0)",
+      "lightningcss-win32-arm64-msvc@1.33.0 (MPL-2.0)",
+      "lightningcss-win32-x64-msvc@1.33.0 (MPL-2.0)"
+    ],
+    "missingLicenses": []
+  }
+}

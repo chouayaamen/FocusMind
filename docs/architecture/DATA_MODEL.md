@@ -309,3 +309,12 @@ export interface ExportBundleV1 {
 - Startup recovery behavior for non-terminal sessions (with ADR-0010/OQ-07).
 - Single-active-session cross-tab policy (proposed OQ-28; exact lock API verified Phase 4/7).
 - Persist confirmed events only in v1; uncertain candidates in-memory only.
+
+## 10. Phase 7 implementation notes (2026-12-25)
+
+- **Repository additions:** `listSubjects()` (distinct normalized subject options/counts for UI filters, cursor scan without loading all sessions) and `commitCheckpoint(session, events, alerts)` (single readwrite transaction for session + events + alerts) implement the extension permitted in §4; all §4 methods remain implemented.
+- **Canonical record shape:** `SessionConfigSnapshot` keeps the Gate 6 consolidated shape (gap/stale timing only in `vision: TemporalConfig`, `sampler` only `sampleMaxDimension`). `SettingsRecord.settings` stores the validated `AppSettings` with `updatedAt` mirrored on the record.
+- **Database bootstrap:** `open()` creates defaults when `settings` is absent and repairs missing/invalid `meta`; a `starting` record whose `startedAt` is `null` may be removed by `deleteSessionCascade` so cancelling an initial start leaves no empty session in history. Other non-terminal sessions reject deletion with `SESSION_INVALID_TRANSITION`. `error` records are terminal with an `endedAt` and are therefore eligible for retention pruning.
+- **Startup recovery:** `endedAt = min(now, lastCheckpointAt ?? updatedAt)`; open events close at that boundary; checkpointed `activeMs`/`pausedMs`/`faceObservedMs`/counters are preserved; durations and score are recomputed from closed events with `configSnapshot.focusScore` (`computedAt = boundary`); `recoveredAt = now`; no unobserved time is added. Recovery is skipped when another tab owns the active-session lock.
+- **Analytics period anchor:** daily/weekly aggregation groups closed sessions by local `createdAt` (consistent with `by_createdAt`/`fromCreatedAt`/`toCreatedAt`); ISO weeks start Monday local time. `createdAt` is the local period anchor; see `research/technical-discovery/PHASE7_VALIDATION.md` §2.
+- **Retention/export/delete:** retention prunes terminal (`completed`/`error`) sessions with non-null `endedAt < cutoff`; export stays JSON v1 with no media and no import; delete-all is rejected while a session is in progress. JSON filename is `focusmind-export-YYYYMMDD-HHmmss.json` local time.

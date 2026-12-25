@@ -1,0 +1,134 @@
+{
+  "settingsAfterRestart": {
+    "minScorableActiveMs": "5000",
+    "minFaceObservedMs": "1000",
+    "retention": "7",
+    "exportEnabled": true,
+    "deleteAllEnabled": true,
+    "rulesPersistenceNote": "Les règles et seuils sont enregistrés localement dans ce navigateur et appliqués aux nouvelles sessions."
+  },
+  "historyInitial": {
+    "rows": [
+      {
+        "testId": "session-row-da610051-f08d-49e5-92ca-804b62221a72",
+        "text": "25/12/2026Physique00:05100 / 100Téléphone : 0 · Yeux fermés prolongés : 0Interrompue — récupéréeVoir le rapport"
+      },
+      {
+        "testId": "session-row-11cb195e-128d-4f01-ab1c-c08d3c5d7cc7",
+        "text": "25/12/2026MathématiquesRéviser le chapitre 400:06100 / 100Téléphone : 0 · Yeux fermés prolongés : 0TerminéeVoir le rapport"
+      }
+    ]
+  },
+  "reportRecovered": {
+    "recoveredNote": "Session interrompue lors d’une fermeture ou d’un rechargement. Le score est recalculé à partir du dernier point de contrôle, sans extrapoler le temps non observé.",
+    "scoreNote": "Score de focusSession interrompue récupérée : score recalculé à partir du dernier point de contrôle, sans extrapoler le temps non observé.Estimation comportementale100/ 100Formule focus-score-v1 · Calculé à 16:17:55Estimation comportementale basée sur les événements observés. Ne mesure pas l’attention, la fatigue ou l’état mental.Composantes du calculTout est calculé à partir des événements confirmés et de la couverture d’observation ; aucune pénalité cachée.Temps actif00:05Temps avec visage obs",
+    "detailText": "Rapport de sessionScore explicable, chronologie des événements confirmés, alertes et suppression de la session.PhysiqueCréée le 25/12/2026 16:17Interrompue — récupéréeSession interrompue lors d’une fermeture ou d’un rechargement. Le score est recalculé à partir du dernier point de contrôle, sans extrapoler le temps non observé.Démarrée le25/12/2026 16:17Terminée le25/12/2026 16:17Dernier point de contrôle25/12/2026 16:17FinInterrompue (récupération)Score de focusSession interrompue récupérée : score recalculé à partir du dernier point de contrôle, sans extrapoler le temps non observé.Estimation comportementale100/ 100Formule focus-score-v1 · Calculé à 16:17:55Estimation comportementale basée sur les événements observés. Ne mesure pas l’attention, la fatigue ou l’état mental.Composantes du "
+  },
+  "idbAfterRestart": {
+    "stores": [
+      "alerts",
+      "events",
+      "meta",
+      "sessions",
+      "settings"
+    ],
+    "forbiddenKeys": [],
+    "sessions": [
+      {
+        "id": "11cb195e-128d-4f01-ab1c-c08d3c5d7cc7",
+        "state": "completed",
+        "endReason": "user",
+        "recoveredAt": null,
+        "subject": "Mathématiques",
+        "activeMs": 6958.930000066757,
+        "score": 100
+      },
+      {
+        "id": "da610051-f08d-49e5-92ca-804b62221a72",
+        "state": "completed",
+        "endReason": "interrupted",
+        "recoveredAt": 1798211878356,
+        "subject": "Physique",
+        "activeMs": 5004.370000004768,
+        "score": 100
+      }
+    ]
+  },
+  "retentionSeededId": "old-retention-session",
+  "retentionCheck": {
+    "oldStillInIdb": false,
+    "oldVisibleInHistory": false,
+    "remainingSessions": [
+      "11cb195e-128d-4f01-ab1c-c08d3c5d7cc7",
+      "da610051-f08d-49e5-92ca-804b62221a72"
+    ]
+  },
+  "exportSummary": {
+    "suggestedFilename": "focusmind-export-20261225-161805.json",
+    "successText": "Export crééFichier téléchargé : focusmind-export-20261225-161805.json. Il contient vos matières, objectifs, sessions, événements et réglages ; conservez-le en lieu sûr.",
+    "exportFormat": "focusmind-export",
+    "exportVersion": 1,
+    "appVersion": "0.7.0",
+    "dbSchemaVersion": 1,
+    "sessionIds": [
+      "11cb195e-128d-4f01-ab1c-c08d3c5d7cc7",
+      "da610051-f08d-49e5-92ca-804b62221a72"
+    ],
+    "sessionCount": 2,
+    "nestedEvents": [
+      0,
+      0
+    ],
+    "nestedAlerts": [
+      0,
+      0
+    ],
+    "settingsMinActive": 5000,
+    "settingsRetention": 7,
+    "forbiddenKeys": [],
+    "hasImportKey": false
+  },
+  "singleDelete": {
+    "deleteConfirmText": "Supprimer cette session ?La session, ses événements et ses alertes seront supprimés de ce navigateur. Les réglages ne sont pas modifiés. Cette action est irréversible.Supprimer définitivementAnnuler",
+    "announcement": "Session supprimée.",
+    "deletedId": "unknown",
+    "remainingSessionIds": [
+      "da610051-f08d-49e5-92ca-804b62221a72"
+    ],
+    "deletedEventsRemaining": 0,
+    "deletedAlertsRemaining": 0,
+    "rowsAfterReload": [
+      "25/12/2026Physique00:05100 / 100Téléphone : 0 · Yeux fermés prolongés : 0Interrompue — récupéréeVoir le rapport"
+    ],
+    "retentionAfterDelete": 7,
+    "minActiveAfterDelete": 5000
+  },
+  "deleteAll": {
+    "deleteAllConfirmText": "Supprimer toutes les données locales ?Toutes les sessions, événements, alertes et réglages enregistrés dans ce navigateur seront supprimés. Les fichiers exportés restent sur votre appareil. Cette action est irréversible.Supprimer définitivement toutAnnuler",
+    "deleteAllSuccessText": "Toutes les données locales ont été supprimées.",
+    "sessionsAfterDelete": 0,
+    "eventsAfterDelete": 0,
+    "alertsAfterDelete": 0,
+    "settingsAfterDelete": null,
+    "settingsAfterReload": {
+      "minScorableActiveMs": "30000",
+      "minFaceObservedMs": "10000",
+      "retention": "keep",
+      "exportEnabled": true,
+      "deleteAllEnabled": true,
+      "rulesPersistenceNote": "Les règles et seuils sont enregistrés localement dans ce navigateur et appliqués aux nouvelles sessions."
+    },
+    "sessionsAfterReload": 0,
+    "eventsAfterReload": 0,
+    "alertsAfterReload": 0,
+    "historyShowsEmptyState": true
+  },
+  "collectors": {
+    "requestCount": 106,
+    "externalRequests": [],
+    "headerReports": [],
+    "consoleErrors": [],
+    "unexpectedConsoleErrors": [],
+    "pageErrors": []
+  }
+}

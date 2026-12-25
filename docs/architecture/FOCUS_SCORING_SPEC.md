@@ -204,6 +204,8 @@ To keep analytics consistent with session semantics, the following is the propos
 
 These definitions are explicitly marked proposed until owner confirms `OQ-12`; Phase 7 implements after Gate 3 approval.
 
+**Phase 7 implementation note (2026-12-25):** confirmed at Gate 3 and implemented in `src/application/analytics-service.ts` (`aggregateSessions`, `aggregatePeriod`, `buildDailySeries`, `buildWeeklySeries`, `computeSessionReport`, `compareSessions`). Sessions are assigned to the local day/ISO week of their `createdAt`; the weighted period score only includes `available`/`partial` sessions with `activeMs > 0`, while `insufficient_data`/zero-active sessions are excluded and counted. Recovery recomputation follows §6 (`activeMs`/`faceObservedMs` preserved from the checkpoint, event durations/score recomputed at the checkpoint boundary).
+
 ## 8. Explainability & UI copy requirements
 
 Every place the score is shown (dashboard, session summary, history detail, analytics, coach/report):

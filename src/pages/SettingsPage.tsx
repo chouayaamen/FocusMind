@@ -1,9 +1,9 @@
-import { Bell, Camera, Download, Settings, ShieldCheck, Trash2 } from 'lucide-react';
+import { Camera, Settings } from 'lucide-react';
 import { DemoBadge } from '../components/DemoBadge';
-import { DemoBanner } from '../components/DemoBanner';
 import { PageHeader } from '../components/PageHeader';
-import { Alert } from '../components/ui/alert';
-import { Button } from '../components/ui/button';
+import { DataSettingsCard } from '../components/settings/DataSettingsCard';
+import { SessionRulesSettings } from '../components/settings/SessionRulesSettings';
+import { StorageStatusAlert } from '../components/StorageStatusAlert';
 import {
   Card,
   CardContent,
@@ -25,8 +25,9 @@ export default function SettingsPage() {
       <PageHeader title={page.title} description={page.description} />
 
       <div className="space-y-5">
-        <DemoBanner />
-        <Alert variant="info">{page.previewNote}</Alert>
+        <StorageStatusAlert />
+
+        <SessionRulesSettings />
 
         <div className="grid gap-5 lg:grid-cols-2">
           <Card>
@@ -58,14 +59,12 @@ export default function SettingsPage() {
                 >
                   <option value="default">{page.cameraDefaultOption}</option>
                 </select>
+                <p className="text-xs text-slate-500">{page.cameraPreviewNote}</p>
               </div>
               <ul className="space-y-2 text-sm text-slate-700">
-                {copy.pages.session.privacyPoints.map((point) => (
+                {copy.camera.privacyPoints.map((point) => (
                   <li key={point} className="flex items-start gap-2">
-                    <ShieldCheck
-                      className="mt-0.5 h-4 w-4 shrink-0 text-emerald-700"
-                      aria-hidden="true"
-                    />
+                    <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-emerald-700" />
                     <span>{point}</span>
                   </li>
                 ))}
@@ -73,96 +72,9 @@ export default function SettingsPage() {
             </CardContent>
           </Card>
 
-          <Card>
-            <CardHeader>
-              <div className="flex flex-wrap items-center justify-between gap-2">
-                <div className="flex items-center gap-2">
-                  <span className="rounded-lg bg-amber-50 p-2 text-amber-800">
-                    <Bell className="h-4 w-4" aria-hidden="true" />
-                  </span>
-                  <CardTitle>{page.alertsTitle}</CardTitle>
-                </div>
-                <DemoBadge />
-              </div>
-              <CardDescription>{page.alertsNote}</CardDescription>
-            </CardHeader>
-            <CardContent className="space-y-4">
-              <label className="flex items-start gap-2.5 text-sm text-slate-800">
-                <input type="checkbox" disabled defaultChecked className="mt-0.5 h-4 w-4" />
-                <span>{page.alertPhoneLabel}</span>
-              </label>
-              <label className="flex items-start gap-2.5 text-sm text-slate-800">
-                <input type="checkbox" disabled defaultChecked className="mt-0.5 h-4 w-4" />
-                <span>{page.alertEyesLabel}</span>
-              </label>
-              <label className="flex items-start gap-2.5 text-sm text-slate-800">
-                <input type="checkbox" disabled className="mt-0.5 h-4 w-4" />
-                <span>{page.alertSoundLabel}</span>
-              </label>
-              <div className="space-y-1.5">
-                <label
-                  htmlFor="settings-cooldown"
-                  className="block text-sm font-medium text-slate-800"
-                >
-                  {page.alertCooldownLabel}
-                </label>
-                <input
-                  id="settings-cooldown"
-                  type="number"
-                  min={15}
-                  max={600}
-                  defaultValue={60}
-                  disabled
-                  className={`${disabledControlClass} w-32`}
-                />
-              </div>
-            </CardContent>
-          </Card>
+          <DataSettingsCard />
 
-          <Card>
-            <CardHeader>
-              <div className="flex flex-wrap items-center justify-between gap-2">
-                <div className="flex items-center gap-2">
-                  <span className="rounded-lg bg-slate-100 p-2 text-slate-700">
-                    <ShieldCheck className="h-4 w-4" aria-hidden="true" />
-                  </span>
-                  <CardTitle>{page.dataTitle}</CardTitle>
-                </div>
-                <DemoBadge />
-              </div>
-              <CardDescription>{page.dataNote}</CardDescription>
-            </CardHeader>
-            <CardContent className="space-y-4">
-              <div className="space-y-1.5">
-                <label
-                  htmlFor="settings-retention"
-                  className="block text-sm font-medium text-slate-800"
-                >
-                  {page.retentionLabel}
-                </label>
-                <select
-                  id="settings-retention"
-                  disabled
-                  defaultValue="keep"
-                  className={`${disabledControlClass} w-full max-w-sm`}
-                >
-                  <option value="keep">{page.retentionKeep}</option>
-                </select>
-              </div>
-              <div className="flex flex-wrap gap-2">
-                <Button variant="secondary" size="sm" disabled>
-                  <Download className="h-4 w-4" aria-hidden="true" />
-                  {page.exportLabel}
-                </Button>
-                <Button variant="danger" size="sm" disabled>
-                  <Trash2 className="h-4 w-4" aria-hidden="true" />
-                  {page.deleteAllLabel}
-                </Button>
-              </div>
-            </CardContent>
-          </Card>
-
-          <Card>
+          <Card className="lg:col-span-2">
             <CardHeader>
               <div className="flex flex-wrap items-center justify-between gap-2">
                 <div className="flex items-center gap-2">
@@ -183,7 +95,7 @@ export default function SettingsPage() {
               </ul>
             </CardContent>
             <CardFooter>
-              <p className="text-xs text-slate-500">{copy.demo.previewNote}</p>
+              <p className="text-xs text-slate-500">{page.appearancePreviewNote}</p>
             </CardFooter>
           </Card>
         </div>

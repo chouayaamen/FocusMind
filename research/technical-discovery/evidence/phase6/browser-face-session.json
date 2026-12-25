@@ -1,0 +1,409 @@
+{
+  "scenario": "face_fixture_clean_session_pause_resume_hidden_tab",
+  "browserVersion": "159.0.4402.78",
+  "fixture": "face_open_obama.y4m",
+  "settings": {
+    "thresholds": {
+      "minScorableActiveMs": "5000",
+      "minFaceObservedMs": "1000",
+      "soundState": "Son non activé sur cette page.",
+      "toggleChecked": false
+    },
+    "sound": null
+  },
+  "liveAvailable": {
+    "activeCard": true,
+    "monitoringBadge": "Surveillance active — traitement local",
+    "elapsed": "00:05",
+    "remaining": "24:54",
+    "cameraBadge": "Surveillance active — traitement local",
+    "shellIndicator": true,
+    "scoreStatus": "Estimation comportementale",
+    "scoreValue": "100",
+    "scoreActiveTime": "00:05",
+    "scoreFaceObserved": "00:05",
+    "scoreCoverage": "98,3 %",
+    "scorePhoneExposure": "0,0 %",
+    "scoreWeights": "Téléphone 60 % · Yeux 40 %",
+    "events": [],
+    "frames": "21",
+    "alertsIssuedCounter": "0",
+    "video": {
+      "width": 640,
+      "height": 480,
+      "readyState": 4,
+      "paused": false,
+      "hasStream": true
+    },
+    "streams": 1,
+    "gumCalls": 1
+  },
+  "pausedFirst": {
+    "pausedCard": true,
+    "title": "Session en pause",
+    "elapsed": "00:05",
+    "cameraBadge": "Session en pause",
+    "cameraOverlayText": "Session en pauseSurveillance en pause — la caméra est libérée.",
+    "shellIndicator": false,
+    "alertHostPresent": false,
+    "bodyText": "Session en pauseSurveillance inactiveVous avez mis la session en pause.Temps actif00:05La caméra est libérée et le temps actif est figé. La reprise nécessite un clic explicite.Résumé conservé en mémoire uniquement — aucune donnée enregistrée pour l’instant.Reprendre la sessionTerminer la session"
+  },
+  "pausedTracksFirst": [
+    [
+      "ended"
+    ]
+  ],
+  "pausedLater": {
+    "pausedCard": true,
+    "title": "Session en pause",
+    "elapsed": "00:05",
+    "cameraBadge": "Session en pause",
+    "cameraOverlayText": "Session en pauseSurveillance en pause — la caméra est libérée.",
+    "shellIndicator": false,
+    "alertHostPresent": false,
+    "bodyText": "Session en pauseSurveillance inactiveVous avez mis la session en pause.Temps actif00:05La caméra est libérée et le temps actif est figé. La reprise nécessite un clic explicite.Résumé conservé en mémoire uniquement — aucune donnée enregistrée pour l’instant.Reprendre la sessionTerminer la session"
+  },
+  "pausedTracksLater": [
+    [
+      "ended"
+    ]
+  ],
+  "resumed": {
+    "activeCard": true,
+    "monitoringBadge": "Surveillance active — traitement local",
+    "elapsed": "00:06",
+    "remaining": "24:53",
+    "cameraBadge": "Surveillance active — traitement local",
+    "shellIndicator": true,
+    "scoreStatus": "Estimation comportementale",
+    "scoreValue": "100",
+    "scoreActiveTime": "00:06",
+    "scoreFaceObserved": "00:06",
+    "scoreCoverage": "96,0 %",
+    "scorePhoneExposure": "0,0 %",
+    "scoreWeights": "Téléphone 60 % · Yeux 40 %",
+    "events": [],
+    "frames": "28",
+    "alertsIssuedCounter": "0",
+    "video": {
+      "width": 640,
+      "height": 480,
+      "readyState": 4,
+      "paused": false,
+      "hasStream": true
+    },
+    "streams": 2,
+    "gumCalls": 2
+  },
+  "resumedTracks": [
+    [
+      "ended"
+    ],
+    [
+      "live"
+    ]
+  ],
+  "summary": {
+    "summaryPresent": true,
+    "summaryText": "Session terminéeRésumé conservé en mémoire — il ne sera pas retrouvé après rechargement tant que l’historique local n’est pas implémenté (Phase 7).Nouvelle sessionMathématiquesRéviser le chapitre 4Temps actif00:06Temps en pause00:01Durée prévue25 minRésumé conservé en mémoire uniquement — aucune donnée enregistrée pour l’instant.Score de focusScore final de cette session (en mémoire).Estimation comportementale100/ 100Formule focus-score-v1 · Calculé à 01:52:54Estimation comportementale basée sur les événements observés. Ne mesure pas l’attention, la fatigue ou l’état mental.Composantes du calculTout est calculé à partir des événements confirmés et de la couverture d’observation ; aucune pénalité cachée.Temps actif00:06Temps avec visage observé00:06Couverture du visage93,3 %Temps avec téléphone visible0,0 sTemps de fermeture prolongée des yeux0,0 sExposition téléphone0,0 %Exposition fermeture des yeux0,0 %Pondération utiliséeTéléphone 60 % · Yeux 40 %Points retirés — téléphone0,00Points retirés — yeux0,00Total des points retirés0,00Temps de concentration estimé (dérivé)00:06Événements confirmés comptabilisésTéléphone 0 · Yeux 0 · Visage absent 0 · Orientation 0Alertes émises0Événements confirmésSeuls les événements confirmés après persistance temporelle apparaissent ici. Une détection isolée ne déclenche ni événement, ni alerte, ni comptage.Aucun événement confirmé pendant cette",
+    "scoreStatus": "Estimation comportementale",
+    "scoreValue": "100",
+    "scoreBadge": "Estimation comportementale",
+    "scoreActiveTime": "00:06",
+    "scoreFaceObserved": "00:06",
+    "scoreCoverage": "93,3 %",
+    "scorePhoneExposure": "0,0 %",
+    "scoreEyeExposure": "0,0 %",
+    "scoreWeights": "Téléphone 60 % · Yeux 40 %",
+    "scoreEstimated": "00:06",
+    "partialNote": null,
+    "eventsSummary": "Événements confirmésSeuls les événements confirmés après persistance temporelle apparaissent ici. Une détection isolée ne déclenche ni événement, ni alerte, ni comptage.Aucun événement confirmé pendant cette session. Une observation propre ne prouve pas l’absence de distraction hors champ.",
+    "alertsSummary": "Aucune alerte émise pendant cette session.",
+    "limits": "Limites à garder en têteLe score est une estimation comportementale fondée uniquement sur le téléphone visible et la fermeture prolongée des yeux, pondérés par la couverture d’observation. La caméra n",
+    "summaryBlocks": [
+      "Temps actif00:06",
+      "Temps en pause00:01",
+      "Durée prévue25 min",
+      "Temps actif00:06",
+      "Temps avec visage observé00:06",
+      "Couverture du visage93,3 %",
+      "Temps avec téléphone visible0,0 s",
+      "Temps de fermeture prolongée des yeux0,0 s",
+      "Exposition téléphone0,0 %",
+      "Exposition fermeture des yeux0,0 %",
+      "Pondération utiliséeTéléphone 60 % · Yeux 40 %",
+      "Points retirés — téléphone0,00",
+      "Points retirés — yeux0,00",
+      "Total des points retirés0,00",
+      "Temps de concentration estimé (dérivé)00:06",
+      "Événements confirmés comptabilisésTéléphone 0 · Yeux 0 · Visage absent 0 · Orientation 0",
+      "Alertes émises0"
+    ],
+    "activeCard": false,
+    "livePanel": false,
+    "shellIndicator": false,
+    "guardBlocked": 0
+  },
+  "finalTracks": [
+    [
+      "ended"
+    ],
+    [
+      "ended"
+    ]
+  ],
+  "hiddenTab": {
+    "hiddenState": {
+      "visibility": "hidden"
+    },
+    "beforeHidden": {
+      "activeCard": true,
+      "monitoringBadge": "Surveillance active — traitement local",
+      "elapsed": "00:01",
+      "remaining": "09:58",
+      "cameraBadge": "Surveillance active — traitement local",
+      "shellIndicator": true,
+      "scoreStatus": "Données insuffisantes",
+      "scoreValue": "—",
+      "scoreActiveTime": "00:01",
+      "scoreFaceObserved": "00:01",
+      "scoreCoverage": "92,6 %",
+      "scorePhoneExposure": "—",
+      "scoreWeights": "Téléphone 60 % · Yeux 40 %",
+      "events": [],
+      "frames": "5",
+      "alertsIssuedCounter": "0",
+      "video": {
+        "width": 640,
+        "height": 480,
+        "readyState": 4,
+        "paused": false,
+        "hasStream": true
+      },
+      "streams": 3,
+      "gumCalls": 3
+    },
+    "pausedByHidden": {
+      "pausedCard": true,
+      "title": "Session en pause",
+      "elapsed": "00:01",
+      "cameraBadge": "Session en pause",
+      "cameraOverlayText": "Session en pauseSurveillance en pause — la caméra est libérée.",
+      "shellIndicator": false,
+      "alertHostPresent": false,
+      "bodyText": "Session en pauseSurveillance inactiveOnglet inactif — la session a été mise en pause automatiquement. Reprenez manuellement pour relancer la caméra.Temps actif00:01La caméra est libérée et le temps actif est figé. La reprise nécessite un clic explicite.Résumé conservé en mémoire uniquement — aucune donnée enregistrée pour l’instant.Reprendre la sessionTerminer la session"
+    },
+    "hiddenTracks": [
+      [
+        "ended"
+      ],
+      [
+        "ended"
+      ],
+      [
+        "ended"
+      ]
+    ],
+    "afterVisible": {
+      "pausedCard": true,
+      "title": "Session en pause",
+      "elapsed": "00:01",
+      "cameraBadge": "Session en pause",
+      "cameraOverlayText": "Session en pauseSurveillance en pause — la caméra est libérée.",
+      "shellIndicator": false,
+      "alertHostPresent": false,
+      "bodyText": "Session en pauseSurveillance inactiveOnglet inactif — la session a été mise en pause automatiquement. Reprenez manuellement pour relancer la caméra.Temps actif00:01La caméra est libérée et le temps actif est figé. La reprise nécessite un clic explicite.Résumé conservé en mémoire uniquement — aucune donnée enregistrée pour l’instant.Reprendre la sessionTerminer la session"
+    },
+    "hiddenSummary": {
+      "summaryPresent": true,
+      "summaryText": "Session terminéeRésumé conservé en mémoire — il ne sera pas retrouvé après rechargement tant que l’historique local n’est pas implémenté (Phase 7).Nouvelle sessionHistoireTemps actif00:01Temps en pause00:00Durée prévue10 minRésumé conservé en mémoire uniquement — aucune donnée enregistrée pour l’instant.Score de focusScore final de cette session (en mémoire).Données insuffisantes—Données insuffisantesFormule focus-score-v1 · Calculé à 01:52:58Estimation comportementale basée sur les événements observés. Ne mesure pas l’attention, la fatigue ou l’état mental.Le score n’est calculé qu’après au moins 00:05 de temps actif. Il s’agit d’une estimation comportementale, jamais d’une mesure de l’attention.Composantes du calculTout est calculé à partir des événements confirmés et de la couverture d’observation ; aucune pénalité cachée.Temps actif00:01Temps avec visage observé00:01Couverture du visage90,2 %Temps avec téléphone visible0,0 sTemps de fermeture prolongée des yeux0,0 sExposition téléphone—Exposition fermeture des yeux—Pondération utiliséeTéléphone 60 % · Yeux 40 %Points retirés — téléphone0,00Points retirés — yeux0,00Total des points retirés0,00Temps de concentration estimé (dérivé)—Événements confirmés comptabilisésTéléphone 0 · Yeux 0 · Visage absent 0 · Orientation 0Alertes émises0Événements confirmésSeuls les événements confirmés après persistance temporelle apparaissent i",
+      "scoreStatus": "Données insuffisantes",
+      "scoreValue": "—",
+      "scoreBadge": "Données insuffisantes",
+      "scoreActiveTime": "00:01",
+      "scoreFaceObserved": "00:01",
+      "scoreCoverage": "90,2 %",
+      "scorePhoneExposure": "—",
+      "scoreEyeExposure": "—",
+      "scoreWeights": "Téléphone 60 % · Yeux 40 %",
+      "scoreEstimated": "—",
+      "partialNote": null,
+      "eventsSummary": "Événements confirmésSeuls les événements confirmés après persistance temporelle apparaissent ici. Une détection isolée ne déclenche ni événement, ni alerte, ni comptage.Aucun événement confirmé pendant cette session. Une observation propre ne prouve pas l’absence de distraction hors champ.",
+      "alertsSummary": "Aucune alerte émise pendant cette session.",
+      "limits": "Limites à garder en têteLe score est une estimation comportementale fondée uniquement sur le téléphone visible et la fermeture prolongée des yeux, pondérés par la couverture d’observation. La caméra n",
+      "summaryBlocks": [
+        "Temps actif00:01",
+        "Temps en pause00:00",
+        "Durée prévue10 min",
+        "Temps actif00:01",
+        "Temps avec visage observé00:01",
+        "Couverture du visage90,2 %",
+        "Temps avec téléphone visible0,0 s",
+        "Temps de fermeture prolongée des yeux0,0 s",
+        "Exposition téléphone—",
+        "Exposition fermeture des yeux—",
+        "Pondération utiliséeTéléphone 60 % · Yeux 40 %",
+        "Points retirés — téléphone0,00",
+        "Points retirés — yeux0,00",
+        "Total des points retirés0,00",
+        "Temps de concentration estimé (dérivé)—",
+        "Événements confirmés comptabilisésTéléphone 0 · Yeux 0 · Visage absent 0 · Orientation 0",
+        "Alertes émises0"
+      ],
+      "activeCard": false,
+      "livePanel": false,
+      "shellIndicator": false,
+      "guardBlocked": 0
+    },
+    "hiddenFinalTracks": [
+      [
+        "ended"
+      ],
+      [
+        "ended"
+      ],
+      [
+        "ended"
+      ]
+    ]
+  },
+  "network": {
+    "requestCount": 25,
+    "externalRequests": [],
+    "headerReports": [
+      {
+        "path": "/workers/vision.worker.js",
+        "status": 200,
+        "csp": "default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self'; connect-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; media-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'none'; frame-ancestors 'none'",
+        "coop": "same-origin",
+        "coep": "require-corp"
+      },
+      {
+        "path": "/wasm/mediapipe/vision_bundle.js",
+        "status": 200,
+        "csp": "default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self'; connect-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; media-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'none'; frame-ancestors 'none'",
+        "coop": "same-origin",
+        "coep": "require-corp"
+      },
+      {
+        "path": "/wasm/mediapipe/vision_wasm_internal.js",
+        "status": 200,
+        "csp": "default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self'; connect-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; media-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'none'; frame-ancestors 'none'",
+        "coop": "same-origin",
+        "coep": "require-corp"
+      },
+      {
+        "path": "/wasm/mediapipe/vision_wasm_internal.wasm",
+        "status": 200,
+        "csp": "default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self'; connect-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; media-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'none'; frame-ancestors 'none'",
+        "coop": "same-origin",
+        "coep": "require-corp"
+      },
+      {
+        "path": "/models/face_landmarker.task",
+        "status": 200,
+        "csp": "default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self'; connect-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; media-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'none'; frame-ancestors 'none'",
+        "coop": "same-origin",
+        "coep": "require-corp"
+      },
+      {
+        "path": "/wasm/mediapipe/vision_wasm_internal.js",
+        "status": 200,
+        "csp": "default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self'; connect-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; media-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'none'; frame-ancestors 'none'",
+        "coop": "same-origin",
+        "coep": "require-corp"
+      },
+      {
+        "path": "/wasm/mediapipe/vision_wasm_internal.wasm",
+        "status": 200,
+        "csp": "default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self'; connect-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; media-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'none'; frame-ancestors 'none'",
+        "coop": "same-origin",
+        "coep": "require-corp"
+      },
+      {
+        "path": "/models/efficientdet_lite0_int8.tflite",
+        "status": 200,
+        "csp": "default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self'; connect-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; media-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'none'; frame-ancestors 'none'",
+        "coop": "same-origin",
+        "coep": "require-corp"
+      },
+      {
+        "path": "/workers/vision.worker.js",
+        "status": 200,
+        "csp": "default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self'; connect-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; media-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'none'; frame-ancestors 'none'",
+        "coop": "same-origin",
+        "coep": "require-corp"
+      },
+      {
+        "path": "/wasm/mediapipe/vision_bundle.js",
+        "status": 200,
+        "csp": "default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self'; connect-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; media-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'none'; frame-ancestors 'none'",
+        "coop": "same-origin",
+        "coep": "require-corp"
+      },
+      {
+        "path": "/wasm/mediapipe/vision_wasm_internal.js",
+        "status": 200,
+        "csp": "default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self'; connect-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; media-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'none'; frame-ancestors 'none'",
+        "coop": "same-origin",
+        "coep": "require-corp"
+      },
+      {
+        "path": "/wasm/mediapipe/vision_wasm_internal.wasm",
+        "status": 200,
+        "csp": "default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self'; connect-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; media-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'none'; frame-ancestors 'none'",
+        "coop": "same-origin",
+        "coep": "require-corp"
+      },
+      {
+        "path": "/models/face_landmarker.task",
+        "status": 200,
+        "csp": "default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self'; connect-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; media-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'none'; frame-ancestors 'none'",
+        "coop": "same-origin",
+        "coep": "require-corp"
+      },
+      {
+        "path": "/wasm/mediapipe/vision_wasm_internal.js",
+        "status": 200,
+        "csp": "default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self'; connect-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; media-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'none'; frame-ancestors 'none'",
+        "coop": "same-origin",
+        "coep": "require-corp"
+      },
+      {
+        "path": "/wasm/mediapipe/vision_wasm_internal.wasm",
+        "status": 200,
+        "csp": "default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self'; connect-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; media-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'none'; frame-ancestors 'none'",
+        "coop": "same-origin",
+        "coep": "require-corp"
+      },
+      {
+        "path": "/models/efficientdet_lite0_int8.tflite",
+        "status": 200,
+        "csp": "default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self'; connect-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; media-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'none'; frame-ancestors 'none'",
+        "coop": "same-origin",
+        "coep": "require-corp"
+      }
+    ]
+  },
+  "consoleErrors": [
+    {
+      "type": "error",
+      "text": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU."
+    },
+    {
+      "type": "error",
+      "text": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU."
+    },
+    {
+      "type": "error",
+      "text": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU."
+    },
+    {
+      "type": "error",
+      "text": "INFO: Created TensorFlow Lite XNNPACK delegate for CPU."
+    }
+  ],
+  "unexpectedConsoleErrors": [],
+  "pageErrors": [],
+  "guardBlocked": 0
+}
