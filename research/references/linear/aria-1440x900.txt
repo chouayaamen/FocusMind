@@ -1,0 +1,280 @@
+- region "Notifications alt+T"
+- link "Skip to content →":
+  - /url: "#skip-nav"
+- complementary "Announcement":
+  - link "Introducing the new Linear The place where your team builds. See announcement":
+    - /url: /releases/2026
+- banner:
+  - navigation "Main":
+    - list "Site navigation":
+      - listitem:
+        - link "Navigate to home":
+          - /url: /homepage
+          - img "Linear"
+      - listitem:
+        - list:
+          - listitem:
+            - button "Product"
+          - listitem:
+            - button "Resources"
+          - listitem:
+            - link "Customers":
+              - /url: /customers
+          - listitem:
+            - link "Pricing":
+              - /url: /pricing
+          - listitem:
+            - link "Now":
+              - /url: /now
+          - listitem:
+            - link "Contact":
+              - /url: /contact
+        - list:
+          - listitem:
+            - link "Log in":
+              - /url: /login
+          - listitem:
+            - link "Sign up":
+              - /url: /signup
+- main:
+  - heading "Where your teams plan, build, and review software" [level=1]
+  - link "Get started":
+    - /url: /signup
+  - link "Contact sales":
+    - /url: /contact/sales
+  - link "New Workbench →":
+    - /url: https://linear.app/workbench
+  - region "Illustration notifications alt+T"
+  - tablist "Choose what to compose and where it goes":
+    - tab "Issue"
+    - tab "Chat"
+    - tab "Code" [selected]
+    - tab "Your Windows PC"
+  - paragraph: Trip summary build this
+  - paragraph: Powering more than 50,000 companies
+  - link "OpenAI Vercel ElevenLabs Salesforce Figma Coinbase Ramp":
+    - /url: /customers
+    - list:
+      - listitem:
+        - img "OpenAI"
+      - listitem:
+        - img "Vercel"
+      - listitem:
+        - img "ElevenLabs"
+      - listitem:
+        - img "Salesforce"
+      - listitem:
+        - img "Figma"
+      - listitem:
+        - img "Coinbase"
+      - listitem:
+        - img "Ramp"
+  - heading "Build on a shared foundation. Structured context for your software factory." [level=2]
+  - list:
+    - listitem:
+      - heading "Intake" [level=3]
+    - listitem:
+      - heading "Plan" [level=3]
+    - listitem:
+      - heading "Build" [level=3]
+    - listitem:
+      - heading "Review" [level=3]
+  - link "Beta Signals. Understand what your customers actually want.":
+    - /url: /signals
+    - img
+    - text: Beta
+    - paragraph: Signals. Understand what your customers actually want.
+  - link "Documents. Turn ideas into concrete specs, PRDs, and shared context.":
+    - /url: /documents
+    - img
+    - paragraph: Documents. Turn ideas into concrete specs, PRDs, and shared context.
+  - img
+  - paragraph: Issues, projects, initiatives. A clear hierarchy to organize product work.
+  - heading "The best place to build with AI. Start, steer, and review agent work." [level=2]
+  - link "Beta Workbench. A cloud IDE for all your agents. A single focused interface to start, steer, and review agent work.":
+    - /url: /workbench
+    - img
+    - text: Beta
+    - paragraph: Workbench. A cloud IDE for all your agents. A single focused interface to start, steer, and review agent work.
+  - link "Linear Code. A cloud coding agent that already knows the work.":
+    - /url: /code
+    - img
+    - paragraph: Linear Code. A cloud coding agent that already knows the work.
+  - link "With Linear’s context and coordination layer, we see our productivity materially improving. Chintan Turakhia Senior Director, AI-Native Engineering, Coinbase":
+    - /url: /customers/coinbase
+    - paragraph: With Linear’s context and coordination layer, we see our productivity materially improving.
+    - text: Chintan Turakhia Senior Director, AI-Native Engineering, Coinbase
+  - link "You have a choice between moving fast and moving with care. Linear helps us have both. Zack Reneau-Wedeen Head of Product, Sierra":
+    - /url: /customers/sierra
+    - paragraph: You have a choice between moving fast and moving with care. Linear helps us have both.
+    - text: Zack Reneau-Wedeen Head of Product, Sierra
+  - heading "Review more than just code. Understand what’s changed and why." [level=2]
+  - link "Beta Review Agent. Go beyond code. Automatically review changes against the original intent and work behind it.":
+    - /url: /reviews
+    - img
+    - text: Beta
+    - paragraph: Review Agent. Go beyond code. Automatically review changes against the original intent and work behind it.
+  - link "Guided Reviews & Diffs. A clear path through complex changes, with the issues and discussions behind them.":
+    - /url: /reviews
+    - img
+    - paragraph: Guided Reviews & Diffs. A clear path through complex changes, with the issues and discussions behind them.
+  - heading "Self-driving product operations. Automate recurring workstreams." [level=2]
+  - img
+  - text: Coming soon
+  - paragraph: Autopilot. Ready-made workflows for triage, projects, and code review that keep work moving.
+  - link "Automations. Run routine work across Linear and Slack, on a schedule or based on triggers.":
+    - /url: /docs/automations
+    - img
+    - paragraph: Automations. Run routine work across Linear and Slack, on a schedule or based on triggers.
+  - heading "A platform you can build on" [level=2]
+  - heading "Integrations" [level=4]
+  - text: Connect tools like Slack, GitHub, Figma, and Sentry to bring user feedback, conversations, and technical context into Linear.
+  - link "Learn more →":
+    - /url: /integrations
+  - heading "Linear MCP" [level=4]
+  - text: Take your context anywhere and provide your AI tools with secure access to your issues, projects, initiatives and more.
+  - link "Learn more →":
+    - /url: /docs/mcp
+  - heading "Developer platform" [level=4]
+  - text: Build your own apps and agents on top of the Linear platform using the GraphQL API and TypeScript SDK.
+  - link "Learn more →":
+    - /url: /developers
+  - link "Every month that we’ve used Linear, we’ve been able to find and report more bugs and fix them faster. Sam Sipe Head of Engineering, Scale":
+    - /url: /customers/scale
+    - paragraph: Every month that we’ve used Linear, we’ve been able to find and report more bugs and fix them faster.
+    - text: Sam Sipe Head of Engineering, Scale
+  - link "Our speed is intense and Linear helps us be action biased. Nik Koblov Head of Engineering, Ramp":
+    - /url: /customers/ramp
+    - paragraph: Our speed is intense and Linear helps us be action biased.
+    - text: Nik Koblov Head of Engineering, Ramp
+  - paragraph:
+    - text: Powering over
+    - strong: 50,000
+    - text: of the world’s most innovative companies
+  - link "Customer stories →":
+    - /url: /customers
+  - heading "Built for the future. Available today." [level=2]
+  - link "Get started":
+    - /url: /signup
+  - link "Talk to sales":
+    - /url: /contact/sales
+- contentinfo:
+  - link "Linear Logo":
+    - /url: /
+    - img "Linear Logo"
+  - heading "Core product" [level=3]
+  - list:
+    - listitem:
+      - link "Signals":
+        - /url: /signals
+    - listitem:
+      - link "Documents":
+        - /url: /documents
+    - listitem:
+      - link "Workbench":
+        - /url: /workbench
+    - listitem:
+      - link "Linear Code":
+        - /url: /code
+    - listitem:
+      - link "Agent platform":
+        - /url: /agents
+    - listitem:
+      - link "Reviews":
+        - /url: /reviews
+    - listitem:
+      - link "Insights":
+        - /url: /insights
+  - heading "Features" [level=3]
+  - list:
+    - listitem:
+      - link "Linear Asks":
+        - /url: /asks
+    - listitem:
+      - link "Mobile":
+        - /url: /mobile
+    - listitem:
+      - link "Security":
+        - /url: /security
+    - listitem:
+      - link "Integrations":
+        - /url: /integrations
+    - listitem:
+      - link "Pricing":
+        - /url: /pricing
+    - listitem:
+      - link "Changelog":
+        - /url: /changelog
+  - heading "Company" [level=3]
+  - list:
+    - listitem:
+      - link "About":
+        - /url: /about
+    - listitem:
+      - link "Customers":
+        - /url: /customers
+    - listitem:
+      - link "Careers":
+        - /url: /careers
+    - listitem:
+      - link "Blog":
+        - /url: /now
+    - listitem:
+      - link "Method":
+        - /url: /method
+    - listitem:
+      - link "Quality":
+        - /url: /quality
+    - listitem:
+      - link "Brand":
+        - /url: /brand
+  - heading "Resources" [level=3]
+  - list:
+    - listitem:
+      - link "Switch":
+        - /url: /switch
+    - listitem:
+      - link "Download":
+        - /url: /download
+    - listitem:
+      - link "Documentation":
+        - /url: /docs
+    - listitem:
+      - link "Developers":
+        - /url: /developers
+    - listitem:
+      - link "Status":
+        - /url: https://linearstatus.com
+    - listitem:
+      - link "Enterprise":
+        - /url: /enterprise
+    - listitem:
+      - link "Startups":
+        - /url: /startups
+  - heading "Connect" [level=3]
+  - list:
+    - listitem:
+      - link "Contact us":
+        - /url: /contact
+    - listitem:
+      - link "Community":
+        - /url: https://linear.app/join-slack
+    - listitem:
+      - link "X (Twitter)":
+        - /url: https://x.com/linear
+    - listitem:
+      - link "GitHub":
+        - /url: https://github.com/linear
+    - listitem:
+      - link "YouTube":
+        - /url: https://www.youtube.com/@linear
+  - link "Privacy":
+    - /url: /privacy
+  - link "Terms":
+    - /url: /terms
+  - link "Other Policies":
+    - /url: /legal
+  - link "DPA":
+    - /url: /dpa
+  - link "AUP":
+    - /url: /legal/aup

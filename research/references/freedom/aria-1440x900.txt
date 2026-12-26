@@ -1,0 +1,298 @@
+- banner:
+  - link "Freedom Logo on the Homepage":
+    - /url: https://freedom.to/
+    - img "Freedom Logo on the Homepage"
+  - navigation:
+    - link "Features":
+      - /url: https://freedom.to/features
+    - link "Download":
+      - /url: https://freedom.to/downloads
+    - link "Why Freedom":
+      - /url: https://freedom.to/why
+  - link "LOGIN":
+    - /url: https://freedom.to/log-in
+  - link "Homepage":
+    - /url: https://freedom.to
+    - img "Homepage"
+  - link "Features":
+    - /url: https://freedom.to/features
+  - link "Download":
+    - /url: https://freedom.to/downloads
+  - link "Why Freedom":
+    - /url: https://freedom.to/why
+  - link "START FOR FREE":
+    - /url: https://freedom.to/sign-up?utm_campaign=splash_new
+    - text: START FOR FREE
+    - img
+    - img
+- heading "Block distractions, unblock your life" [level=1]
+- link "Start for free":
+  - /url: https://freedom.to/sign-up
+  - text: Start for free
+  - img
+  - img
+- text: As seen in
+- img "The New Yorker Logo"
+- img "U.S. News"
+- img "Business Insider"
+- img "Consumer Reports"
+- img "Entrepeneur"
+- img "Wall Street Journal"
+- img "The Telegraph"
+- img "Wired"
+- img "The New Yorker Logo"
+- img "U.S. News"
+- img "Business Insider"
+- img "Consumer Reports"
+- img "Entrepeneur"
+- img "Wall Street Journal"
+- img "The Telegraph"
+- img "Wired"
+- img "The New Yorker Logo"
+- img "U.S. News"
+- img "Business Insider"
+- img "Consumer Reports"
+- img "Entrepeneur"
+- img "Wall Street Journal"
+- img "The Telegraph"
+- img "Wired"
+- img "Headphones"
+- paragraph: Freedom lets you focus on what truly matters.
+- heading "Whether that’s work, hobbies, or just a moment of calm." [level=2]
+- img "App Store Editor's Choice Award Logo"
+- heading "Rated 5 stars by creators, learners, and teams. Loved by remarkable minds." [level=2]
+- text: Best Blocker! “Hands down the best blocker that I’ve used. Hard to bypass and no glitches. Also cross-platform. Amazing." Jameserlee123 Worth every dollar. “Best app ever for handling information overload & compulsive phone use. Must-have for ADHD.” ADHDuser8 Helps you make money. “Depending on your job or career, this app can multiply your productivity. Check out locked mode, and make sure you use both Desktop and Phone modes.” David Koz Game Changer. “I want to kiss whoever made this app. I’m not stuck in the rabbit hole past bedtime anymore and am sleeping fully every night now.” Nessa3605 Exceptional Support. “Claire from support helped me immediately, even with complex problems.” LazyInnovator Switched from Opal. “My Opal annual subscription was about to renew so I investigated competitors and switched to Freedom. It is more affordable, simpler, and easier to adhere to.” Greasergrrl Life changing for real. "I was unsure of this after a friend recommended it to me. Will this really even stop me? But after the 30 day free trial I bought the full version!" Miabedilia Feels like the 2000s again. “Before social media, life felt more real. Having restrictions on social media has let my brain rest and now I have time to enjoy my other hobbies like art, video games, and movies.” hwakeenthedream Great app! "I like that this type of app/website blocker is built around “sessions” ranging from 1 minute, to 24 hours. This allows users to make adjustments without worrying about being locked out forever." Aaronarchuletta Saves my precious energy. “This app has been developed so well and I appreciate it so much- has made my phone a functional tool and not an anxiety machine - thanks to all involved 🙏” wktktktktktk Save your self! “This app helps so much! It stops the habit I have of late night and all night emailing, YouTubing or reel watching. I really appreciate this app!” Synch3579 Excellent productivity app “I regularly use Freedom to block late-night internet distractions so I don’t stay up too late online and lose sleep.” Green_Gl I absolutely adore it! “I've used similar apps before, but Freedom is different in how it blocks multiple devices at once. It gives me peace knowing my phone, laptop, & desktop are all distraction-free.” Daniel Viberg Try it & see the positive effects. “Having a tool that helps you commit to blocking distracting sites & apps is life-changing 🤩 Freedom helps me sleep better by shutting off internet access @ 9.45pm.” Pete Mackintosh Flexible Blocker. “Flexible blocker for people who just need a little push sometimes rather than a complete lockdown. I like that you can set recurring sessions.” Tundy T Helps me sleep on time. “I start my session at 10 pm so I’m forced to stop scrolling and either go to bed or do something else. It’s not magic, but it’s enough of a roadblock that it works for me.” Cartophiliac Best Blocker! “Hands down the best blocker that I’ve used. Hard to bypass and no glitches. Also cross-platform. Amazing." Jameserlee123 Worth every dollar. “Best app ever for handling information overload & compulsive phone use. Must-have for ADHD.” ADHDuser8 Helps you make money. “Depending on your job or career, this app can multiply your productivity. Check out locked mode, and make sure you use both Desktop and Phone modes.” David Koz Game Changer. “I want to kiss whoever made this app. I’m not stuck in the rabbit hole past bedtime anymore and am sleeping fully every night now.” Nessa3605 Exceptional Support. “Claire from support helped me immediately, even with complex problems.” LazyInnovator Switched from Opal. “My Opal annual subscription was about to renew so I investigated competitors and switched to Freedom. It is more affordable, simpler, and easier to adhere to.” Greasergrrl Life changing for real. "I was unsure of this after a friend recommended it to me. Will this really even stop me? But after the 30 day free trial I bought the full version!" Miabedilia Feels like the 2000s again. “Before social media, life felt more real. Having restrictions on social media has let my brain rest and now I have time to enjoy my other hobbies like art, video games, and movies.” hwakeenthedream Great app! "I like that this type of app/website blocker is built around “sessions” ranging from 1 minute, to 24 hours. This allows users to make adjustments without worrying about being locked out forever." Aaronarchuletta Saves my precious energy. “This app has been developed so well and I appreciate it so much- has made my phone a functional tool and not an anxiety machine - thanks to all involved 🙏” wktktktktktk Save your self! “This app helps so much! It stops the habit I have of late night and all night emailing, YouTubing or reel watching. I really appreciate this app!” Synch3579 Excellent productivity app “I regularly use Freedom to block late-night internet distractions so I don’t stay up too late online and lose sleep.” Green_Gl I absolutely adore it! “I've used similar apps before, but Freedom is different in how it blocks multiple devices at once. It gives me peace knowing my phone, laptop, & desktop are all distraction-free.” Daniel Viberg Try it & see the positive effects. “Having a tool that helps you commit to blocking distracting sites & apps is life-changing 🤩 Freedom helps me sleep better by shutting off internet access @ 9.45pm.” Pete Mackintosh Flexible Blocker. “Flexible blocker for people who just need a little push sometimes rather than a complete lockdown. I like that you can set recurring sessions.” Tundy T Helps me sleep on time. “I start my session at 10 pm so I’m forced to stop scrolling and either go to bed or do something else. It’s not magic, but it’s enough of a roadblock that it works for me.” Cartophiliac
+- link "Why use Freedom?":
+  - /url: https://freedom.to/why
+  - text: Why use Freedom?
+  - img
+  - img
+- heading "Real Focus. Real Productivity. Real Results." [level=2]
+- text: 4M+ people block distractions with Freedom +2.5 hrs of focused time gained every day 96% of users said they were more productive 80% believe Freedom made them a better contributor Freedom is perfect for
+- heading "increasing productivity" [level=2]
+- heading "building new habits" [level=2]
+- heading "improving relationships" [level=2]
+- link "Try for free":
+  - /url: https://freedom.to/sign-up
+  - text: Try for free
+  - img
+  - img
+- paragraph: Freedom isn’t just an app.
+- heading "It’s a science-backed tool for high-impact work." [level=2]
+- img "Carnegie Mellon University"
+- img "Carnegie Mellon University"
+- text: This study found 22% higher hourly earnings when the Freedom app was used.
+- link "Read More":
+  - /url: https://weis2021.econinfosec.org/wp-content/uploads/sites/3/2017/06/WEIS_2017_paper_26.pdf
+- img "Microsoft"
+- img "Microsoft"
+- text: Microsoft found that you’ll be 20% more productive at work with Freedom.
+- link "Read More":
+  - /url: https://www.microsoft.com/en-us/research/publication/how-blocking-distractions-affects-workplace-focus-and-productivity/#:~:text=distractions%20were%20blocked%20with%20software,taking%20breaks%20and%20therefore%2C%20experienced
+- img "PNAS"
+- img "PNAS"
+- text: This landmark study used Freedom for a 14-day detox. Participants were able to reverse 10-years of cognitive decline caused by social media use.
+- link "Read More":
+  - /url: https://academic.oup.com/pnasnexus/article/4/2/pgaf017/8016017
+- img "Cardiff University"
+- img "Cardiff University"
+- text: Freedom as a top-tier example of disconnective media and self-inhibiting tech.
+- link "Read More":
+  - /url: https://www.cogitatiopress.com/mediaandcommunication/article/view/8586
+- img "Arizona State University"
+- img "Arizona State University"
+- text: Focused sessions increase task efficiency and lower cognitive fatigue.
+- link "Read More":
+  - /url: https://doi.org/10.1080/03634523.2016.1159317
+- img "University of Waterloo"
+- img "University of Waterloo"
+- text: Participants completed 27% more tasks per hour when Freedom was used to block.
+- link "Read More":
+  - /url: https://doi.org/10.5206/cjsotl-rcacea.2019.1.8002
+- img "NSU Florida"
+- img "NSU Florida"
+- text: Freedom empowers users to limit screen time, reduce distractions, and improve focus for online learning and work.
+- link "Read More":
+  - /url: https://nsuworks.nova.edu/fdla-journal/vol8/iss1/9/?utm_source=nsuworks.nova.edu%2Ffdla-journal%2Fvol8%2Fiss1%2F9&utm_medium=PDF&utm_campaign=PDFCoverPages
+- img "University of Oslo"
+- img "University of Oslo"
+- text: This study reveals how digital detox apps like Freedom, with self-inhibiting design encourage digital well-being.
+- link "Read More":
+  - /url: https://doi.org/10.1080/10447318.2024.2431364
+- text: Millions have taken back their time.
+- heading "Now it’s your turn." [level=2]
+- link "Try for free":
+  - /url: https://freedom.to/sign-up
+  - text: Try for free
+  - img
+  - img
+- heading "One session. All devices. Zero distractions." [level=2]
+- img "A laptop, monitor, tablet and phone all synced togther"
+- heading "Freedom is available on" [level=2]
+- img "MacOS"
+- heading "MacOS" [level=3]
+- img "Windows"
+- heading "Windows" [level=3]
+- img "iOS"
+- heading "iOS" [level=3]
+- img "Android"
+- heading "Android" [level=3]
+- img "Chromebook"
+- heading "Chromebook" [level=3]
+- img "Linux"
+- heading "Linux" [level=3]
+- link "Download for free":
+  - /url: https://freedom.to/downloads
+  - text: Download for free
+  - img
+  - img
+- heading "Reclaim your time in 3 easy steps." [level=2]
+- img "A series of digital devices"
+- text: "1"
+- heading "Select your devices" [level=3]
+- text: Phone, tablet, laptop, or all three. Freedom syncs them all.
+- img "A series of blocked apps"
+- text: "2"
+- heading "Choose what to block" [level=3]
+- text: Apps, websites, or the entire internet.
+- img "Freedom app logo"
+- text: "3"
+- heading "Set it and you're free!" [level=3]
+- text: Set your session length and frequency. When Freedom’s on, you’re free from distractions.
+- link "BE INCREDIBLY PRODUCTIVE":
+  - /url: https://freedom.to/sign-up
+  - text: BE INCREDIBLY PRODUCTIVE
+  - img
+  - img
+- heading "Features that unblock your life." [level=2]
+- img "A phone screen showing the Freedom app blocking apps and websites"
+- heading "Block Apps, Websites, or the entire Internet" [level=3]
+- text: Whether it's Instagram, TikTok, ESPN, or YouTube, block an unlimited number of distracting app & websites so you can focus on what matters.
+- img "A phone screen showing the Freedom app scheduling the blocking sessions with several dates and timings"
+- heading "Scheduling" [level=3]
+- text: Use Advance and Recurring schedules to pre-commit to focus. Just set it and forget it. Freedom starts automatically on your schedule. Planning focused time is the most powerful way to achieve it.
+- img "A phone screen showing the Freedom app in locked mode"
+- heading "Locked Mode" [level=3]
+- text: Locked mode keeps you on track. It prevents quitting a Freedom session, giving an extra boost for your willpower.
+- img "A phone screen showing the Freedom app and the blocklists in it"
+- heading "Blocklists" [level=3]
+- text: Select apps and websites from our preset lists, or create an unlimited number of custom blocklists to target your biggest distractions.
+- img "A phone screen showing the Freedom app where music and ambient sound is being set up"
+- heading "Ambient Sound for Focus" [level=3]
+- text: Be transported to a café, library, office or nature. Ambient sounds and optimized music help you focus and stay deep in your work.
+- heading "Frequently Asked Questions" [level=2]
+- heading "What makes Freedom different from other focus and screen time apps?" [level=3]
+- heading "Is Freedom free?" [level=3]
+- heading "Does Freedom block both apps and websites?" [level=3]
+- heading "What are some other cool Freedom features I should know about?" [level=3]
+- heading "Why should I believe you? Who else uses Freedom and gets these results?" [level=3]
+- heading "How can I get Freedom for everyone in my company?" [level=3]
+- img "A freedom app butterfly"
+- heading "Make your next hour count." [level=2]
+- link "GET Freedom":
+  - /url: https://freedom.to/sign-up
+  - text: GET Freedom
+  - img
+  - img
+- text: Get Started
+- link "Freedom Premium":
+  - /url: https://freedom.to/premium
+- link "Freedom Forever":
+  - /url: https://freedom.to/forever
+- link "Freedom on App Store":
+  - /url: https://apps.apple.com/us/app/freedom-screen-time-control/id1269788228
+- link "Freedom on Play Store":
+  - /url: https://play.google.com/store/apps/details?id=to.freedom.android2
+- link "For Companies":
+  - /url: https://freedom.to/teams
+- link "For Schools":
+  - /url: https://freedom.to/teams
+- link "Limit on App Store":
+  - /url: https://apps.apple.com/us/app/limit-control-the-scroll/id6738286409
+- text: Do More
+- link "Get Perks":
+  - /url: https://freedom.to/perks
+- link "Give Freedom":
+  - /url: https://giftup.app/place-order/4df6275b-7b75-4018-08b3-08dc32f38740?platform=hosted
+- link "Partner With Us":
+  - /url: https://freedom.to/partners
+- link "Become an Affiliate":
+  - /url: https://freedom.to/affiliate
+- link "Merch Store":
+  - /url: https://unblockedlife.myshopify.com/
+- link "Why Freedom":
+  - /url: https://freedom.to/why
+- link "Resources":
+  - /url: https://freedom.to/resources
+- link "Features":
+  - /url: https://freedom.to/features
+- link "Learn":
+  - /url: https://support.freedom.to/en/collections/59443-set-up
+- text: Support
+- link "Contact Us":
+  - /url: https://freedom.to/contact
+- link "Downloads":
+  - /url: https://freedom.to/downloads
+- link "Knowledge Base":
+  - /url: https://support.freedom.to/en/
+- link "Troubleshooting":
+  - /url: https://support.freedom.to/en/collections/59477-troubleshooting
+- link "How to Block YouTube":
+  - /url: https://support.freedom.to/en/articles/7880639-how-to-block-youtube
+- link "How to Block TikTok":
+  - /url: https://support.freedom.to/en/articles/7880522-how-to-block-tiktok
+- link "How to Block X (Twitter)":
+  - /url: https://support.freedom.to/en/articles/7880686-how-to-block-x-twitter
+- link "How to Block Facebook":
+  - /url: https://support.freedom.to/en/articles/7880516-how-to-block-facebook
+- link "How to Block Instagram":
+  - /url: https://support.freedom.to/en/articles/7880433-how-to-block-instagram
+- text: Company
+- link "About Us":
+  - /url: https://freedom.to/about
+- link "Blog":
+  - /url: https://freedom.to/blog/
+- link "Podcast":
+  - /url: https://creators.spotify.com/pod/profile/freedom-matters/
+- link "Careers":
+  - /url: https://freedom.to/careers
+- link "Press":
+  - /url: https://freedom.to/press
+- link "Linkedin":
+  - /url: https://www.linkedin.com/company/frdm
+  - img "Linkedin"
+- link "Facebook":
+  - /url: https://www.facebook.com/freedomapp/
+  - img "Facebook"
+- link "Instagram":
+  - /url: https://instagram.com/freedom.to
+  - img "Instagram"
+- link "Youtube":
+  - /url: https://www.youtube.com/c/Freedomapp
+  - img "Youtube"
+- link "Sound Cloud":
+  - /url: https://soundcloud.com/freedom_matters
+  - img "Sound Cloud"
+- link "Twitter":
+  - /url: https://x.com/freedom
+  - img "Twitter"
+- link "Pinterest":
+  - /url: https://www.pinterest.com/freedomapp/
+  - img "Pinterest"
+- link "Medium":
+  - /url: https://medium.com/freedom-matters
+  - img "Medium"
+- link "Back to the top":
+  - /url: "#hero"
+- text: Ⓒ Copyright Freedom, 2026
+- link "Privacy Policy":
+  - /url: https://freedom.to/privacy
+- link "Terms of Use":
+  - /url: https://freedom.to/terms
+- link "Created by Atomsix":
+  - /url: https://www.atomsixstudio.com/pt-br
+  - text: Created by
+  - img "Atomsix"
+- img "The freedom app logo"
+- link:
+  - /url: "#hero"

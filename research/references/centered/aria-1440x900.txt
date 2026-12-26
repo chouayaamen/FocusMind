@@ -1,0 +1,991 @@
+- 'heading "Sukha: an all-in-one focus app and distraction blocker for Mac, Windows and Chromebook, and a full flow state app for focus and healthy productivity" [level=1]'
+- link "Sukha — The flow state app":
+  - /url: /
+  - img "Sukha"
+  - text: "Sukha : The flow state app"
+- navigation "Main navigation":
+  - link "Login":
+    - /url: https://app.thesukha.co/landing?sukha_page=%2F&sukha_cta=header-login&sukha_entry=%2F
+  - link "Start free trial":
+    - /url: https://app.thesukha.co/landing?sukha_page=%2F&sukha_cta=header&sukha_entry=%2F
+- img "Steven P."
+- text: A confession
+- paragraph: I once opened my laptop to send an email and somehow ended up researching whether medieval monks had better attention spans than we do.
+- text: Steven P. Founder, Sukha
+- link "I've already heard about your focus app. Lemme try it!":
+  - /url: https://app.thesukha.co/landing?sukha_page=%2F&sukha_cta=confession&sukha_entry=%2F
+- link "Nah, distract me":
+  - /url: https://www.tiktok.com
+- heading "One wasted afternoon later, I set out to never say these phrases again:" [level=2]
+- list:
+  - listitem: “Where did the day go?”
+  - listitem: “I'll get up early and finish tomorrow.”
+  - listitem: “I’ll get to that right after I…”
+- text: So I tried the focus apps…
+- paragraph: Yes, $40/month for 5 “coworking apps” that were just group Zooms, 7 music generators, countless Pomodoro timers, phone jail locks… Some were fun, but none stuck for more than a week.
+- text: …and I read the books…
+- paragraph: Now THESE were great — the Newports, Clears, Allens had great helpful stuff to say about the philosophy of focus. But what I wanted was something more concrete and easier… I wanted one button to press when the work was hard and my attention was drifting.
+- text: …and then a Flow State changed my life.
+- paragraph: On an airplane with broken WiFi I had my “I'm in the Zone” moment . I got so much done, distractions were uninteresting to me… I felt great when we landed. Kotler had written about this, but suddenly it was real…and it changed how I thought about work.
+- heading "I get a day's worth of work done by noon. Now I lecture on how to find your Flow State." [level=2]
+- paragraph:
+  - text: I've given over 400 talks on Flow States and you're welcome to
+  - link "watch some of them here":
+    - /url: https://www.thesukha.co/media
+  - text: .
+- figure:
+  - img "Your Focus Is Breaking — The Superhuman Blueprint Podcast"
+- figure:
+  - img "Blockbuster Focus with Steven Puri"
+- figure:
+  - img "The Flow State — Facing Disruption"
+- figure:
+  - img "Productivity Without Burnout with Steven Puri"
+- figure:
+  - img "The Talent Forge — The Creativity Advantage with Steven Puri"
+- figure:
+  - img "Finding Flow in Chaos"
+- figure:
+  - img "Creative Chats with Mike Brennan"
+- figure:
+  - img "High Performance Behind the Scene ft. Steven Puri"
+- figure:
+  - img "Flow State Secrets — Steven Puri, Founder of The Sukha Company"
+- figure:
+  - img "Your Best Idea Is One Hour Away — The Flow State Advantage"
+- figure:
+  - img "Hollywood Secrets for Focus & Productivity"
+- figure:
+  - 'img "How to Enter Flow State for Peak Performance: Futureproof Founder"'
+- figure:
+  - 'img "Flow State and the Hollywood System for Writers: The Author''s Mind"'
+- figure:
+  - img "AI Copies the Past. Can It Create the Future? Author in the Headlights"
+- img "Illustration of a brain in a flow state"
+- heading "I know, I know — what's a Flow State?" [level=2]
+- paragraph:
+  - text: Flow is a measurable, almost magical brain state.
+  - link "Your prefrontal cortex that makes you self-conscious quiets down":
+    - /url: https://pubmed.ncbi.nlm.nih.gov/12617864/
+  - text: …
+  - link "norepinephrine sharpens attention":
+    - /url: https://www.nature.com/articles/nrn2573
+  - text: … in short, focus stops feeling like effort.
+  - link "People in flow get dramatically more done":
+    - /url: https://link.springer.com/article/10.1007/s11031-008-9102-4
+  - text: — not by working harder, but by stopping the fight with their own attention. Why didn’t someone tell me about this in college? grrrrr.
+- paragraph:
+  - text: (want to go DEEEEEEP? I wrote
+  - link "this blog post":
+    - /url: https://www.thesukha.co/post/the-magic-and-science-of-flow-states
+  - text: )
+- heading "I experimented on myself. The 3 things that reliably get me into flow are:" [level=2]
+- heading "Music to block out the world" [level=3]
+- heading "A to-do list and a timer to stay on track" [level=3]
+- heading "A friendly voice to keep me off my phone and social media" [level=3]
+- paragraph: "Based on this, Tony & I designed a simple website that runs in the background while we work: Click/tap the gold dots to learn more"
+- img "Screenshot of the Sukha focus app dashboard showing the productivity graph, task list, music player, and community panel"
+- button "Smart Assistant"
+- button "Time-boxed Tasks"
+- button "Community"
+- button "Pomodoro Timer"
+- button "Productivity Graph"
+- button "Music"
+- heading "It works for us…and apparently a lot of others :)" [level=2]
+- list:
+  - listitem:
+    - figure "Read on X Amanda P. Web Designer Photo of Amanda P.":
+      - blockquote:
+        - paragraph: “When I’m creatively blocked, I open Sukha and find my flow again.”
+      - link "Read on X":
+        - /url: https://x.com/the_sukha_co
+      - text: Amanda P. Web Designer
+      - img "Photo of Amanda P."
+  - listitem:
+    - figure "Read on X Isabella M. Virtual Executive Assistant Photo of Isabella M.":
+      - blockquote:
+        - paragraph: “This is the only focus app I’ve ever been able to use successfully!”
+      - link "Read on X":
+        - /url: https://x.com/the_sukha_co
+      - text: Isabella M. Virtual Executive Assistant
+      - img "Photo of Isabella M."
+  - listitem:
+    - figure "5-star review, read the original Rafi R. TV Development Exec Photo of Rafi R.":
+      - blockquote:
+        - paragraph: “I tend to scroll a lot and Sukha has saved me from myself more than once.”
+      - link "5-star review, read the original":
+        - /url: https://www.trustpilot.com/review/thesukha.co
+      - text: Rafi R. TV Development Exec
+      - img "Photo of Rafi R."
+  - listitem:
+    - figure "Read on X Emiliano P. Growth Engineer Photo of Emiliano P.":
+      - blockquote:
+        - paragraph: “The amount of focus I’ve experienced is like compressing 5 years into 400 days.”
+      - link "Read on X":
+        - /url: https://x.com/epotignano/status/1628775461831557120
+      - text: Emiliano P. Growth Engineer
+      - img "Photo of Emiliano P."
+  - listitem:
+    - figure "5-star review, read the original Bill H. Podcast Host Photo of Bill H.":
+      - blockquote:
+        - paragraph: “I use Sukha to stay focused and avoid outside distractions, effectively solving my procrastination issues.”
+      - link "5-star review, read the original":
+        - /url: https://www.g2.com/products/the-sukha-company/reviews
+      - text: Bill H. Podcast Host
+      - img "Photo of Bill H."
+  - listitem:
+    - 'figure "Read on X Lenny R. #1 Substack for Business Photo of Lenny R."':
+      - blockquote:
+        - paragraph: “A game changer! I got more done in the last 3 hours than I did all of yesterday.”
+      - link "Read on X":
+        - /url: https://x.com/the_sukha_co
+      - text: "Lenny R. #1 Substack for Business"
+      - img "Photo of Lenny R."
+  - listitem:
+    - figure "5-star review, read the original Michael C. Banking Executive Photo of Michael C.":
+      - blockquote:
+        - paragraph: “If you put things off or lose track of your tasks, it’s well worth a try!”
+      - link "5-star review, read the original":
+        - /url: https://www.trustpilot.com/reviews/6afcbe3da7a356826f9c05fc
+      - text: Michael C. Banking Executive
+      - img "Photo of Michael C."
+  - listitem:
+    - figure "Read on Medium Eric B. Medium Blogger Photo of Eric B.":
+      - blockquote:
+        - paragraph: “This app makes me happy to work. You only need one app to change your world around.”
+      - link "Read on Medium":
+        - /url: https://medium.com
+      - text: Eric B. Medium Blogger
+      - img "Photo of Eric B."
+  - listitem:
+    - figure "5-star review, read the original Brian L. Blogger Photo of Brian L.":
+      - blockquote:
+        - paragraph: “I finally have my evenings back!”
+      - link "5-star review, read the original":
+        - /url: https://www.trustpilot.com/review/thesukha.co
+      - text: Brian L. Blogger
+      - img "Photo of Brian L."
+  - listitem:
+    - figure "5-star review, read the original Marieke K. Professional Copyeditor Photo of Marieke K.":
+      - blockquote:
+        - paragraph: “It solves my tendency to procrastinate or check social media when I get bored.”
+      - link "5-star review, read the original":
+        - /url: https://www.g2.com/products/the-sukha-company/reviews
+      - text: Marieke K. Professional Copyeditor
+      - img "Photo of Marieke K."
+  - listitem:
+    - figure "5-star review, read the original Jon C. Hardware Engineer Photo of Jon C.":
+      - blockquote:
+        - paragraph: “The most helpful part is that it can turn off all the background distraction and notifications on other apps that can distract you.”
+      - link "5-star review, read the original":
+        - /url: https://www.trustpilot.com/review/thesukha.co
+      - text: Jon C. Hardware Engineer
+      - img "Photo of Jon C."
+  - listitem:
+    - figure "5-star review, read the original Tia M. Film/TV Producer Photo of Tia M.":
+      - blockquote:
+        - paragraph: “My afternoons have become so much more productive.”
+      - link "5-star review, read the original":
+        - /url: https://www.g2.com/products/the-sukha-company/reviews
+      - text: Tia M. Film/TV Producer
+      - img "Photo of Tia M."
+  - listitem:
+    - figure "5-star review, read the original Arianna B. ADHD Coach & Author Photo of Arianna B.":
+      - blockquote:
+        - paragraph: “I'm really loving the new assistant that helps break things into smaller pieces, for when my ADHD decides that a task is too big to tackle.”
+      - link "5-star review, read the original":
+        - /url: https://www.trustpilot.com/review/thesukha.co
+      - text: Arianna B. ADHD Coach & Author
+      - img "Photo of Arianna B."
+  - listitem:
+    - figure "Read on X Maurice D. Software Engineer Photo of Maurice D.":
+      - blockquote:
+        - paragraph: “The best focus, work management, getting-into-the-flow app I have ever tried - and I’ve tried many!”
+      - link "Read on X":
+        - /url: https://x.com/the_sukha_co
+      - text: Maurice D. Software Engineer
+      - img "Photo of Maurice D."
+  - listitem:
+    - figure "5-star review, read the original JohnDavid W. Novelist Photo of JohnDavid W.":
+      - blockquote:
+        - paragraph: “I wrote my book The Smallest Passport instead of thinking about writing it.”
+      - link "5-star review, read the original":
+        - /url: https://www.trustpilot.com/review/thesukha.co
+      - text: JohnDavid W. Novelist
+      - img "Photo of JohnDavid W."
+  - listitem:
+    - figure "5-star review, read the original Elizabeth B. Author & Enterprise Productivity Consultant Photo of Elizabeth B.":
+      - blockquote:
+        - paragraph: “I reach for my phone less and remain on-task far longer.”
+      - link "5-star review, read the original":
+        - /url: https://www.g2.com/products/the-sukha-company/reviews
+      - text: Elizabeth B. Author & Enterprise Productivity Consultant
+      - img "Photo of Elizabeth B."
+  - listitem:
+    - figure "5-star review, read the original Arianna B. ADHD Coach & Author Photo of Arianna B.":
+      - blockquote:
+        - paragraph: “I'm an author, and I generally struggle with forcing myself to sit down and write during the day. Every time I use Sukha, I finish faster and make more progress than I expect on whatever I’m working on.”
+      - link "5-star review, read the original":
+        - /url: https://www.g2.com/products/the-sukha-company/reviews
+      - text: Arianna B. ADHD Coach & Author
+      - img "Photo of Arianna B."
+  - listitem:
+    - figure "Read on X Marshall K. Sustainability Consultant Photo of Marshall K.":
+      - blockquote:
+        - paragraph: “It’s like a dream come true.”
+      - link "Read on X":
+        - /url: https://x.com/the_sukha_co
+      - text: Marshall K. Sustainability Consultant
+      - img "Photo of Marshall K."
+  - listitem:
+    - figure "5-star review, read the original Laura M. Digital Banking Exec Photo of Laura M.":
+      - blockquote:
+        - paragraph: “I no longer need multiple apps...”
+      - link "5-star review, read the original":
+        - /url: https://www.g2.com/products/the-sukha-company/reviews
+      - text: Laura M. Digital Banking Exec
+      - img "Photo of Laura M."
+  - listitem:
+    - figure "5-star review, read the original Jorge G. Corp. IT Tech Photo of Jorge G.":
+      - blockquote:
+        - paragraph: “My time in the evenings is actually my time again”
+      - link "5-star review, read the original":
+        - /url: https://www.g2.com/products/the-sukha-company/reviews?filters%5Bnps_score%5D%5B%5D=5&page=2#reviews
+      - text: Jorge G. Corp. IT Tech
+      - img "Photo of Jorge G."
+  - listitem:
+    - figure "Read on X Christopher di A. Author, Mentor, Engineer Photo of Christopher di A.":
+      - blockquote:
+        - paragraph: “I’ve tried just about every time management solution out there, & even created my own systems. Nothing has kept me engaged like Sukha, and the difference is its point system.”
+      - link "Read on X":
+        - /url: https://x.com/the_sukha_co
+      - text: Christopher di A. Author, Mentor, Engineer
+      - img "Photo of Christopher di A."
+  - listitem:
+    - figure "Read on X Melissa W. Novelist Photo of Melissa W.":
+      - blockquote:
+        - paragraph: “If I try to fly solo while writing, I’m fighting distraction the whole time. If I fire up The Sukha, I work.”
+      - link "Read on X":
+        - /url: https://x.com/melissawiley/status/1707789299125731710
+      - text: Melissa W. Novelist
+      - img "Photo of Melissa W."
+  - listitem:
+    - figure "5-star review, read the original Ally R. Novelist Photo of Ally R.":
+      - blockquote:
+        - paragraph: “Between my job and taking care of my family, writing a book felt almost impossible. I couldn't have written my first novel without Sukha.”
+      - link "5-star review, read the original":
+        - /url: https://www.trustpilot.com/review/thesukha.co
+      - text: Ally R. Novelist
+      - img "Photo of Ally R."
+  - listitem:
+    - figure "Read on X Nikolaos B. Web Developer & Growth Analyst Photo of Nikolaos B.":
+      - blockquote:
+        - paragraph: “The days I use Sukha end with a feeling of satisfaction.”
+      - link "Read on X":
+        - /url: https://x.com/the_sukha_co
+      - text: Nikolaos B. Web Developer & Growth Analyst
+      - img "Photo of Nikolaos B."
+  - listitem:
+    - figure "Read on X Tina L. Novelist Photo of Tina L.":
+      - blockquote:
+        - paragraph: “I cannot believe how focused I get. Sukha changed how I did everything.”
+      - link "Read on X":
+        - /url: https://x.com/the_sukha_co
+      - text: Tina L. Novelist
+      - img "Photo of Tina L."
+  - listitem:
+    - figure "5-star review, read the original Jeanne B. Writer & Podcast Host Photo of Jeanne B.":
+      - blockquote:
+        - paragraph: “I had become a writer who didn't write. Until I found Sukha.”
+      - link "5-star review, read the original":
+        - /url: https://www.trustpilot.com/reviews/6af8576170c85a71bce868f7
+      - text: Jeanne B. Writer & Podcast Host
+      - img "Photo of Jeanne B."
+  - listitem:
+    - figure "5-star review, read the original Sara F. Attorney Photo of Sara F.":
+      - blockquote:
+        - paragraph: “Sukha has been helping me stay focused and on task instead of indulging in distractions.”
+      - link "5-star review, read the original":
+        - /url: https://www.trustpilot.com/review/thesukha.co
+      - text: Sara F. Attorney
+      - img "Photo of Sara F."
+  - listitem:
+    - figure "Read on X Marcel F. Software Engineer Photo of Marcel F.":
+      - blockquote:
+        - paragraph: “Life-changing for me.”
+      - link "Read on X":
+        - /url: https://x.com/the_sukha_co
+      - text: Marcel F. Software Engineer
+      - img "Photo of Marcel F."
+  - listitem:
+    - figure "5-star review, read the original Bill H. Podcast Host Photo of Bill H.":
+      - blockquote:
+        - paragraph: “I have used Sukha daily since early March 2026, and it has become a non-negotiable anchor in my routine - I wrote my book instead of thinking about writing it.”
+      - link "5-star review, read the original":
+        - /url: https://www.trustpilot.com/reviews/6a9b3addaff59502153ddf38
+      - text: Bill H. Podcast Host
+      - img "Photo of Bill H."
+  - listitem:
+    - figure "Read on Medium Beth M. Medium Blogger Photo of Beth M.":
+      - blockquote:
+        - paragraph: “My morning Sukha session is the highlight of my day.”
+      - link "Read on Medium":
+        - /url: https://medium.com
+      - text: Beth M. Medium Blogger
+      - img "Photo of Beth M."
+  - listitem:
+    - figure "Read on X Elle C. Advertising Copywriter Photo of Elle C.":
+      - blockquote:
+        - paragraph: “I get more solid work done now from 9 to 12 than I used to all day.”
+      - link "Read on X":
+        - /url: https://x.com/the_sukha_co
+      - text: Elle C. Advertising Copywriter
+      - img "Photo of Elle C."
+  - listitem:
+    - figure "5-star review, read the original Tia M. Film/TV Producer Photo of Tia M.":
+      - blockquote:
+        - paragraph: “So many distractions these days make staying on task nearly impossible.”
+      - link "5-star review, read the original":
+        - /url: https://www.trustpilot.com/review/thesukha.co
+      - text: Tia M. Film/TV Producer
+      - img "Photo of Tia M."
+  - listitem:
+    - figure "Read on X David Costa M. Full Stack Developer Photo of David Costa M.":
+      - blockquote:
+        - paragraph: “I was always struggling to focus, until Sukha made it simple.”
+      - link "Read on X":
+        - /url: https://x.com/the_sukha_co
+      - text: David Costa M. Full Stack Developer
+      - img "Photo of David Costa M."
+  - listitem:
+    - figure "Read on X Jaryd H. founder of How They Grow Photo of Jaryd H.":
+      - blockquote:
+        - paragraph: “It’s been a game changer to knock out so much more deep work. Sukha’s become my most-used app.”
+      - link "Read on X":
+        - /url: https://x.com/the_sukha_co
+      - text: Jaryd H. founder of How They Grow
+      - img "Photo of Jaryd H."
+  - listitem:
+    - figure "5-star review, read the original Joel H. Blogger & Yoga Instructor Photo of Joel H.":
+      - blockquote:
+        - paragraph: “Working from home can leave me distracted, now (I'm) able to create and stay in a work flow.”
+      - link "5-star review, read the original":
+        - /url: https://www.trustpilot.com/review/thesukha.co
+      - text: Joel H. Blogger & Yoga Instructor
+      - img "Photo of Joel H."
+  - listitem:
+    - figure "Read on X Marieke K. Professional Copyeditor Photo of Marieke K.":
+      - blockquote:
+        - paragraph: “If you’re working alone from home, like me, Sukha provides a sense of community and motivation, which is invaluable…”
+      - link "Read on X":
+        - /url: https://x.com/the_sukha_co
+      - text: Marieke K. Professional Copyeditor
+      - img "Photo of Marieke K."
+  - listitem:
+    - figure "Read on Medium Zohvib M. Medium Blogger Photo of Zohvib M.":
+      - blockquote:
+        - paragraph: “Sukha is a haven of calm productivity.”
+      - link "Read on Medium":
+        - /url: https://medium.com
+      - text: Zohvib M. Medium Blogger
+      - img "Photo of Zohvib M."
+  - listitem:
+    - figure "Read on X Kent D. Software Engineer Photo of Kent D.":
+      - blockquote:
+        - paragraph: “This thing is amazing.”
+      - link "Read on X":
+        - /url: https://x.com/kentcdodds/status/1462359320276848640
+      - text: Kent D. Software Engineer
+      - img "Photo of Kent D."
+  - listitem:
+    - figure "5-star review, read the original John L. Sales Coach Photo of John L.":
+      - blockquote:
+        - paragraph: “I finished writing my book.”
+      - link "5-star review, read the original":
+        - /url: https://www.g2.com/products/the-sukha-company/reviews
+      - text: John L. Sales Coach
+      - img "Photo of John L."
+  - listitem:
+    - figure "Read on X Enrique T. Senior Product Manager Photo of Enrique T.":
+      - blockquote:
+        - paragraph: “Having an AI assistant to organize my tasks is a game-changer.”
+      - link "Read on X":
+        - /url: https://x.com/the_sukha_co
+      - text: Enrique T. Senior Product Manager
+      - img "Photo of Enrique T."
+  - listitem:
+    - figure "5-star review, read the original Alex W. Copywriter Photo of Alex W.":
+      - blockquote:
+        - paragraph: “The Sukha Company helps organize marketing work and writing in one place, making it easier to move between the two while staying focused and using time intentionally.”
+      - link "5-star review, read the original":
+        - /url: https://www.g2.com/products/the-sukha-company/reviews?page=2
+      - text: Alex W. Copywriter
+      - img "Photo of Alex W."
+  - listitem:
+    - figure "5-star review, read the original Matt R. Film/TV Writer/Director Photo of Matt R.":
+      - blockquote:
+        - paragraph: “This app and community have changed my entire mindset towards getting through tasks and increased my productivity and efficiency.”
+      - link "5-star review, read the original":
+        - /url: https://www.g2.com/products/the-sukha-company/reviews
+      - text: Matt R. Film/TV Writer/Director
+      - img "Photo of Matt R."
+  - listitem:
+    - figure "5-star review, read the original Rafi R. TV Development Exec Photo of Rafi R.":
+      - blockquote:
+        - paragraph: “Sukha has really saved me from my distractions. And I can't even use my phone since that's locked down too. Instead of firing up Reddit I actually get my work done!”
+      - link "5-star review, read the original":
+        - /url: https://www.g2.com/products/the-sukha-company/reviews
+      - text: Rafi R. TV Development Exec
+      - img "Photo of Rafi R."
+  - listitem:
+    - figure "5-star review, read the original Natalia V. Marketing Manager Photo of Natalia V.":
+      - blockquote:
+        - paragraph: “Sometimes, being productive isn't about doing more, but about being able to give your full attention to one thing.”
+      - link "5-star review, read the original":
+        - /url: https://www.trustpilot.com/reviews/6afdb93d94871b9f47630b9f
+      - text: Natalia V. Marketing Manager
+      - img "Photo of Natalia V."
+  - listitem:
+    - figure "Read on X Niklas G. founder of Four Minute Books Photo of Niklas G.":
+      - blockquote:
+        - paragraph: “All the best strategies and tactics in one coherent solution. Sukha’s the last productivity app you’ll ever need…”
+      - link "Read on X":
+        - /url: https://x.com/the_sukha_co
+      - text: Niklas G. founder of Four Minute Books
+      - img "Photo of Niklas G."
+  - listitem:
+    - figure "Read on X Ahmet U. Entrepreneur, Software Engineer Photo of Ahmet U.":
+      - blockquote:
+        - paragraph: “Sukha gives me honest data about my time — real numbers. With that, it becomes obvious what needs to change.”
+      - link "Read on X":
+        - /url: https://x.com/the_sukha_co
+      - text: Ahmet U. Entrepreneur, Software Engineer
+      - img "Photo of Ahmet U."
+  - listitem:
+    - figure "5-star review, read the original Mario S. Experience Designer Photo of Mario S.":
+      - blockquote:
+        - paragraph: “Sukha allowed me to keep focused in the tasks and increased my concentration”
+      - link "5-star review, read the original":
+        - /url: https://www.trustpilot.com/review/thesukha.co
+      - text: Mario S. Experience Designer
+      - img "Photo of Mario S."
+  - listitem:
+    - figure "5-star review, read the original Jorge Mario S. IT Analyst Photo of Jorge Mario S.":
+      - blockquote:
+        - paragraph: “I use The Sukha Company to keep track of things, prioritize my workday, and focus on the task I choose, even when I have a lot on my backlog.”
+      - link "5-star review, read the original":
+        - /url: https://www.g2.com/products/the-sukha-company/reviews
+      - text: Jorge Mario S. IT Analyst
+      - img "Photo of Jorge Mario S."
+  - listitem:
+    - figure "5-star review, read the original Richard R. Software Engineer / Entrepreneur Photo of Richard R.":
+      - blockquote:
+        - paragraph: “one Play button that starts a whole focus environment...”
+      - link "5-star review, read the original":
+        - /url: https://www.trustpilot.com/reviews/6a9a2876df4f39bd215f1dc8
+      - text: Richard R. Software Engineer / Entrepreneur
+      - img "Photo of Richard R."
+  - listitem:
+    - figure "5-star review, read the original Brent L. Author & Yoga Instructor Photo of Brent L.":
+      - blockquote:
+        - paragraph: “I love using The Sukha. It helped me focus and stay on task while I was writing and editing my book.”
+      - link "5-star review, read the original":
+        - /url: https://www.trustpilot.com/review/thesukha.co
+      - text: Brent L. Author & Yoga Instructor
+      - img "Photo of Brent L."
+  - listitem:
+    - figure "5-star review, read the original Leslie B. University of Texas Photo of Leslie B.":
+      - blockquote:
+        - paragraph: “After putting off my master’s degree for years, I was finally able to finish it while continuing to work full-time.”
+      - link "5-star review, read the original":
+        - /url: https://www.trustpilot.com/reviews/6aceeae4afc7af697725be81
+      - text: Leslie B. University of Texas
+      - img "Photo of Leslie B."
+  - listitem:
+    - figure "Read on X Nathan M. Songsmith, Poet & Podcast Host Photo of Nathan M.":
+      - blockquote:
+        - paragraph: “Sukha has been a godsend for podcasting, writing, and all the critical but easy-to-put-to-later things which move the needle on a meaningful life…”
+      - link "Read on X":
+        - /url: https://x.com/the_sukha_co
+      - text: Nathan M. Songsmith, Poet & Podcast Host
+      - img "Photo of Nathan M."
+  - listitem:
+    - figure "5-star review, read the original Brent L. Author & Yoga Instructor Photo of Brent L.":
+      - blockquote:
+        - paragraph: “The binaural beats are the perfect backdrop to keep you dialed in.”
+      - link "5-star review, read the original":
+        - /url: https://www.g2.com/products/the-sukha-company/reviews
+      - text: Brent L. Author & Yoga Instructor
+      - img "Photo of Brent L."
+  - listitem:
+    - figure "5-star review, read the original Laura M. Digital Banking Exec Photo of Laura M.":
+      - blockquote:
+        - paragraph: “(I can) stay focused without medication and do my best work in less time...”
+      - link "5-star review, read the original":
+        - /url: https://www.trustpilot.com/review/thesukha.co
+      - text: Laura M. Digital Banking Exec
+      - img "Photo of Laura M."
+  - listitem:
+    - figure "Read on X Britney W. Art Director Photo of Britney W.":
+      - blockquote:
+        - paragraph: “Sukha’s perfect combo of wellness, music, and community keeps my creativity flowing… and my distractions at bay.”
+      - link "Read on X":
+        - /url: https://x.com/the_sukha_co
+      - text: Britney W. Art Director
+      - img "Photo of Britney W."
+  - listitem:
+    - figure "Read on X Timon V. Software Engineer Photo of Timon V.":
+      - blockquote:
+        - paragraph: “I didn’t want to believe the hype at first, but Sukha’s been amazing.”
+      - link "Read on X":
+        - /url: https://x.com/timonvspronsen/status/1483071359571968002
+      - text: Timon V. Software Engineer
+      - img "Photo of Timon V."
+  - listitem:
+    - figure "5-star review, read the original Marieke K. Professional Copyeditor Photo of Marieke K.":
+      - blockquote:
+        - paragraph: “It trained my brain to switch on its work mode as soon as I start a session.”
+      - link "5-star review, read the original":
+        - /url: https://www.trustpilot.com/review/thesukha.co
+      - text: Marieke K. Professional Copyeditor
+      - img "Photo of Marieke K."
+  - listitem:
+    - figure "Read on X Eleanor A. Editor Photo of Eleanor A.":
+      - blockquote:
+        - paragraph: “I was struggling with brain fog, but fixed my productivity with Sukha.”
+      - link "Read on X":
+        - /url: https://x.com/the_sukha_co
+      - text: Eleanor A. Editor
+      - img "Photo of Eleanor A."
+  - listitem:
+    - figure "5-star review, read the original Olivia F. Charisma Coach Photo of Olivia F.":
+      - blockquote:
+        - paragraph: “Instead of juggling a timer, music, task list, and distraction blockers, everything I need to focus is in one place.”
+      - link "5-star review, read the original":
+        - /url: https://www.trustpilot.com/review/thesukha.co
+      - text: Olivia F. Charisma Coach
+      - img "Photo of Olivia F."
+  - listitem:
+    - figure "Read on X Lacey A. Brand Designer & Strategist Photo of Lacey A.":
+      - blockquote:
+        - paragraph: “Sukha is the task manager I didn’t know I needed! …and tribe, and soundtrack, and motivation….”
+      - link "Read on X":
+        - /url: https://x.com/the_sukha_co
+      - text: Lacey A. Brand Designer & Strategist
+      - img "Photo of Lacey A."
+  - listitem:
+    - figure "5-star review, read the original Matt R. Film/TV Writer/Director Photo of Matt R.":
+      - blockquote:
+        - paragraph: “(Sukha's) freeing up some much needed personal time. Highly recommend!!”
+      - link "5-star review, read the original":
+        - /url: https://www.trustpilot.com/review/thesukha.co
+      - text: Matt R. Film/TV Writer/Director
+      - img "Photo of Matt R."
+  - listitem:
+    - figure "Read on X Satya P. CPA Photo of Satya P.":
+      - blockquote:
+        - paragraph: “The flow music helps get me through the endless emails & spreadsheets.”
+      - link "Read on X":
+        - /url: https://x.com/the_sukha_co
+      - text: Satya P. CPA
+      - img "Photo of Satya P."
+  - listitem:
+    - figure "5-star review, read the original John L. Sales Coach Photo of John L.":
+      - blockquote:
+        - paragraph: “Sukha does everything in one place, unlike other apps that just do one thing.”
+      - link "5-star review, read the original":
+        - /url: https://www.trustpilot.com/review/thesukha.co
+      - text: John L. Sales Coach
+      - img "Photo of John L."
+  - listitem:
+    - figure "Read on X Wagner R. UI/UX Designer Photo of Wagner R.":
+      - blockquote:
+        - paragraph: “This app really gets every feature you need to focus / get in the flow in one place… and it does it very well.”
+      - link "Read on X":
+        - /url: https://x.com/the_sukha_co
+      - text: Wagner R. UI/UX Designer
+      - img "Photo of Wagner R."
+- list:
+  - listitem
+  - listitem
+  - listitem
+  - listitem
+  - listitem
+  - listitem
+  - listitem
+  - listitem
+  - listitem
+  - listitem
+  - listitem
+  - listitem
+  - listitem
+  - listitem
+  - listitem
+  - listitem
+  - listitem
+  - listitem
+  - listitem
+  - listitem
+  - listitem
+  - listitem
+  - listitem
+  - listitem
+  - listitem
+  - listitem
+  - listitem
+  - listitem
+  - listitem
+  - listitem
+  - listitem
+  - listitem
+  - listitem
+  - listitem
+  - listitem
+  - listitem
+  - listitem
+  - listitem
+  - listitem
+  - listitem
+  - listitem
+  - listitem
+  - listitem
+  - listitem
+  - listitem
+  - listitem
+  - listitem
+  - listitem
+  - listitem
+  - listitem
+  - listitem
+  - listitem
+  - listitem
+  - listitem
+  - listitem
+  - listitem
+  - listitem
+  - listitem
+  - listitem
+  - listitem
+  - listitem
+  - listitem
+  - listitem
+  - listitem
+- heading "Here’s what we stuck in it" [level=2]
+- table "Here’s what we stuck in it":
+  - caption: Here’s what we stuck in it
+  - rowgroup:
+    - row "Feature Sukha Website blockers Music apps Timer apps Coworking apps Phone‑lock games":
+      - columnheader "Feature"
+      - columnheader "Sukha"
+      - columnheader "Website blockers"
+      - columnheader "Music apps"
+      - columnheader "Timer apps"
+      - columnheader "Coworking apps"
+      - columnheader "Phone‑lock games"
+  - rowgroup:
+    - 'row "A calm place to work (we block distracting sites & apps) Yes Yes No No No Partial: Deters phone use through gamification rather than actively blocking sites and apps."':
+      - rowheader "A calm place to work (we block distracting sites & apps)"
+      - cell "Yes":
+        - img "Yes"
+      - cell "Yes":
+        - img "Yes"
+      - cell "No":
+        - img "No"
+      - cell "No":
+        - img "No"
+      - cell "No":
+        - img "No"
+      - 'cell "Partial: Deters phone use through gamification rather than actively blocking sites and apps."':
+        - 'img "Partial: Deters phone use through gamification rather than actively blocking sites and apps."'
+    - 'row "Music to hold our attention (lofi, binaural + 6 more sound worlds) Yes No Yes Partial: Some timer apps bundle this; most do not. Partial: Played by the session host during some sessions, rather than always on and under your control. No"':
+      - rowheader "Music to hold our attention (lofi, binaural + 6 more sound worlds)"
+      - cell "Yes":
+        - img "Yes"
+      - cell "No":
+        - img "No"
+      - cell "Yes":
+        - img "Yes"
+      - 'cell "Partial: Some timer apps bundle this; most do not."':
+        - 'img "Partial: Some timer apps bundle this; most do not."'
+      - 'cell "Partial: Played by the session host during some sessions, rather than always on and under your control."':
+        - 'img "Partial: Played by the session host during some sessions, rather than always on and under your control."'
+      - cell "No":
+        - img "No"
+    - 'row "Our next step stays in view (one-click task management) Yes No No Partial: Some timer apps bundle this; most do not. Partial: Shows your stated goal during a session; not a full task manager. No"':
+      - rowheader "Our next step stays in view (one-click task management)"
+      - cell "Yes":
+        - img "Yes"
+      - cell "No":
+        - img "No"
+      - cell "No":
+        - img "No"
+      - 'cell "Partial: Some timer apps bundle this; most do not."':
+        - 'img "Partial: Some timer apps bundle this; most do not."'
+      - 'cell "Partial: Shows your stated goal during a session; not a full task manager."':
+        - 'img "Partial: Shows your stated goal during a session; not a full task manager."'
+      - cell "No":
+        - img "No"
+    - 'row "A rhythm to work to (a Pomodoro timer + healthy breaks) Yes Partial: Some blockers can schedule a session, but do not run a work-and-break cadence. No Yes Partial: Sessions are time-boxed, but on the host''s schedule rather than whenever you need one. No"':
+      - rowheader "A rhythm to work to (a Pomodoro timer + healthy breaks)"
+      - cell "Yes":
+        - img "Yes"
+      - 'cell "Partial: Some blockers can schedule a session, but do not run a work-and-break cadence."':
+        - 'img "Partial: Some blockers can schedule a session, but do not run a work-and-break cadence."'
+      - cell "No":
+        - img "No"
+      - cell "Yes":
+        - img "Yes"
+      - 'cell "Partial: Sessions are time-boxed, but on the host''s schedule rather than whenever you need one."':
+        - 'img "Partial: Sessions are time-boxed, but on the host''s schedule rather than whenever you need one."'
+      - cell "No":
+        - img "No"
+    - row "Help getting unstuck (AI coach to break down tasks) Yes No No No No No":
+      - rowheader "Help getting unstuck (AI coach to break down tasks)"
+      - cell "Yes":
+        - img "Yes"
+      - cell "No":
+        - img "No"
+      - cell "No":
+        - img "No"
+      - cell "No":
+        - img "No"
+      - cell "No":
+        - img "No"
+      - cell "No":
+        - img "No"
+    - row "Everything in one place (a full flow state app) Yes No No No No No":
+      - rowheader "Everything in one place (a full flow state app)"
+      - cell "Yes":
+        - img "Yes"
+      - cell "No":
+        - img "No"
+      - cell "No":
+        - img "No"
+      - cell "No":
+        - img "No"
+      - cell "No":
+        - img "No"
+      - cell "No":
+        - img "No"
+- group: Footnotes
+- paragraph: "My favorite thing any Sukha member has ever said to me:"
+- paragraph: "“I have two kinds of days now: 3pm I'm playing with my kids, or 6pm I'm still at my desk wondering where the day went. The difference is: did I open Sukha that morning. So I pay for Sukha because my kids are not going to be 2 and 4 forever.”"
+- heading "Would you like a free trial?" [level=2]
+- list:
+  - listitem: Get a task in mind
+  - listitem:
+    - link "Start your 3-day free trial":
+      - /url: https://app.thesukha.co/landing?sukha_page=%2F&sukha_cta=how-to-try&sukha_entry=%2F
+  - listitem:
+    - text: Click the big play button
+    - img "Sukha play button"
+  - listitem: Sukha runs in the background while you work...
+- paragraph: Runs on Mac, Windows and Chromebook, in any Chromium browser (Chrome, Edge, Arc, Brave). Blocks websites and apps on your computer and your phone.
+- paragraph: Love it? Membership is $20/mo or Lifetime for $400. (I'd start with the cheap one)
+- heading "Frequently asked questions" [level=2]
+- button "I already have Spotify for music, Todoist for tasks, Cold Turkey to block websites, Brick to lock my phone and a free Pomodoro timer on my phone. Why would I pay for things I already have?"
+- region:
+  - text: "Good grief — I'm tired just reading your list of things to click “START” on every time you want to work. Here's your answer:"
+  - list:
+    - listitem:
+      - link "Sukha is a complete flow state app":
+        - /url: /what-is-a-flow-state-app
+      - text: ", giving you all the tools to drop into flow, whereas most traditional tools are single-feature focus apps."
+    - listitem: Single-feature apps (like standalone Pomodoro timers or website blockers) require you to manually build your own focus environment piece-by-piece.
+    - listitem: Flow state apps likes Sukha automatically integrate neuroscience-backed music, task management, distraction blocking, and AI coaching into one seamless system to trigger your flow state.
+  - text: "So: yes, you can assemble your own massive DIY set of tools and use a bunch of old-fashioned, one-feature apps to create a productivity system — that's what I tried. It became too much of a hassle to open and click 5 damn apps every time I wanted to work and I just stopped doing it. Call me lazy (note to readers: I'm lazy. There. I said it.) but I just wanted one modern tool with a single “Play” button that had EVERYTHING I needed to get into my Flow State. Is my goal to work all day? Heck no. My goal is to frictionlessly drop “into the zone” so I can power through my stuff, feel great and play with my little son as much as possible before he grows up, asks me for the car keys and reminds me that I need to donate to his “Moon Colony Eco-Tourism Graduation Trip” fund (whatever happened to school bake sales?)."
+- button "But I'm so afraid of change…"
+- region:
+  - text: "Hey, if you wanna play IT manager each time you sit down to work, go for it. There are two ways to focus:"
+  - list:
+    - listitem: Cobble together a bunch of old-school single-feature apps.
+  - text: "** OR **"
+  - list:
+    - listitem: Use a fully-featured, modern flow state app like Sukha.
+  - text: "Here's the real question YOU should ask yourself:"
+  - list:
+    - listitem: Are YOU worth it?
+    - listitem: Do YOU value your time and brain energy?
+    - listitem: Or do you wanna wake up 60 years old, still working and opening and clicking a bunch of apps every time you start work?
+  - text: "Wanna procrastinate more before making the right decision? Here ya go:"
+  - link "Sukha vs Coworking Apps":
+    - /url: /compare/coworking-apps
+  - link "Sukha vs Focus Game Apps":
+    - /url: /compare/focus-game-apps
+  - link "Sukha vs Focus Music Apps":
+    - /url: /compare/focus-music-apps
+  - link "Sukha vs Pomodoro Timer Apps":
+    - /url: /compare/pomodoro-timer-apps
+- button "OK, OK, I get it. But isn't this still just one more tool to manage? I'm tired of managing all my stupid tools."
+- region: Stop it. Just make a decision, dude. If you're fine with how your life is, just keep on keepin' on. When you decide to try Sukha, I'll be the voice you hear to onboard you and make the transition easy.
+- button "Who is Sukha designed for? Is it optimized for me?"
+- region:
+  - text: Most of our members are writers, developers and designers with a few CPA's and attorneys thrown in. In short — Sukha is built for knowledge workers who need to sit down and do deep thinking. Our members just want to do their deep thinking more quickly and feel more energized afterwards. If your day is spent on the phone or on Zoom or in meetings (think marketers, biz dev, salespeople, et al.), then Sukha is not for you. And boy does my heart weep for you.. Wanna read about specific use cases?
+  - link "Sukha for Writers":
+    - /url: /for/writers
+  - link "Sukha for Developers":
+    - /url: /for/developers
+  - link "Sukha for Designers":
+    - /url: /for/designers
+  - link "Sukha for ADHD":
+    - /url: /for/adhd
+- button "Be honest — are there surprise paywalls for things I thought I already paid for?"
+- region:
+  - paragraph: Nah. I hate apps that bombard you with ads and emails to buy their upsells and add-ons.
+  - paragraph: With Sukha, you get to try EVERYTHING for 3 days free. If you continue as a member, you get EVERY FEATURE.
+  - paragraph: No emails, no in-app banners, nothing.
+  - paragraph: Just you, focusing.
+- button "Do you offer student discounts, PPP discounts or help-me-between-jobs discounts?"
+- region: Yeah, Tony and I got you - we've been there. Just email me (Steven@TheSukha.co) and we'll figure something out for you. We made Sukha to help us all out, not to get rich. (but hey - if this buys me a new car someday - I'm not sayin' no to that).
+- button "I'm concerned about signing up and never using this and paying forever. I've tried so many focus apps and none of them work for very long. Assuage my concerns."
+- region: You can cancel at any time and you'll owe no further money. Period. I doubt you will because 94% of our members renew month after month. For a reason.
+- button "I can't seem to focus — is something wrong with me?"
+- region:
+  - paragraph: Yes. Lots of stuff.
+  - paragraph: I'm kidding.
+  - paragraph: The world we live in is crazy distracting. You'd have to be blind and deaf not to be distracted by all the lights and sounds coming from your phone and laptop.
+  - paragraph: Sukha's here to help with that. Not by making you blind and deaf. By silencing all that noise for a golden hour or two every day.
+- button "Are you sure?"
+- region:
+  - paragraph: No. I'm not a doctor. If you think you've got something going on, go get checked. I did — I was medically diagnosed with ADHD as an adult.
+  - paragraph: Didn't actually change much other than give me an 'ohhhhhhh THAT explains a lot' moment which was really funny for my wife to witness.
+- button "There are so many productivity and focus apps — how am I supposed to choose?"
+- region:
+  - paragraph: Boy do I feel you on this one.
+  - paragraph: "I checked 41 focus websites out recently and all of them look like their marketing teams went into ChatGPT over lunch and typed: “My corporate overlord told me to make a new website...ideally use some bold, sans-serif font to make all the same promises as everyone else — ‘save time’ ‘focus better’ ‘get more done’ ‘etc.’ Oh — and if my boss likes it, ship it and tell her I did it.”"
+  - paragraph: If Tony & I hadn't created Sukha, I don't know how I'd choose.
+  - paragraph:
+    - text: We really wanted Sukha to stand apart — to create
+    - link "a new category of complete flow state apps":
+      - /url: /what-is-a-flow-state-app
+    - text: . I know we'll get copied, but for now we're a category of 1.
+  - paragraph: "With Sukha, we wanted a one-button-get-us-into-a-Flow-State, not a “open a music app, turn on desktop focus mode, silence our phone, open my task manager app and a timer app, etc.” every time we wanted to get in the Zone. (Remember: we're lazy)"
+- button "Why do I open a document, close it, and check my phone instead?"
+- region:
+  - paragraph: Is the document in a language you understand? That's always a good place to start.
+  - paragraph: Ok, but seriously — that loop usually comes from a task that feels too big or too undefined for your brain to grab onto, so you retreat to something smaller and finishable (my word).
+  - paragraph: The escape to your phone is the symptom of a target your mind couldn't lock onto.
+  - paragraph: Shrinking the work to one clear, achievable next step is what stops the loop, which is one of the conditions Sukha is built around. Wanna break a big task down or make it more clearly defined? Ask your AI assistant. My peabrain likes having one simple thing to get done at a time.
+- button "Can I really train myself to focus better, or is it just how I'm wired?"
+- region:
+  - text: Focus is far more trainable than the “I just have a goldfish brain” story suggests.
+  - link "Because a lot of modern distractibility is learned, it can be unlearned":
+    - /url: https://pubmed.ncbi.nlm.nih.gov/23538911/
+  - text: by repeatedly putting yourself in an environment where deep attention is the norm. It won't happen in a day, and anyone promising an instant rewire is selling something — but the direction is absolutely changeable.
+- button "Is Sukha a good focus app if I have ADHD?"
+- region:
+  - paragraph: A lot of our members do, and so do I (diagnosed as an adult - I wrote about this above, in case you were paying attention, which is hard when you have ADHD, which is Attention DefiHeyWhatAreYouEating Disorder).
+  - paragraph: "Real disclaimer first, because you deserve better than marketing copy on this one: Sukha is not a medical tool and it doesn't treat anything. I'm a guy who makes software, not a doctor. Go see an actual professional."
+  - paragraph: "What I can tell you is that the stuff that makes focus hardest for my brain is the exact stuff we built Sukha to take off my plate:"
+  - list:
+    - listitem: Task paralysis. When the thing is too big or too vague to start, the AI coach breaks it into one specific next step, so you're not staring at “WRITE Q3 STRATEGY” like it's a threat.
+    - listitem: Executive function overhead. Pick the task, close the tabs, find the music, set the timer. That's four decisions before you've done a single minute of actual work. Sukha is one click.
+    - listitem: The distraction that shows up at minute twelve. Blocked on your computer and your phone before it ever reaches you, with lofi and binaural focus music running so your attention has something steady to hold onto.
+  - paragraph: And the accountability is gentle on purpose. Streaks and points, not a drill sergeant. Nobody has ever been shamed into focusing, and I say that as someone who has tried to shame himself into focusing roughly nine thous-hey, what are you eating?
+  - paragraph:
+    - text: Dying to procrastinate read more?
+    - link "Sukha for ADHD":
+      - /url: /for/adhd
+- button "Is Sukha based on Cal Newport's Deep Work?"
+- region:
+  - paragraph: "Let's be clear: Cal Newport is a god."
+  - paragraph: The concept label “Deep Work” is his, not ours. Cal Newport made the case for it in his book, and time-blocking, protected hours and guarding your cognitive bandwidth all come out of that argument rather than out of our marketing.
+  - paragraph: I've only spoken to Cal once and to be clear - I'm 99% sure he doesn't remember me. While I'd love to be presenting ‘Cal Newport’s Sukha,’ the reality is that he didn't advise us directly on building this. He just wrote a ton of stuff that we think is spot-on and helpful.
+  - paragraph: "What we built is what that argument looks like as one button: instead of reading about protecting a block of time and then assembling the protection yourself out of four apps, you click once and the block is protected."
+- button "What the heck is a ‘Flow State’?"
+- region:
+  - text: "Boy, if you made it this far on this website and haven’t figured it out then I don’t write English real good or you aren’t listening, Larry. Read this blog post about how flow states are a real neurological state where you do your best work, faster and feel good, not burned out. This post lays it all out:"
+  - link "“The Magic & Science of Flow States”":
+    - /url: https://www.thesukha.co/post/the-magic-and-science-of-flow-states
+- button "How do I actually get into a Flow State?"
+- region: "Flow has known entry conditions: a clearly defined task, a challenge that roughly matches your skill, and a stretch of protected time without interruption. The hard part is that the setup itself (organizing what to do, clearing distractions, getting started) is where most people stall out before flow ever begins. Sukha exists to collapse that setup, so the drop-in happens faster and with less friction."
+- button "How will Sukha help me?"
+- region: Members find they finish work faster, feel less stressed, and enter a deeper flow state. The app is built to reduce procrastination, keep you on track, and make work feel lighter and more satisfying.
+- button "Why the weird name? Why call this “Sukha”?"
+- region:
+  - paragraph: "A lot of other apps have descriptive names that relate to their features: we “brick” your phone, we block websites “cold turkey,” etc."
+  - paragraph: "Sure, we could have called this “flow state app #9”...but really, Sukha is named after what we want for you - it means “happiness” in Sanskrit. It's not about a feature, it's about a feeling."
+  - paragraph: The happiness you feel from doing your work with ease and being back in control of your day. It feels amazing.
+- button "What does Sukha cost? Is there a free trial?"
+- region:
+  - paragraph: Sukha is free to try for three days, no commitment required, so you can test it on your actual work before deciding.
+  - paragraph: "Getting started takes less than 10 seconds: click any gold “Start” button, sign up with your email, and you get the full Pro version for 3 days with unlimited sessions."
+  - paragraph: You love it? $20/month or $400/lifetime. You're a student or poor? Just email me and I'll cut you a discount. Tony & I are in this to help you live a better life, not get rich.
+  - paragraph: And if Sukha doesn't help you? Cancel and all your data are deleted. (yes, “data” is a plural noun. There's that copy editor instinct again. Same need to show off my grammar skills that annoys my wife over dinner. Go me.)
+- button "Shouldn't I just put off this decision and procrastinate?"
+- region:
+  - paragraph: Absolutely you can put off this decision. You are a grown adult and I am not your mother (I checked Ancestry.com).
+  - paragraph: You’re probably reading a focus app website because you AREN’T thinking that you could use a great focus app. No matter, your three days free are here for you.
+  - paragraph: "And as the famous saying goes (famous because I just said it): the price is $20 a month, but the cost of not deciding is wasting a little of your life every single day starting now."
+  - paragraph: Bookmark us. We’ll leave the lights on for you.
+- button "How do I get the most out of the trial — and how will I know it's working?"
+- region:
+  - paragraph: "It helps to build a habit: the more you practice dropping into a flow state, the more easily you can access it, so start each workday by pressing Play before you begin."
+  - paragraph: Research shows it takes about 20 minutes to drop in, so try Sukha when you have a real task that'll take 30–60 minutes.
+  - paragraph: Then look up when you're done and notice how much you got through — and how you feel.
+- button "Can I easily pull in my to-dos from Todoist, Linear or Google Tasks?"
+- region:
+  - paragraph: Yes.
+- button "What devices and tools does it work with? Does it work on a Mac? In Edge or Brave?"
+- region:
+  - paragraph: Sukha runs on Mac, Windows and Chromebook, in any Chromium browser - Chrome, Edge, Arc, Brave and the rest of them. You don't need to download anything, and there's no desktop app to keep updated.
+  - paragraph: Blocking covers websites and apps, on your computer and on your phone, so the quiet you set up at your desk doesn't evaporate the second you pick up your phone.
+  - paragraph: There is also a free Chrome extension, which works in any of those browsers, if you want the distraction blocking to reach further across your browser.
+  - paragraph: "On integrations: you can pull your to-dos straight in from Todoist, Linear and Google Tasks, so you are not retyping a task list you already keep somewhere else. And when a session starts, Sukha updates your Slack status to \"In a Sukha session\" and mutes incoming notifications, so the people who would have interrupted you can see not to. It also sits happily alongside Google Calendar."
+  - paragraph: Starting all of that is one click. Not a setup wizard, not a config file. One button.
+- button "Do you guys have too many FAQs?"
+- region:
+  - paragraph: Hells yes.
+  - paragraph: "If you scrolled down this far, you're not looking for a focus app - you're procrastinating. You should be watching a comedy channel on YouTube. Or checking out our new webtoon: “Confessions of a Distracted Founder.”"
+- paragraph: Tony & I have both done laundry to avoid sending an email…we have minds that wander but still want to win. We built Sukha because we wanted to feel unstoppable. And we believe you can feel this way, too. C'mon in. The water's warm.
+- link "Start your free 3-day trial":
+  - /url: https://app.thesukha.co/landing?sukha_page=%2F&sukha_cta=closing&sukha_entry=%2F
+- contentinfo:
+  - link "Start your free Sukha trial":
+    - /url: https://app.thesukha.co/landing?sukha_page=%2F&sukha_cta=footer-logo&sukha_entry=%2F
+    - img "Sukha"
+  - paragraph: The flow state app
+  - paragraph: Sukha is an all-in-one focus app and distraction blocker for Mac, Windows and Chromebook, running in any Chromium browser. It combines AI task management, lofi and binaural focus music, website and app blocking on desktop and phone, and an automated Pomodoro timer into one deep work system for writers, developers and designers.
+  - navigation "Compare":
+    - text: Compare
+    - link "What is a flow state app?":
+      - /url: /what-is-a-flow-state-app
+    - link "Sukha vs coworking apps":
+      - /url: /compare/coworking-apps
+    - link "Sukha vs music apps":
+      - /url: /compare/focus-music-apps
+    - link "Sukha vs timer apps":
+      - /url: /compare/pomodoro-timer-apps
+    - link "Sukha vs game apps":
+      - /url: /compare/focus-game-apps
+  - navigation "Sukha is for...":
+    - text: Sukha is for...
+    - link "Sukha for Writers":
+      - /url: /for/writers
+    - link "Sukha for Developers":
+      - /url: /for/developers
+    - link "Sukha for Designers":
+      - /url: /for/designers
+    - link "Sukha for ADHD":
+      - /url: /for/adhd
+  - navigation "Company":
+    - text: Company
+    - link "Pricing":
+      - /url: /pricing
+    - link "The Sukha Blog":
+      - /url: https://www.thesukha.co/blog
+    - link "Industry News":
+      - /url: https://www.thesukha.co/news
+    - link "Contact us":
+      - /url: /contact
+    - link "About Us / Our Story":
+      - /url: /ourstory
+  - link "Earn money by sharing Sukha":
+    - /url: /ambassadors
+  - text: © 2026 Sukha, Inc.
+  - link "Terms":
+    - /url: https://www.thesukha.co/terms
+  - link "Privacy":
+    - /url: https://www.thesukha.co/privacy
+  - img "ElevenLabs"
+- alert

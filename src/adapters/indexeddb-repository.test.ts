@@ -97,7 +97,7 @@ describe('IndexedDbPersistenceRepository — schema v1 and bootstrap', () => {
       key: 'meta',
       schemaVersion: 1,
       createdAt: NOW,
-      appVersion: '1.0.0',
+      appVersion: '2.0.0',
     });
     const settings = await repo.getSettings();
     expect(settings.key).toBe('app');
@@ -478,7 +478,7 @@ describe('IndexedDbPersistenceRepository — export, deletion and retention', ()
     expect(bundle.exportFormat).toBe('focusmind-export');
     expect(bundle.exportVersion).toBe(1);
     expect(bundle.exportedAt).toBe(NOW + 50_000);
-    expect(bundle.appVersion).toBe('1.0.0');
+    expect(bundle.appVersion).toBe('2.0.0');
     expect(bundle.dbSchemaVersion).toBe(1);
     expect(bundle.settings.privacy.retentionDays).toBe(30);
     expect(bundle.sessions.map((session) => session.id)).toEqual(['sess-a', 'sess-b']);
@@ -674,7 +674,7 @@ describe('IndexedDbPersistenceRepository — migrations and connection events', 
       key: 'meta',
       schemaVersion: 2,
       createdAt: NOW,
-      appVersion: '1.0.0',
+      appVersion: '2.0.0',
       migratedFrom: 1,
       lastMigrationAt: NOW + 60_000,
     });
@@ -778,7 +778,7 @@ describe('IndexedDbPersistenceRepository — migrations and connection events', 
       key: 'meta',
       schemaVersion: 1,
       createdAt: NOW,
-      appVersion: '1.0.0',
+      appVersion: '2.0.0',
     });
     const settings = await repaired.getSettings();
     expect(settings.settings.privacy.retentionDays).toBeNull();

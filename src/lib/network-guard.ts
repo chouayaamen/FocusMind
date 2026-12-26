@@ -19,7 +19,28 @@ function toHref(input: unknown): string {
   return String(input);
 }
 
-export function isAllowedUrl(input: string | URL, baseHref: string): boolean {
+/**
+ * Exact Supabase project origin configured at build time (AUTH_ARCHITECTURE §6).
+ * Only this origin is added to the allowlist; every other cross-origin request stays blocked.
+ */
+export function configuredAuthOrigins(): readonly string[] {
+  const env = (import.meta as unknown as { env?: Record<string, unknown> }).env;
+  const raw = typeof env?.VITE_SUPABASE_URL === 'string' ? env.VITE_SUPABASE_URL.trim() : '';
+  if (!raw) return [];
+  try {
+    const parsed = new URL(raw);
+    if (parsed.protocol !== 'https:' && parsed.protocol !== 'http:') return [];
+    return [parsed.origin];
+  } catch {
+    return [];
+  }
+}
+
+export function isAllowedUrl(
+  input: string | URL,
+  baseHref: string,
+  authOrigins: readonly string[] = configuredAuthOrigins(),
+): boolean {
   let url: URL;
   let base: URL;
   try {
@@ -30,6 +51,8 @@ export function isAllowedUrl(input: string | URL, baseHref: string): boolean {
   }
   if (url.protocol === 'data:' || url.protocol === 'blob:') return true;
   if (url.origin === base.origin) return true;
+  // Narrow cloud-auth allowlist: exact configured Supabase origin only (never wildcards).
+  if (authOrigins.includes(url.origin)) return true;
   // Dev HMR / same-host WebSocket connections only.
   return isSameHostWebSocket(url, base);
 }

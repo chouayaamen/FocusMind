@@ -245,7 +245,7 @@ describe('StudySessionPage — active monitoring, alerts, pause/resume and summa
     expect(screen.getByTestId('score-status-badge')).toHaveTextContent(
       copy.score.insufficientBadge,
     );
-    expect(screen.getByTestId('score-event-counts')).toHaveTextContent('Téléphone 1');
+    expect(screen.getByTestId('score-event-counts')).toHaveTextContent('Phone 1');
 
     // Dismiss the visual alert with the accessible button.
     await world.user.click(within(alert).getByRole('button', { name: copy.alerts.closeLabel }));
@@ -306,7 +306,7 @@ describe('StudySessionPage — active monitoring, alerts, pause/resume and summa
     const summaryAlerts = screen.getByTestId('summary-alerts');
     expect(summaryAlerts).toHaveTextContent(copy.alerts.titles.phone_detected);
     expect(summaryAlerts).toHaveTextContent(
-      `${copy.alerts.channels.shown} · Son : ${copy.alerts.channels.played}`,
+      `${copy.alerts.channels.shown} · Sound: ${copy.alerts.channels.played}`,
     );
     expect(screen.getByTestId('summary-limits')).toHaveTextContent(page.summaryLimits);
     expect(client.stopCalls).toBe(1);
@@ -459,7 +459,7 @@ describe('StudySessionPage — summary Focus Score and limits', () => {
     expect(screen.getByTestId('score-active-time')).toHaveTextContent('00:05');
     expect(screen.getByTestId('score-face-observed')).toHaveTextContent('00:04');
     expect(screen.getByTestId('score-coverage')).toHaveTextContent('80,0 %');
-    expect(screen.getByTestId('score-weights')).toHaveTextContent('Téléphone 60 % · Yeux 40 %');
+    expect(screen.getByTestId('score-weights')).toHaveTextContent('Phone 60% · Eyes 40%');
     expect(screen.getByTestId('score-estimated-focus')).toHaveTextContent('00:05');
     expect(screen.getByTestId('score-panel')).toHaveTextContent(copy.common.scoreDisclaimer);
 
@@ -470,7 +470,7 @@ describe('StudySessionPage — summary Focus Score and limits', () => {
     expect(screen.getByTestId('score-status-badge')).toHaveTextContent(copy.score.availableBadge);
     expect(screen.getByTestId('score-value')).toHaveTextContent('100');
     expect(screen.getByTestId('score-panel')).toHaveTextContent(copy.score.finalNote);
-    expect(screen.getByTestId('score-panel')).toHaveTextContent('Formule focus-score-v1');
+    expect(screen.getByTestId('score-panel')).toHaveTextContent('Formula focus-score-v1');
     expect(screen.getByTestId('score-total-penalty')).toHaveTextContent('0,00');
   });
 });

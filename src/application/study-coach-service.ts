@@ -440,14 +440,35 @@ function normalizeQuestion(question: string): string {
 }
 
 const KEYWORDS = {
-  today: ['aujourd', 'resume du jour', 'resume de la journee', 'bilan du jour', 'journee'],
-  phone: ['telephone', 'portable', 'phone', 'mobile'],
-  eyes: ['yeux', 'fermeture', 'ferme', 'clign'],
-  face: ['visage', 'couverture', 'cadrage', 'face'],
-  subjects: ['matiere', 'matieres'],
-  recommendations: ['conseil', 'recommand', 'coach', 'methode', 'piste', 'aide'],
-  week: ['semaine', 'hebdo', '7 jours', 'sept jours'],
-  score: ['score', 'estimation', 'note'],
+  today: [
+    'aujourd',
+    'resume du jour',
+    'resume de la journee',
+    'bilan du jour',
+    'journee',
+    'today',
+    'daily summary',
+    'day summary',
+  ],
+  phone: ['telephone', 'portable', 'phone', 'mobile', 'smartphone'],
+  eyes: ['yeux', 'fermeture', 'ferme', 'clign', 'eye', 'eyes', 'blink', 'closed'],
+  face: ['visage', 'couverture', 'cadrage', 'face', 'coverage', 'framing'],
+  subjects: ['matiere', 'matieres', 'subject', 'subjects', 'topic'],
+  recommendations: [
+    'conseil',
+    'recommand',
+    'coach',
+    'methode',
+    'piste',
+    'aide',
+    'recommend',
+    'advice',
+    'suggestion',
+    'method',
+    'tip',
+  ],
+  week: ['semaine', 'hebdo', '7 jours', 'sept jours', 'week', 'weekly'],
+  score: ['score', 'estimation', 'note', 'rating', 'most focused', 'best time'],
 } as const;
 
 function detectIntent(normalized: string): CoachAssistantIntent {

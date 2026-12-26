@@ -144,7 +144,7 @@ describe('SessionManager — start, config snapshot and validation', () => {
     expect(snapshot.activeMs).toBe(0);
     expect(snapshot.configSnapshot).toMatchObject({
       configVersion: 'config-v1',
-      appVersion: '1.0.0',
+      appVersion: '2.0.0',
       preferredCameraDeviceId: 'cam-9',
       sampleMaxDimension: 640,
       temporal: { prolongedClosureMs: 2000, analysisIntervalMs: 500 },

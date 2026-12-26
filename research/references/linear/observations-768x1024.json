@@ -1,0 +1,2451 @@
+{
+  "site": "linear",
+  "sourceUrl": "https://linear.app/",
+  "viewport": "768x1024",
+  "actions": [],
+  "consoleErrors": [],
+  "failedRequests": [],
+  "status": 200,
+  "loadMsDomContentLoaded": 1071,
+  "screenshot": "linear/screenshots/home-768x1024.png",
+  "fullScreenshot": "linear/screenshots/home-768x1024-full.png",
+  "data": {
+    "url": "https://linear.app/",
+    "title": "Linear – Plan, build, and review software",
+    "lang": "en",
+    "meta": {
+      "description": "Linear is the product development system for teams and agents. Bring customers, plans, code, and reviews together in one purpose-built system.",
+      "themeColor": "rgb(255, 255, 255)",
+      "ogTitle": "Linear – Plan, build, and review software",
+      "ogDescription": "Linear is the product development system for teams and agents. Bring customers, plans, code, and reviews together in one purpose-built system.",
+      "colorScheme": null
+    },
+    "document": {
+      "scrollHeight": 11199,
+      "scrollWidth": 768,
+      "innerWidth": 768,
+      "innerHeight": 1024,
+      "bodyBg": "rgb(255, 255, 255)",
+      "bodyColor": "rgb(247, 248, 248)",
+      "bodyFont": "\"Inter Variable\", \"SF Pro Display\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif"
+    },
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "Where your teams plan, build, and review software",
+        "fontSize": "44px",
+        "fontWeight": "590",
+        "color": "rgb(247, 248, 248)",
+        "fontFamily": "\"Inter Variable\""
+      },
+      {
+        "tag": "H3",
+        "text": "Trip summary",
+        "fontSize": "12.9455px",
+        "fontWeight": "590",
+        "color": "rgb(247, 248, 248)",
+        "fontFamily": "\"Inter Variable\""
+      },
+      {
+        "tag": "H4",
+        "text": "Direction",
+        "fontSize": "10.2485px",
+        "fontWeight": "590",
+        "color": "rgb(247, 248, 248)",
+        "fontFamily": "\"Inter Variable\""
+      },
+      {
+        "tag": "H2",
+        "text": "Build on a shared foundation. Structured context for your software factory.",
+        "fontSize": "32px",
+        "fontWeight": "590",
+        "color": "rgb(247, 248, 248)",
+        "fontFamily": "\"Inter Variable\""
+      },
+      {
+        "tag": "H3",
+        "text": "Intake",
+        "fontSize": "15px",
+        "fontWeight": "510",
+        "color": "rgb(208, 214, 224)",
+        "fontFamily": "\"Inter Variable\""
+      },
+      {
+        "tag": "H3",
+        "text": "Plan",
+        "fontSize": "15px",
+        "fontWeight": "510",
+        "color": "rgb(208, 214, 224)",
+        "fontFamily": "\"Inter Variable\""
+      },
+      {
+        "tag": "H3",
+        "text": "Build",
+        "fontSize": "15px",
+        "fontWeight": "510",
+        "color": "rgb(208, 214, 224)",
+        "fontFamily": "\"Inter Variable\""
+      },
+      {
+        "tag": "H3",
+        "text": "Review",
+        "fontSize": "15px",
+        "fontWeight": "510",
+        "color": "rgb(208, 214, 224)",
+        "fontFamily": "\"Inter Variable\""
+      },
+      {
+        "tag": "H2",
+        "text": "The best place to build with AI. Start, steer, and review agent work.",
+        "fontSize": "32px",
+        "fontWeight": "590",
+        "color": "rgb(247, 248, 248)",
+        "fontFamily": "\"Inter Variable\""
+      },
+      {
+        "tag": "H2",
+        "text": "Review more than just code. Understand what’s changed and why.",
+        "fontSize": "32px",
+        "fontWeight": "590",
+        "color": "rgb(247, 248, 248)",
+        "fontFamily": "\"Inter Variable\""
+      },
+      {
+        "tag": "H2",
+        "text": "Self-driving product operations. Automate recurring workstreams.",
+        "fontSize": "32px",
+        "fontWeight": "590",
+        "color": "rgb(247, 248, 248)",
+        "fontFamily": "\"Inter Variable\""
+      },
+      {
+        "tag": "H2",
+        "text": "A platform you can build on",
+        "fontSize": "32px",
+        "fontWeight": "590",
+        "color": "rgb(247, 248, 248)",
+        "fontFamily": "\"Inter Variable\""
+      },
+      {
+        "tag": "H4",
+        "text": "Integrations",
+        "fontSize": "15px",
+        "fontWeight": "510",
+        "color": "rgb(208, 214, 224)",
+        "fontFamily": "\"Inter Variable\""
+      },
+      {
+        "tag": "H4",
+        "text": "Linear MCP",
+        "fontSize": "15px",
+        "fontWeight": "510",
+        "color": "rgb(208, 214, 224)",
+        "fontFamily": "\"Inter Variable\""
+      },
+      {
+        "tag": "H4",
+        "text": "Developer platform",
+        "fontSize": "15px",
+        "fontWeight": "510",
+        "color": "rgb(208, 214, 224)",
+        "fontFamily": "\"Inter Variable\""
+      },
+      {
+        "tag": "H2",
+        "text": "Built for the future. Available today.",
+        "fontSize": "40px",
+        "fontWeight": "510",
+        "color": "rgb(247, 248, 248)",
+        "fontFamily": "\"Inter Variable\""
+      },
+      {
+        "tag": "H3",
+        "text": "Core product",
+        "fontSize": "13px",
+        "fontWeight": "510",
+        "color": "rgb(247, 248, 248)",
+        "fontFamily": "\"Inter Variable\""
+      },
+      {
+        "tag": "H3",
+        "text": "Features",
+        "fontSize": "13px",
+        "fontWeight": "510",
+        "color": "rgb(247, 248, 248)",
+        "fontFamily": "\"Inter Variable\""
+      },
+      {
+        "tag": "H3",
+        "text": "Company",
+        "fontSize": "13px",
+        "fontWeight": "510",
+        "color": "rgb(247, 248, 248)",
+        "fontFamily": "\"Inter Variable\""
+      },
+      {
+        "tag": "H3",
+        "text": "Resources",
+        "fontSize": "13px",
+        "fontWeight": "510",
+        "color": "rgb(247, 248, 248)",
+        "fontFamily": "\"Inter Variable\""
+      },
+      {
+        "tag": "H3",
+        "text": "Connect",
+        "fontSize": "13px",
+        "fontWeight": "510",
+        "color": "rgb(247, 248, 248)",
+        "fontFamily": "\"Inter Variable\""
+      },
+      {
+        "tag": "H3",
+        "text": "Legal",
+        "fontSize": "13px",
+        "fontWeight": "510",
+        "color": "rgb(247, 248, 248)",
+        "fontFamily": "\"Inter Variable\""
+      }
+    ],
+    "landmarks": 12,
+    "landmarkBreakdown": [
+      {
+        "tag": "header",
+        "count": 1
+      },
+      {
+        "tag": "nav",
+        "count": 1
+      },
+      {
+        "tag": "main",
+        "count": 1
+      },
+      {
+        "tag": "footer",
+        "count": 1
+      },
+      {
+        "tag": "aside",
+        "count": 1
+      },
+      {
+        "tag": "section",
+        "count": 7
+      },
+      {
+        "tag": "article",
+        "count": 0
+      },
+      {
+        "tag": "form",
+        "count": 0
+      }
+    ],
+    "header": {
+      "tag": "header",
+      "height": 73,
+      "position": "relative",
+      "top": "0px",
+      "background": "rgba(0, 0, 0, 0)",
+      "backdropFilter": "blur(20px)",
+      "borderBottom": "1px solid rgba(255, 255, 255, 0.08)",
+      "padding": "0px",
+      "text": "Log in Sign up"
+    },
+    "headerCandidates": [
+      {
+        "tag": "HEADER",
+        "cls": "TZTsQG_header TZTsQG_header",
+        "top": 64,
+        "height": 73,
+        "position": "relative",
+        "bg": "rgba(0, 0, 0, 0)",
+        "text": "Log in Sign up"
+      },
+      {
+        "tag": "NAV",
+        "cls": "TZTsQG_menuRoot",
+        "top": 64,
+        "height": 72,
+        "position": "static",
+        "bg": "rgba(0, 0, 0, 0)",
+        "text": "Log in Sign up"
+      },
+      {
+        "tag": "DIV",
+        "cls": "b-30Va_header",
+        "top": 1227,
+        "height": 160,
+        "position": "static",
+        "bg": "rgba(0, 0, 0, 0)",
+        "text": "Build on a shared foundation. Structured context for your software factory."
+      },
+      {
+        "tag": "DIV",
+        "cls": "b-30Va_header",
+        "top": 3238,
+        "height": 160,
+        "position": "static",
+        "bg": "rgba(0, 0, 0, 0)",
+        "text": "The best place to build with AI. Start, steer, and review agent work."
+      },
+      {
+        "tag": "DIV",
+        "cls": "b-30Va_header",
+        "top": 5486,
+        "height": 160,
+        "position": "static",
+        "bg": "rgba(0, 0, 0, 0)",
+        "text": "Review more than just code. Understand what’s changed and why."
+      },
+      {
+        "tag": "DIV",
+        "cls": "b-30Va_header",
+        "top": 7175,
+        "height": 160,
+        "position": "static",
+        "bg": "rgba(0, 0, 0, 0)",
+        "text": "Self-driving product operations. Automate recurring workstreams."
+      }
+    ],
+    "links": [
+      {
+        "text": "Introducing the new Linear The place where your team builds. See announcement →",
+        "ariaLabel": null,
+        "href": "https://linear.app/releases/2026",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "w": 768,
+          "h": 64
+        },
+        "color": "rgb(40, 42, 48)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": null
+      },
+      {
+        "text": "",
+        "ariaLabel": "Navigate to home",
+        "href": "https://linear.app/homepage",
+        "rect": {
+          "x": 27,
+          "y": 84,
+          "w": 104,
+          "h": 32
+        },
+        "color": "rgb(247, 248, 248)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "radius": "6px",
+        "textDecoration": "none",
+        "target": null
+      },
+      {
+        "text": "Log in",
+        "ariaLabel": null,
+        "href": "https://linear.app/login",
+        "rect": {
+          "x": 546,
+          "y": 84,
+          "w": 62,
+          "h": 32
+        },
+        "color": "rgb(138, 143, 152)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "13px",
+        "fontWeight": "400",
+        "radius": "9999px",
+        "textDecoration": "none",
+        "target": null
+      },
+      {
+        "text": "Sign up",
+        "ariaLabel": null,
+        "href": "https://linear.app/signup",
+        "rect": {
+          "x": 616,
+          "y": 84,
+          "w": 73,
+          "h": 32
+        },
+        "color": "rgb(8, 9, 10)",
+        "bg": "rgb(229, 229, 230)",
+        "fontSize": "13px",
+        "fontWeight": "510",
+        "radius": "9999px",
+        "textDecoration": "none",
+        "target": null
+      },
+      {
+        "text": "Get started",
+        "ariaLabel": null,
+        "href": "https://linear.app/signup",
+        "rect": {
+          "x": 32,
+          "y": 341,
+          "w": 114,
+          "h": 40
+        },
+        "color": "rgb(8, 9, 10)",
+        "bg": "rgb(229, 229, 230)",
+        "fontSize": "15px",
+        "fontWeight": "510",
+        "radius": "9999px",
+        "textDecoration": "none",
+        "target": null
+      },
+      {
+        "text": "Contact sales",
+        "ariaLabel": null,
+        "href": "https://linear.app/contact/sales",
+        "rect": {
+          "x": 158,
+          "y": 341,
+          "w": 130,
+          "h": 40
+        },
+        "color": "rgb(247, 248, 248)",
+        "bg": "rgba(255, 255, 255, 0.05)",
+        "fontSize": "15px",
+        "fontWeight": "510",
+        "radius": "9999px",
+        "textDecoration": "none",
+        "target": null
+      },
+      {
+        "text": "New Workbench →",
+        "ariaLabel": null,
+        "href": "https://linear.app/workbench",
+        "rect": {
+          "x": 36,
+          "y": 403,
+          "w": 134,
+          "h": 20
+        },
+        "color": "rgb(247, 248, 248)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": null
+      },
+      {
+        "text": "",
+        "ariaLabel": null,
+        "href": "https://linear.app/customers",
+        "rect": {
+          "x": 28,
+          "y": 1051,
+          "w": 712,
+          "h": 30
+        },
+        "color": "rgb(247, 248, 248)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": null
+      },
+      {
+        "text": "Beta Signals. Understand what your customers actually want.",
+        "ariaLabel": null,
+        "href": "https://linear.app/signals",
+        "rect": {
+          "x": 0,
+          "y": 1563,
+          "w": 768,
+          "h": 544
+        },
+        "color": "rgb(247, 248, 248)",
+        "bg": "rgb(8, 9, 10)",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": null
+      },
+      {
+        "text": "Documents. Turn ideas into concrete specs, PRDs, and shared context.",
+        "ariaLabel": null,
+        "href": "https://linear.app/documents",
+        "rect": {
+          "x": 0,
+          "y": 2108,
+          "w": 768,
+          "h": 544
+        },
+        "color": "rgb(247, 248, 248)",
+        "bg": "rgb(8, 9, 10)",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": null
+      },
+      {
+        "text": "Beta Workbench. A cloud IDE for all your agents. A single focused interface to start, stee",
+        "ariaLabel": null,
+        "href": "https://linear.app/workbench",
+        "rect": {
+          "x": 0,
+          "y": 3398,
+          "w": 768,
+          "h": 691
+        },
+        "color": "rgb(247, 248, 248)",
+        "bg": "rgb(8, 9, 10)",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": null
+      },
+      {
+        "text": "Linear Code. A cloud coding agent that already knows the work.",
+        "ariaLabel": null,
+        "href": "https://linear.app/code",
+        "rect": {
+          "x": 0,
+          "y": 4090,
+          "w": 768,
+          "h": 691
+        },
+        "color": "rgb(247, 248, 248)",
+        "bg": "rgb(8, 9, 10)",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": null
+      },
+      {
+        "text": "With Linear’s context and coordination layer, we see our productivity materially improving",
+        "ariaLabel": null,
+        "href": "https://linear.app/customers/coinbase",
+        "rect": {
+          "x": 28,
+          "y": 4979,
+          "w": 320,
+          "h": 360
+        },
+        "color": "rgb(247, 248, 248)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": null
+      },
+      {
+        "text": "You have a choice between moving fast and moving with care. Linear helps us have both. Zac",
+        "ariaLabel": null,
+        "href": "https://linear.app/customers/sierra",
+        "rect": {
+          "x": 356,
+          "y": 4979,
+          "w": 320,
+          "h": 360
+        },
+        "color": "rgb(247, 248, 248)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": null
+      },
+      {
+        "text": "Beta Review Agent. Go beyond code. Automatically review changes against the original inten",
+        "ariaLabel": null,
+        "href": "https://linear.app/reviews",
+        "rect": {
+          "x": 0,
+          "y": 5646,
+          "w": 768,
+          "h": 691
+        },
+        "color": "rgb(247, 248, 248)",
+        "bg": "rgb(8, 9, 10)",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": null
+      },
+      {
+        "text": "Guided Reviews & Diffs. A clear path through complex changes, with the issues and discussi",
+        "ariaLabel": null,
+        "href": "https://linear.app/reviews",
+        "rect": {
+          "x": 0,
+          "y": 6338,
+          "w": 768,
+          "h": 691
+        },
+        "color": "rgb(247, 248, 248)",
+        "bg": "rgb(8, 9, 10)",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": null
+      },
+      {
+        "text": "Automations. Run routine work across Linear and Slack, on a schedule or based on triggers.",
+        "ariaLabel": null,
+        "href": "https://linear.app/docs/automations",
+        "rect": {
+          "x": 0,
+          "y": 8027,
+          "w": 768,
+          "h": 691
+        },
+        "color": "rgb(247, 248, 248)",
+        "bg": "rgb(8, 9, 10)",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": null
+      },
+      {
+        "text": "Learn more →",
+        "ariaLabel": null,
+        "href": "https://linear.app/integrations",
+        "rect": {
+          "x": 36,
+          "y": 9113,
+          "w": 696,
+          "h": 21
+        },
+        "color": "rgb(247, 248, 248)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "radius": "4px",
+        "textDecoration": "none",
+        "target": null
+      },
+      {
+        "text": "Learn more →",
+        "ariaLabel": null,
+        "href": "https://linear.app/docs/mcp",
+        "rect": {
+          "x": 36,
+          "y": 9270,
+          "w": 696,
+          "h": 21
+        },
+        "color": "rgb(247, 248, 248)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "radius": "4px",
+        "textDecoration": "none",
+        "target": null
+      },
+      {
+        "text": "Learn more →",
+        "ariaLabel": null,
+        "href": "https://linear.app/developers",
+        "rect": {
+          "x": 36,
+          "y": 9427,
+          "w": 696,
+          "h": 21
+        },
+        "color": "rgb(247, 248, 248)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "radius": "4px",
+        "textDecoration": "none",
+        "target": null
+      },
+      {
+        "text": "Every month that we’ve used Linear, we’ve been able to find and report more bugs and fix t",
+        "ariaLabel": null,
+        "href": "https://linear.app/customers/scale",
+        "rect": {
+          "x": 28,
+          "y": 9631,
+          "w": 320,
+          "h": 360
+        },
+        "color": "rgb(247, 248, 248)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": null
+      },
+      {
+        "text": "Our speed is intense and Linear helps us be action biased. Nik Koblov Ramp",
+        "ariaLabel": null,
+        "href": "https://linear.app/customers/ramp",
+        "rect": {
+          "x": 356,
+          "y": 9631,
+          "w": 320,
+          "h": 360
+        },
+        "color": "rgb(247, 248, 248)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": null
+      },
+      {
+        "text": "Linear is excellent, just excellent. It has the right opinions for fast moving teams. Kaz ",
+        "ariaLabel": null,
+        "href": "https://linear.app/customers/opendoor",
+        "rect": {
+          "x": 684,
+          "y": 9631,
+          "w": 320,
+          "h": 360
+        },
+        "color": "rgb(247, 248, 248)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": null
+      },
+      {
+        "text": "Talk to sales",
+        "ariaLabel": null,
+        "href": "https://linear.app/contact/sales",
+        "rect": {
+          "x": 387,
+          "y": 10314,
+          "w": 120,
+          "h": 40
+        },
+        "color": "rgb(247, 248, 248)",
+        "bg": "rgba(255, 255, 255, 0.05)",
+        "fontSize": "15px",
+        "fontWeight": "510",
+        "radius": "9999px",
+        "textDecoration": "none",
+        "target": null
+      },
+      {
+        "text": "",
+        "ariaLabel": null,
+        "href": "https://linear.app/",
+        "rect": {
+          "x": 36,
+          "y": 10547,
+          "w": 22,
+          "h": 22
+        },
+        "color": "rgb(247, 248, 248)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": null
+      },
+      {
+        "text": "Signals",
+        "ariaLabel": null,
+        "href": "https://linear.app/signals",
+        "rect": {
+          "x": 218,
+          "y": 10581,
+          "w": 44,
+          "h": 28
+        },
+        "color": "rgb(138, 143, 152)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "13px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": null
+      },
+      {
+        "text": "Documents",
+        "ariaLabel": null,
+        "href": "https://linear.app/documents",
+        "rect": {
+          "x": 218,
+          "y": 10613,
+          "w": 69,
+          "h": 28
+        },
+        "color": "rgb(138, 143, 152)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "13px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": null
+      },
+      {
+        "text": "Workbench",
+        "ariaLabel": null,
+        "href": "https://linear.app/workbench",
+        "rect": {
+          "x": 218,
+          "y": 10645,
+          "w": 69,
+          "h": 28
+        },
+        "color": "rgb(138, 143, 152)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "13px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": null
+      },
+      {
+        "text": "Linear Code",
+        "ariaLabel": null,
+        "href": "https://linear.app/code",
+        "rect": {
+          "x": 218,
+          "y": 10677,
+          "w": 73,
+          "h": 28
+        },
+        "color": "rgb(138, 143, 152)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "13px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": null
+      },
+      {
+        "text": "Agent platform",
+        "ariaLabel": null,
+        "href": "https://linear.app/agents",
+        "rect": {
+          "x": 218,
+          "y": 10709,
+          "w": 89,
+          "h": 28
+        },
+        "color": "rgb(138, 143, 152)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "13px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": null
+      },
+      {
+        "text": "Reviews",
+        "ariaLabel": null,
+        "href": "https://linear.app/reviews",
+        "rect": {
+          "x": 218,
+          "y": 10741,
+          "w": 50,
+          "h": 28
+        },
+        "color": "rgb(138, 143, 152)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "13px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": null
+      },
+      {
+        "text": "Insights",
+        "ariaLabel": null,
+        "href": "https://linear.app/insights",
+        "rect": {
+          "x": 218,
+          "y": 10773,
+          "w": 47,
+          "h": 28
+        },
+        "color": "rgb(138, 143, 152)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "13px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": null
+      },
+      {
+        "text": "Linear Asks",
+        "ariaLabel": null,
+        "href": "https://linear.app/asks",
+        "rect": {
+          "x": 400,
+          "y": 10581,
+          "w": 70,
+          "h": 28
+        },
+        "color": "rgb(138, 143, 152)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "13px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": null
+      },
+      {
+        "text": "Mobile",
+        "ariaLabel": null,
+        "href": "https://linear.app/mobile",
+        "rect": {
+          "x": 400,
+          "y": 10613,
+          "w": 41,
+          "h": 28
+        },
+        "color": "rgb(138, 143, 152)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "13px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": null
+      },
+      {
+        "text": "Security",
+        "ariaLabel": null,
+        "href": "https://linear.app/security",
+        "rect": {
+          "x": 400,
+          "y": 10645,
+          "w": 50,
+          "h": 28
+        },
+        "color": "rgb(138, 143, 152)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "13px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": null
+      },
+      {
+        "text": "Integrations",
+        "ariaLabel": null,
+        "href": "https://linear.app/integrations",
+        "rect": {
+          "x": 400,
+          "y": 10677,
+          "w": 71,
+          "h": 28
+        },
+        "color": "rgb(138, 143, 152)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "13px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": null
+      },
+      {
+        "text": "Pricing",
+        "ariaLabel": null,
+        "href": "https://linear.app/pricing",
+        "rect": {
+          "x": 400,
+          "y": 10709,
+          "w": 42,
+          "h": 28
+        },
+        "color": "rgb(138, 143, 152)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "13px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": null
+      },
+      {
+        "text": "Changelog",
+        "ariaLabel": null,
+        "href": "https://linear.app/changelog",
+        "rect": {
+          "x": 400,
+          "y": 10741,
+          "w": 65,
+          "h": 28
+        },
+        "color": "rgb(138, 143, 152)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "13px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": null
+      },
+      {
+        "text": "About",
+        "ariaLabel": null,
+        "href": "https://linear.app/about",
+        "rect": {
+          "x": 582,
+          "y": 10581,
+          "w": 36,
+          "h": 28
+        },
+        "color": "rgb(138, 143, 152)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "13px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": null
+      },
+      {
+        "text": "Customers",
+        "ariaLabel": null,
+        "href": "https://linear.app/customers",
+        "rect": {
+          "x": 582,
+          "y": 10613,
+          "w": 66,
+          "h": 28
+        },
+        "color": "rgb(138, 143, 152)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "13px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": null
+      },
+      {
+        "text": "Careers",
+        "ariaLabel": null,
+        "href": "https://linear.app/careers",
+        "rect": {
+          "x": 582,
+          "y": 10645,
+          "w": 47,
+          "h": 28
+        },
+        "color": "rgb(138, 143, 152)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "13px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": null
+      },
+      {
+        "text": "Blog",
+        "ariaLabel": null,
+        "href": "https://linear.app/now",
+        "rect": {
+          "x": 582,
+          "y": 10677,
+          "w": 27,
+          "h": 28
+        },
+        "color": "rgb(138, 143, 152)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "13px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": null
+      },
+      {
+        "text": "Method",
+        "ariaLabel": null,
+        "href": "https://linear.app/method",
+        "rect": {
+          "x": 582,
+          "y": 10709,
+          "w": 46,
+          "h": 28
+        },
+        "color": "rgb(138, 143, 152)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "13px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": null
+      },
+      {
+        "text": "Quality",
+        "ariaLabel": null,
+        "href": "https://linear.app/quality",
+        "rect": {
+          "x": 582,
+          "y": 10741,
+          "w": 42,
+          "h": 28
+        },
+        "color": "rgb(138, 143, 152)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "13px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": null
+      },
+      {
+        "text": "Brand",
+        "ariaLabel": null,
+        "href": "https://linear.app/brand",
+        "rect": {
+          "x": 582,
+          "y": 10773,
+          "w": 36,
+          "h": 28
+        },
+        "color": "rgb(138, 143, 152)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "13px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": null
+      },
+      {
+        "text": "Switch",
+        "ariaLabel": null,
+        "href": "https://linear.app/switch",
+        "rect": {
+          "x": 218,
+          "y": 10883,
+          "w": 41,
+          "h": 28
+        },
+        "color": "rgb(138, 143, 152)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "13px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": null
+      },
+      {
+        "text": "Download",
+        "ariaLabel": null,
+        "href": "https://linear.app/download",
+        "rect": {
+          "x": 218,
+          "y": 10915,
+          "w": 61,
+          "h": 28
+        },
+        "color": "rgb(138, 143, 152)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "13px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": null
+      },
+      {
+        "text": "Documentation",
+        "ariaLabel": null,
+        "href": "https://linear.app/docs",
+        "rect": {
+          "x": 218,
+          "y": 10947,
+          "w": 92,
+          "h": 28
+        },
+        "color": "rgb(138, 143, 152)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "13px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": null
+      },
+      {
+        "text": "Developers",
+        "ariaLabel": null,
+        "href": "https://linear.app/developers",
+        "rect": {
+          "x": 218,
+          "y": 10979,
+          "w": 68,
+          "h": 28
+        },
+        "color": "rgb(138, 143, 152)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "13px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": null
+      },
+      {
+        "text": "Status",
+        "ariaLabel": null,
+        "href": "https://linearstatus.com/",
+        "rect": {
+          "x": 218,
+          "y": 11011,
+          "w": 38,
+          "h": 28
+        },
+        "color": "rgb(138, 143, 152)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "13px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": "_blank"
+      },
+      {
+        "text": "Enterprise",
+        "ariaLabel": null,
+        "href": "https://linear.app/enterprise",
+        "rect": {
+          "x": 218,
+          "y": 11043,
+          "w": 62,
+          "h": 28
+        },
+        "color": "rgb(138, 143, 152)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "13px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": null
+      },
+      {
+        "text": "Startups",
+        "ariaLabel": null,
+        "href": "https://linear.app/startups",
+        "rect": {
+          "x": 218,
+          "y": 11075,
+          "w": 51,
+          "h": 28
+        },
+        "color": "rgb(138, 143, 152)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "13px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": null
+      },
+      {
+        "text": "Contact us",
+        "ariaLabel": null,
+        "href": "https://linear.app/contact",
+        "rect": {
+          "x": 400,
+          "y": 10883,
+          "w": 65,
+          "h": 28
+        },
+        "color": "rgb(138, 143, 152)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "13px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": null
+      },
+      {
+        "text": "Community",
+        "ariaLabel": null,
+        "href": "https://linear.app/join-slack",
+        "rect": {
+          "x": 400,
+          "y": 10915,
+          "w": 69,
+          "h": 28
+        },
+        "color": "rgb(138, 143, 152)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "13px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": "_blank"
+      },
+      {
+        "text": "X (Twitter)",
+        "ariaLabel": null,
+        "href": "https://x.com/linear",
+        "rect": {
+          "x": 400,
+          "y": 10947,
+          "w": 63,
+          "h": 28
+        },
+        "color": "rgb(138, 143, 152)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "13px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": "_blank"
+      },
+      {
+        "text": "GitHub",
+        "ariaLabel": null,
+        "href": "https://github.com/linear",
+        "rect": {
+          "x": 400,
+          "y": 10979,
+          "w": 42,
+          "h": 28
+        },
+        "color": "rgb(138, 143, 152)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "13px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": "_blank"
+      },
+      {
+        "text": "YouTube",
+        "ariaLabel": null,
+        "href": "https://www.youtube.com/@linear",
+        "rect": {
+          "x": 400,
+          "y": 11011,
+          "w": 52,
+          "h": 28
+        },
+        "color": "rgb(138, 143, 152)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "13px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": "_blank"
+      },
+      {
+        "text": "Privacy",
+        "ariaLabel": null,
+        "href": "https://linear.app/privacy",
+        "rect": {
+          "x": 582,
+          "y": 10883,
+          "w": 45,
+          "h": 28
+        },
+        "color": "rgb(138, 143, 152)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "13px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": null
+      },
+      {
+        "text": "Terms",
+        "ariaLabel": null,
+        "href": "https://linear.app/terms",
+        "rect": {
+          "x": 582,
+          "y": 10915,
+          "w": 38,
+          "h": 28
+        },
+        "color": "rgb(138, 143, 152)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "13px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": null
+      },
+      {
+        "text": "Other Policies",
+        "ariaLabel": null,
+        "href": "https://linear.app/legal",
+        "rect": {
+          "x": 582,
+          "y": 10947,
+          "w": 84,
+          "h": 28
+        },
+        "color": "rgb(138, 143, 152)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "13px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": null
+      },
+      {
+        "text": "DPA",
+        "ariaLabel": null,
+        "href": "https://linear.app/dpa",
+        "rect": {
+          "x": 581,
+          "y": 10883,
+          "w": 25,
+          "h": 16
+        },
+        "color": "rgb(247, 248, 248)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "13px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": null
+      },
+      {
+        "text": "AUP",
+        "ariaLabel": null,
+        "href": "https://linear.app/legal/aup",
+        "rect": {
+          "x": 581,
+          "y": 10883,
+          "w": 26,
+          "h": 16
+        },
+        "color": "rgb(247, 248, 248)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "13px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": null
+      }
+    ],
+    "linkCount": 85,
+    "buttons": [
+      {
+        "text": "",
+        "ariaLabel": null,
+        "ariaExpanded": "false",
+        "type": "button",
+        "w": 72,
+        "h": 72,
+        "bg": "rgba(0, 0, 0, 0)",
+        "color": "rgb(247, 248, 248)",
+        "radius": "0px",
+        "padding": "0px",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "border": "0px none rgb(247, 248, 248)"
+      },
+      {
+        "text": "Workspace menu",
+        "ariaLabel": "Workspace menu",
+        "ariaExpanded": "false",
+        "type": "button",
+        "w": 13,
+        "h": 13,
+        "bg": "rgba(255, 255, 255, 0.03)",
+        "color": "rgb(208, 214, 224)",
+        "radius": "4.31515px",
+        "padding": "0px",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "border": "0px none rgb(208, 214, 224)"
+      },
+      {
+        "text": "Home",
+        "ariaLabel": "Home",
+        "ariaExpanded": null,
+        "type": "button",
+        "w": 17,
+        "h": 17,
+        "bg": "rgba(255, 255, 255, 0.05)",
+        "color": "rgb(247, 248, 248)",
+        "radius": "4.31515px",
+        "padding": "0px",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "border": "0px none rgb(247, 248, 248)"
+      },
+      {
+        "text": "Inbox",
+        "ariaLabel": "Inbox",
+        "ariaExpanded": null,
+        "type": "button",
+        "w": 17,
+        "h": 17,
+        "bg": "rgba(0, 0, 0, 0)",
+        "color": "rgb(247, 248, 248)",
+        "radius": "4.31515px",
+        "padding": "0px",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "border": "0px none rgb(247, 248, 248)"
+      },
+      {
+        "text": "Workbench",
+        "ariaLabel": "Workbench",
+        "ariaExpanded": null,
+        "type": "button",
+        "w": 17,
+        "h": 17,
+        "bg": "rgba(0, 0, 0, 0)",
+        "color": "rgb(247, 248, 248)",
+        "radius": "4.31515px",
+        "padding": "0px",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "border": "0px none rgb(247, 248, 248)"
+      },
+      {
+        "text": "Reviews",
+        "ariaLabel": "Reviews",
+        "ariaExpanded": null,
+        "type": "button",
+        "w": 17,
+        "h": 17,
+        "bg": "rgba(0, 0, 0, 0)",
+        "color": "rgb(247, 248, 248)",
+        "radius": "4.31515px",
+        "padding": "0px",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "border": "0px none rgb(247, 248, 248)"
+      },
+      {
+        "text": "Search",
+        "ariaLabel": "Search",
+        "ariaExpanded": null,
+        "type": "button",
+        "w": 17,
+        "h": 17,
+        "bg": "rgba(0, 0, 0, 0)",
+        "color": "rgb(247, 248, 248)",
+        "radius": "4.31515px",
+        "padding": "0px",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "border": "0px none rgb(247, 248, 248)"
+      },
+      {
+        "text": "Remove from favorites",
+        "ariaLabel": "Remove from favorites",
+        "ariaExpanded": null,
+        "type": "button",
+        "w": 15,
+        "h": 15,
+        "bg": "rgba(0, 0, 0, 0)",
+        "color": "lch(90.451 1.2 272)",
+        "radius": "9999px",
+        "padding": "0px 1.07879px",
+        "fontSize": "6.47273px",
+        "fontWeight": "510",
+        "border": "0px none lch(90.451 1.2 272)"
+      },
+      {
+        "text": "Project options",
+        "ariaLabel": "Project options",
+        "ariaExpanded": "false",
+        "type": "button",
+        "w": 15,
+        "h": 15,
+        "bg": "rgba(0, 0, 0, 0)",
+        "color": "lch(90.451 1.2 272)",
+        "radius": "9999px",
+        "padding": "0px 1.07879px",
+        "fontSize": "6.47273px",
+        "fontWeight": "510",
+        "border": "0px none lch(90.451 1.2 272)"
+      },
+      {
+        "text": "Copy project URL",
+        "ariaLabel": "Copy project URL",
+        "ariaExpanded": null,
+        "type": "button",
+        "w": 15,
+        "h": 15,
+        "bg": "rgba(0, 0, 0, 0)",
+        "color": "lch(90.451 1.2 272)",
+        "radius": "9999px",
+        "padding": "0px 1.07879px",
+        "fontSize": "6.47273px",
+        "fontWeight": "510",
+        "border": "0px none lch(90.451 1.2 272)"
+      },
+      {
+        "text": "Unsubscribe",
+        "ariaLabel": "Unsubscribe",
+        "ariaExpanded": null,
+        "type": "button",
+        "w": 15,
+        "h": 15,
+        "bg": "rgba(0, 0, 0, 0)",
+        "color": "lch(90.451 1.2 272)",
+        "radius": "9999px",
+        "padding": "0px 1.07879px",
+        "fontSize": "6.47273px",
+        "fontWeight": "510",
+        "border": "0px none lch(90.451 1.2 272)"
+      },
+      {
+        "text": "Overview",
+        "ariaLabel": null,
+        "ariaExpanded": null,
+        "type": "button",
+        "w": 40,
+        "h": 15,
+        "bg": "lch(18.634 1.075 272)",
+        "color": "lch(100 0 272)",
+        "radius": "9999px",
+        "padding": "0px 5.39394px",
+        "fontSize": "6.47273px",
+        "fontWeight": "510",
+        "border": "0px none lch(100 0 272)"
+      },
+      {
+        "text": "Activity",
+        "ariaLabel": null,
+        "ariaExpanded": null,
+        "type": "button",
+        "w": 34,
+        "h": 15,
+        "bg": "lch(10.149 0.689 272)",
+        "color": "lch(61.803 1.2 272)",
+        "radius": "9999px",
+        "padding": "0px 5.39394px",
+        "fontSize": "6.47273px",
+        "fontWeight": "510",
+        "border": "0px none lch(61.803 1.2 272)"
+      },
+      {
+        "text": "Signals",
+        "ariaLabel": null,
+        "ariaExpanded": null,
+        "type": "button",
+        "w": 33,
+        "h": 15,
+        "bg": "lch(10.149 0.689 272)",
+        "color": "lch(61.803 1.2 272)",
+        "radius": "9999px",
+        "padding": "0px 5.39394px",
+        "fontSize": "6.47273px",
+        "fontWeight": "510",
+        "border": "0px none lch(61.803 1.2 272)"
+      },
+      {
+        "text": "Issues",
+        "ariaLabel": null,
+        "ariaExpanded": null,
+        "type": "button",
+        "w": 31,
+        "h": 15,
+        "bg": "lch(10.149 0.689 272)",
+        "color": "lch(61.803 1.2 272)",
+        "radius": "9999px",
+        "padding": "0px 5.39394px",
+        "fontSize": "6.47273px",
+        "fontWeight": "510",
+        "border": "0px none lch(61.803 1.2 272)"
+      },
+      {
+        "text": "Insights",
+        "ariaLabel": "Insights",
+        "ariaExpanded": null,
+        "type": "button",
+        "w": 15,
+        "h": 15,
+        "bg": "lch(10.149 0.689 272)",
+        "color": "lch(90.451 1.2 272)",
+        "radius": "9999px",
+        "padding": "0px 1.07879px",
+        "fontSize": "6.47273px",
+        "fontWeight": "510",
+        "border": "0px none lch(90.451 1.2 272)"
+      },
+      {
+        "text": "Details",
+        "ariaLabel": "Details",
+        "ariaExpanded": null,
+        "type": "button",
+        "w": 15,
+        "h": 15,
+        "bg": "lch(10.149 0.689 272)",
+        "color": "lch(90.451 1.2 272)",
+        "radius": "9999px",
+        "padding": "0px 1.07879px",
+        "fontSize": "6.47273px",
+        "fontWeight": "510",
+        "border": "0px none lch(90.451 1.2 272)"
+      },
+      {
+        "text": "Autopilot On",
+        "ariaLabel": "Autopilot on",
+        "ariaExpanded": "false",
+        "type": "button",
+        "w": 70,
+        "h": 15,
+        "bg": "lch(10.149 0.689 272)",
+        "color": "lch(90.451 1.2 272)",
+        "radius": "9999px",
+        "padding": "0px 5.39394px 0px 4.31515px",
+        "fontSize": "6.47273px",
+        "fontWeight": "510",
+        "border": "0px none lch(90.451 1.2 272)"
+      },
+      {
+        "text": "Agent",
+        "ariaLabel": null,
+        "ariaExpanded": null,
+        "type": "button",
+        "w": 39,
+        "h": 15,
+        "bg": "lch(10.149 0.689 272)",
+        "color": "lch(90.451 1.2 272)",
+        "radius": "9999px",
+        "padding": "0px 5.39394px 0px 4.31515px",
+        "fontSize": "6.47273px",
+        "fontWeight": "510",
+        "border": "0px none lch(90.451 1.2 272)"
+      },
+      {
+        "text": "In Progress",
+        "ariaLabel": null,
+        "ariaExpanded": null,
+        "type": "button",
+        "w": 56,
+        "h": 15,
+        "bg": "rgba(0, 0, 0, 0)",
+        "color": "rgb(247, 248, 248)",
+        "radius": "9999px",
+        "padding": "1.61818px 3.23636px 1.61818px 4.31515px",
+        "fontSize": "7.01212px",
+        "fontWeight": "400",
+        "border": "0px none rgb(247, 248, 248)"
+      },
+      {
+        "text": "High",
+        "ariaLabel": null,
+        "ariaExpanded": null,
+        "type": "button",
+        "w": 34,
+        "h": 15,
+        "bg": "rgba(0, 0, 0, 0)",
+        "color": "rgb(247, 248, 248)",
+        "radius": "9999px",
+        "padding": "1.61818px 3.23636px 1.61818px 4.31515px",
+        "fontSize": "7.01212px",
+        "fontWeight": "400",
+        "border": "0px none rgb(247, 248, 248)"
+      },
+      {
+        "text": "karri",
+        "ariaLabel": null,
+        "ariaExpanded": null,
+        "type": "button",
+        "w": 33,
+        "h": 15,
+        "bg": "rgba(0, 0, 0, 0)",
+        "color": "rgb(247, 248, 248)",
+        "radius": "9999px",
+        "padding": "1.61818px 3.23636px 1.61818px 4.31515px",
+        "fontSize": "7.01212px",
+        "fontWeight": "400",
+        "border": "0px none rgb(247, 248, 248)"
+      },
+      {
+        "text": "3 members",
+        "ariaLabel": null,
+        "ariaExpanded": null,
+        "type": "button",
+        "w": 67,
+        "h": 15,
+        "bg": "rgba(0, 0, 0, 0)",
+        "color": "rgb(247, 248, 248)",
+        "radius": "9999px",
+        "padding": "1.61818px 3.23636px 1.61818px 4.31515px",
+        "fontSize": "7.01212px",
+        "fontWeight": "400",
+        "border": "0px none rgb(247, 248, 248)"
+      },
+      {
+        "text": "Oct 9th Dec ’26",
+        "ariaLabel": null,
+        "ariaExpanded": null,
+        "type": "button",
+        "w": 81,
+        "h": 15,
+        "bg": "lch(10.149 0.689 272)",
+        "color": "lch(90.451 1.2 272)",
+        "radius": "9999px",
+        "padding": "0px 5.39394px 0px 4.31515px",
+        "fontSize": "6.47273px",
+        "fontWeight": "510",
+        "border": "0px none lch(90.451 1.2 272)"
+      },
+      {
+        "text": "Product",
+        "ariaLabel": null,
+        "ariaExpanded": null,
+        "type": "button",
+        "w": 44,
+        "h": 15,
+        "bg": "rgba(0, 0, 0, 0)",
+        "color": "rgb(247, 248, 248)",
+        "radius": "9999px",
+        "padding": "1.61818px 3.23636px 1.61818px 4.31515px",
+        "fontSize": "7.01212px",
+        "fontWeight": "400",
+        "border": "0px none rgb(247, 248, 248)"
+      }
+    ],
+    "forms": [],
+    "inputCount": 2,
+    "palette": {
+      "textColors": [
+        {
+          "value": "rgb(247, 248, 248)",
+          "count": 444
+        },
+        {
+          "value": "rgb(138, 143, 152)",
+          "count": 86
+        },
+        {
+          "value": "rgb(255, 255, 255)",
+          "count": 60
+        },
+        {
+          "value": "rgb(8, 9, 10)",
+          "count": 36
+        },
+        {
+          "value": "lch(61.803 1.2 272)",
+          "count": 35
+        },
+        {
+          "value": "rgb(208, 214, 224)",
+          "count": 30
+        },
+        {
+          "value": "lch(90.451 1.2 272)",
+          "count": 29
+        },
+        {
+          "value": "rgb(40, 42, 48)",
+          "count": 10
+        },
+        {
+          "value": "rgb(98, 102, 109)",
+          "count": 8
+        },
+        {
+          "value": "rgb(130, 143, 255)",
+          "count": 3
+        },
+        {
+          "value": "rgb(111, 110, 119)",
+          "count": 2
+        },
+        {
+          "value": "lch(100 0 272)",
+          "count": 1
+        }
+      ],
+      "backgrounds": [
+        {
+          "value": "rgb(8, 9, 10)",
+          "count": 15
+        },
+        {
+          "value": "rgba(255, 255, 255, 0.08)",
+          "count": 10
+        },
+        {
+          "value": "lch(10.149 0.689 272)",
+          "count": 8
+        },
+        {
+          "value": "rgb(0, 0, 0)",
+          "count": 5
+        },
+        {
+          "value": "rgb(255, 255, 255)",
+          "count": 3
+        },
+        {
+          "value": "rgb(229, 229, 230)",
+          "count": 3
+        },
+        {
+          "value": "rgba(255, 255, 255, 0.05)",
+          "count": 3
+        },
+        {
+          "value": "color(srgb 0.368627 0.415686 0.823529 / 0.2)",
+          "count": 3
+        },
+        {
+          "value": "rgb(35, 37, 42)",
+          "count": 2
+        },
+        {
+          "value": "rgb(247, 248, 248)",
+          "count": 2
+        },
+        {
+          "value": "rgb(9, 10, 11)",
+          "count": 1
+        },
+        {
+          "value": "rgb(16, 17, 18)",
+          "count": 1
+        },
+        {
+          "value": "rgba(255, 255, 255, 0.03)",
+          "count": 1
+        },
+        {
+          "value": "rgb(15, 16, 17)",
+          "count": 1
+        },
+        {
+          "value": "lch(18.634 1.075 272)",
+          "count": 1
+        },
+        {
+          "value": "color(srgb 0 0.721569 0.8 / 0.2)",
+          "count": 1
+        },
+        {
+          "value": "color(srgb 0.384314 0.4 0.427451 / 0.2)",
+          "count": 1
+        },
+        {
+          "value": "color(srgb 0.9 0.932157 1)",
+          "count": 1
+        }
+      ],
+      "backgroundImages": [
+        {
+          "value": "linear-gradient(rgba(11, 11, 11, 0.8) 0%, oklab(0.149576 0.00000680983 0.00000298768 / 0.761905) 100%)",
+          "count": 1
+        },
+        {
+          "value": "radial-gradient(161.818px at 0px 0px, rgba(255, 255, 255, 0.03), rgba(0, 0, 0, 0)), none",
+          "count": 1
+        },
+        {
+          "value": "url(\"https://linear.app/cdn-cgi/imagedelivery/fO02fVwohEs9s9UHFwon6A/cd9c3c96-fbba-4687-8e50-da703a608000/f=auto,fit=sca",
+          "count": 1
+        },
+        {
+          "value": "linear-gradient(-4.24deg, rgb(8, 9, 10) 36.73%, rgba(0, 0, 0, 0) 70.47%)",
+          "count": 1
+        }
+      ],
+      "borderColors": [
+        {
+          "value": "rgb(35, 37, 42)",
+          "count": 7
+        },
+        {
+          "value": "rgba(255, 255, 255, 0.08)",
+          "count": 4
+        },
+        {
+          "value": "rgb(229, 229, 230)",
+          "count": 3
+        },
+        {
+          "value": "rgba(255, 255, 255, 0.02)",
+          "count": 1
+        },
+        {
+          "value": "rgba(255, 255, 255, 0.04)",
+          "count": 1
+        },
+        {
+          "value": "rgba(255, 255, 255, 0.06)",
+          "count": 1
+        },
+        {
+          "value": "rgba(255, 255, 255, 0.05)",
+          "count": 1
+        }
+      ]
+    },
+    "typography": {
+      "families": [
+        {
+          "value": "Inter Variable",
+          "count": 743
+        },
+        {
+          "value": "Berkeley Mono",
+          "count": 1
+        }
+      ],
+      "sizes": [
+        {
+          "value": "16px",
+          "count": 442
+        },
+        {
+          "value": "13px",
+          "count": 101
+        },
+        {
+          "value": "6.47273px",
+          "count": 47
+        },
+        {
+          "value": "15px",
+          "count": 45
+        },
+        {
+          "value": "7.01212px",
+          "count": 29
+        },
+        {
+          "value": "14px",
+          "count": 24
+        },
+        {
+          "value": "18px",
+          "count": 18
+        },
+        {
+          "value": "44px",
+          "count": 9
+        },
+        {
+          "value": "32px",
+          "count": 9
+        },
+        {
+          "value": "24px",
+          "count": 6
+        },
+        {
+          "value": "12px",
+          "count": 4
+        },
+        {
+          "value": "10px",
+          "count": 4
+        },
+        {
+          "value": "8.09091px",
+          "count": 3
+        },
+        {
+          "value": "12.9455px",
+          "count": 1
+        }
+      ],
+      "weights": [
+        {
+          "value": "400",
+          "count": 608
+        },
+        {
+          "value": "510",
+          "count": 114
+        },
+        {
+          "value": "590",
+          "count": 21
+        },
+        {
+          "value": "450",
+          "count": 1
+        }
+      ],
+      "h1": {
+        "fontFamily": "\"Inter Variable\", \"SF Pro Display\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "fontSize": "44px",
+        "fontWeight": "590",
+        "lineHeight": "44px",
+        "letterSpacing": "-0.44px",
+        "color": "rgb(247, 248, 248)"
+      },
+      "body": {
+        "fontFamily": "\"Inter Variable\", \"SF Pro Display\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "fontSize": "16px",
+        "lineHeight": "24px",
+        "color": "rgb(247, 248, 248)",
+        "backgroundColor": "rgb(255, 255, 255)"
+      }
+    },
+    "shape": {
+      "radii": [
+        {
+          "value": "9999px",
+          "count": 36
+        },
+        {
+          "value": "10.7879px",
+          "count": 9
+        },
+        {
+          "value": "6px",
+          "count": 7
+        },
+        {
+          "value": "4.31515px",
+          "count": 7
+        },
+        {
+          "value": "4px",
+          "count": 7
+        },
+        {
+          "value": "50%",
+          "count": 5
+        },
+        {
+          "value": "8px",
+          "count": 4
+        },
+        {
+          "value": "3.23636px",
+          "count": 2
+        },
+        {
+          "value": "6.47273px",
+          "count": 1
+        },
+        {
+          "value": "6.78788px",
+          "count": 1
+        }
+      ],
+      "shadows": [
+        {
+          "value": "lch(100 0 0 / 0.137) 0px 0px 0px 1px, lch(0 0 0 / 0.3) 0px 0.5px 1px 1px",
+          "count": 8
+        },
+        {
+          "value": "rgba(255, 255, 255, 0.08) 0px 0px 0px 1px inset",
+          "count": 4
+        },
+        {
+          "value": "rgba(0, 0, 0, 0) 0px 8px 2px 0px, rgba(0, 0, 0, 0.01) 0px 5px 2px 0px, rgba(0, 0, 0, 0.04)",
+          "count": 3
+        },
+        {
+          "value": "rgb(8, 9, 10) 0px 0px 0px 1.07879px",
+          "count": 3
+        },
+        {
+          "value": "rgba(255, 255, 255, 0.03) 0px 0px 0px 1px inset, rgba(255, 255, 255, 0.04) 0px 1px 0px 0px",
+          "count": 2
+        },
+        {
+          "value": "rgb(8, 9, 10) 0px 6.47273px 34.5212px 0px",
+          "count": 1
+        },
+        {
+          "value": "lch(100 0 0 / 0.229) 0px 0px 0px 1px",
+          "count": 1
+        },
+        {
+          "value": "rgb(0, 0, 0) 0px -1px 0px 0px",
+          "count": 1
+        }
+      ],
+      "maxWidths": [
+        {
+          "value": "480px",
+          "count": 17
+        },
+        {
+          "value": "100%",
+          "count": 15
+        },
+        {
+          "value": "1400px",
+          "count": 12
+        },
+        {
+          "value": "1250px",
+          "count": 4
+        },
+        {
+          "value": "401.25px",
+          "count": 1
+        }
+      ],
+      "gaps": [
+        {
+          "value": "3.23636px",
+          "count": 24
+        },
+        {
+          "value": "8px",
+          "count": 15
+        },
+        {
+          "value": "6px",
+          "count": 11
+        },
+        {
+          "value": "32px",
+          "count": 9
+        },
+        {
+          "value": "4px",
+          "count": 9
+        },
+        {
+          "value": "12px",
+          "count": 7
+        },
+        {
+          "value": "20px",
+          "count": 4
+        },
+        {
+          "value": "1px",
+          "count": 4
+        },
+        {
+          "value": "2.15758px",
+          "count": 3
+        },
+        {
+          "value": "40px",
+          "count": 3
+        },
+        {
+          "value": "16px",
+          "count": 2
+        },
+        {
+          "value": "4.31515px",
+          "count": 2
+        }
+      ]
+    },
+    "cssVariables": {
+      "root": {
+        "--header-border": "#ffffff14",
+        "--header-bg": "#0b0b0bcc",
+        "--scrollbar-size": "6px",
+        "--scrollbar-gap": "4px",
+        "--header-height": "72px",
+        "--takeover-corner": "0px",
+        "--px": "1px",
+        "--font-size-micro": ".6875rem",
+        "--font-size-microPlus": ".6875rem",
+        "--font-size-mini": ".75rem",
+        "--font-size-miniPlus": ".75rem",
+        "--font-size-small": ".8125rem",
+        "--font-size-smallPlus": ".8125rem"
+      },
+      "body": {}
+    },
+    "cssVariableCount": 812,
+    "sections": [
+      {
+        "top": 518,
+        "height": 380,
+        "heading": null,
+        "text": "",
+        "bg": "rgba(0, 0, 0, 0)",
+        "bgImage": false,
+        "bgVideo": false,
+        "id": null,
+        "cls": ""
+      },
+      {
+        "top": 1179,
+        "height": 2009,
+        "heading": "Build on a shared foundation. Structured context for your software factory.",
+        "text": "Build on a shared foundation. Structured context for your software factory. Intake Plan Build Review Beta Signals. Understand what your customers actually want.",
+        "bg": "rgba(0, 0, 0, 0)",
+        "bgImage": false,
+        "bgVideo": false,
+        "id": null,
+        "cls": "b-30Va_root"
+      },
+      {
+        "top": 3190,
+        "height": 1687,
+        "heading": "The best place to build with AI. Start, steer, and review agent work.",
+        "text": "The best place to build with AI. Start, steer, and review agent work. Beta Workbench. A cloud IDE for all your agents. A single focused interface to start, stee",
+        "bg": "rgba(0, 0, 0, 0)",
+        "bgImage": false,
+        "bgVideo": false,
+        "id": null,
+        "cls": "b-30Va_root"
+      },
+      {
+        "top": 5438,
+        "height": 1687,
+        "heading": "Review more than just code. Understand what’s changed and why.",
+        "text": "Review more than just code. Understand what’s changed and why. Beta Review Agent. Go beyond code. Automatically review changes against the original intent and w",
+        "bg": "rgba(0, 0, 0, 0)",
+        "bgImage": false,
+        "bgVideo": false,
+        "id": null,
+        "cls": "b-30Va_root"
+      },
+      {
+        "top": 7127,
+        "height": 1687,
+        "heading": "Self-driving product operations. Automate recurring workstreams.",
+        "text": "Self-driving product operations. Automate recurring workstreams. Coming soon Autopilot. Ready-made workflows for triage, projects, and code review that keep wor",
+        "bg": "rgba(0, 0, 0, 0)",
+        "bgImage": false,
+        "bgVideo": false,
+        "id": null,
+        "cls": "b-30Va_root"
+      },
+      {
+        "top": 8817,
+        "height": 727,
+        "heading": "A platform you can build on",
+        "text": "A platform you can build on Integrations Connect tools like Slack, GitHub, Figma, and Sentry to bring user feedback, conversations, and technical context into L",
+        "bg": "rgba(0, 0, 0, 0)",
+        "bgImage": false,
+        "bgVideo": false,
+        "id": null,
+        "cls": "b-30Va_root"
+      },
+      {
+        "top": 10186,
+        "height": 168,
+        "heading": "Built for the future. Available today.",
+        "text": "Built for the future. Available today. Get started Talk to sales",
+        "bg": "rgba(0, 0, 0, 0)",
+        "bgImage": false,
+        "bgVideo": false,
+        "id": null,
+        "cls": "dYXc1G_homepagePrefooter"
+      }
+    ],
+    "videos": [],
+    "images": {
+      "total": 34,
+      "missingAlt": 0,
+      "emptyAlt": 24,
+      "decorativeSvg": 336
+    },
+    "a11y": {
+      "skipLink": true,
+      "htmlLang": "en",
+      "h1Count": 1,
+      "headingsOrder": [
+        "H1",
+        "H3",
+        "H4",
+        "H2",
+        "H3",
+        "H3",
+        "H3",
+        "H3",
+        "H2",
+        "H2",
+        "H2",
+        "H2",
+        "H4",
+        "H4",
+        "H4",
+        "H2",
+        "H3",
+        "H3",
+        "H3",
+        "H3",
+        "H3",
+        "H3"
+      ],
+      "unnamedLinks": 2,
+      "unnamedButtons": 1,
+      "inputsWithoutLabel": 0,
+      "ariaHiddenFocusable": 0,
+      "focusableCount": 88
+    },
+    "contentOutline": [
+      {
+        "tag": "H1",
+        "text": "Where your teams plan, build, and review software"
+      },
+      {
+        "tag": "H3",
+        "text": "Trip summary"
+      },
+      {
+        "tag": "H2",
+        "text": "Build on a shared foundation. Structured context for your software factory."
+      },
+      {
+        "tag": "H3",
+        "text": "Intake"
+      },
+      {
+        "tag": "H3",
+        "text": "Plan"
+      },
+      {
+        "tag": "H3",
+        "text": "Build"
+      },
+      {
+        "tag": "H3",
+        "text": "Review"
+      },
+      {
+        "tag": "H2",
+        "text": "The best place to build with AI. Start, steer, and review agent work."
+      },
+      {
+        "tag": "H2",
+        "text": "Review more than just code. Understand what’s changed and why."
+      },
+      {
+        "tag": "H2",
+        "text": "Self-driving product operations. Automate recurring workstreams."
+      },
+      {
+        "tag": "H2",
+        "text": "A platform you can build on"
+      },
+      {
+        "tag": "H2",
+        "text": "Built for the future. Available today."
+      },
+      {
+        "tag": "H3",
+        "text": "Core product"
+      },
+      {
+        "tag": "H3",
+        "text": "Features"
+      },
+      {
+        "tag": "H3",
+        "text": "Company"
+      },
+      {
+        "tag": "H3",
+        "text": "Resources"
+      },
+      {
+        "tag": "H3",
+        "text": "Connect"
+      },
+      {
+        "tag": "H3",
+        "text": "Legal"
+      }
+    ]
+  }
+}

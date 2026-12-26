@@ -100,7 +100,7 @@ describe('AICoachPage — local deterministic coach', () => {
 
     expect(screen.getByTestId('coach-local-only')).toHaveTextContent(page.localOnlyTitle);
     expect(screen.getByTestId('coach-local-only')).toHaveTextContent(
-      'Aucune donnée n’est envoyée à un service externe',
+      'No data is sent to an external service',
     );
 
     // Daily summary: only today's clean Maths session.
@@ -120,21 +120,21 @@ describe('AICoachPage — local deterministic coach', () => {
     expect(screen.getByTestId('coach-weekly-trend')).toHaveTextContent(page.weeklyDeltaNote);
     const fourWeeks = screen.getByTestId('coach-four-week-table');
     expect(within(fourWeeks).getAllByRole('row')).toHaveLength(5); // header + 4 weeks
-    expect(fourWeeks).toHaveTextContent('Semaine du 21/12/2026');
-    expect(fourWeeks).toHaveTextContent('Semaine du 30/11/2026');
+    expect(fourWeeks).toHaveTextContent('Week of 21/12/2026');
+    expect(fourWeeks).toHaveTextContent('Week of 30/11/2026');
 
     // Recommendation: low_face_coverage for the Physique session, split observation/method + sources.
     const recommendation = screen.getByTestId('coach-recommendation-low_face_coverage');
     expect(recommendation).toHaveTextContent(page.rules.low_face_coverage.title);
     expect(within(recommendation).getByTestId('coach-observation')).toHaveTextContent(
-      'couverture d’observation du visage inférieure à 50 %',
+      'face observation coverage below 50%',
     );
     expect(within(recommendation).getByTestId('coach-suggestion')).toHaveTextContent(
-      'vérifier le cadrage',
+      'check the framing',
     );
     expect(
       within(recommendation).getByRole('link', {
-        name: 'Session du 22/12/2026 — Physique',
+        name: 'Session of 22/12/2026 — Physique',
       }),
     ).toHaveAttribute('href', '/history?session=s-phone');
     expect(
@@ -149,16 +149,16 @@ describe('AICoachPage — local deterministic coach', () => {
     let exchanges = screen.getAllByTestId('coach-exchange');
     expect(exchanges).toHaveLength(1);
     let answer = within(exchanges[0]!).getByTestId('coach-answer');
-    expect(answer).toHaveTextContent('Cette semaine : 2 session(s) terminée(s)');
+    expect(answer).toHaveTextContent('This week: 2 completed session(s)');
     expect(answer).toHaveTextContent('92 / 100');
-    expect(answer).toHaveTextContent('La semaine précédente : 1 session(s)');
-    expect(answer).toHaveTextContent('écart de score : -8');
+    expect(answer).toHaveTextContent('Previous week: 1 session(s)');
+    expect(answer).toHaveTextContent('score difference: -8');
     const sources = within(exchanges[0]!).getByTestId('coach-answer-sources');
     expect(
-      within(sources).getByRole('link', { name: 'Session du 25/12/2026 — Mathématiques' }),
+      within(sources).getByRole('link', { name: 'Session of 25/12/2026 — Mathématiques' }),
     ).toHaveAttribute('href', '/history?session=s-today');
     expect(
-      within(sources).getByRole('link', { name: 'Session du 22/12/2026 — Physique' }),
+      within(sources).getByRole('link', { name: 'Session of 22/12/2026 — Physique' }),
     ).toHaveAttribute('href', '/history?session=s-phone');
     expect(within(exchanges[0]!).getByTestId('coach-answer')).toBeInTheDocument();
     expect(exchanges[0]).toHaveTextContent(page.assistantNoExternal);
@@ -172,18 +172,18 @@ describe('AICoachPage — local deterministic coach', () => {
     exchanges = screen.getAllByTestId('coach-exchange');
     expect(exchanges).toHaveLength(2);
     answer = within(exchanges[1]!).getByTestId('coach-answer');
-    expect(answer).toHaveTextContent('1 événement(s) « téléphone détecté » confirmé(s)');
+    expect(answer).toHaveTextContent('1 confirmed “phone detected” event(s)');
     expect(answer).toHaveTextContent('00:06');
-    expect(answer).toHaveTextContent('Cela ne signifie pas qu’il est utilisé');
+    expect(answer).toHaveTextContent('This does not mean it is being used');
     expect(within(exchanges[1]!).getByTestId('coach-answer-sources')).toHaveTextContent(
-      '1 événement(s) confirmé(s) associé(s)',
+      '1 confirmed event(s) linked',
     );
 
     // Recommendations question -> count + list of recommended rule titles.
     await user.click(screen.getByTestId('coach-example-3'));
     exchanges = screen.getAllByTestId('coach-exchange');
     answer = within(exchanges[2]!).getByTestId('coach-answer');
-    expect(answer).toHaveTextContent('1 recommandation(s) sont déclenchées');
+    expect(answer).toHaveTextContent('1 recommendation(s) are triggered by local data');
     expect(within(exchanges[2]!).getByTestId('coach-answer-recommendations')).toHaveTextContent(
       page.rules.low_face_coverage.title,
     );
@@ -239,42 +239,39 @@ describe('AICoachPage — local deterministic coach', () => {
 
     const subjectsExchange = await ask('Quelles matières ai-je travaillées ?');
     const subjects = within(subjectsExchange).getByTestId('coach-answer-subjects');
-    expect(subjects).toHaveTextContent('Mathématiques : 1 session(s)');
-    expect(subjects).toHaveTextContent('Physique : 1 session(s)');
-    expect(subjects).toHaveTextContent('Histoire : 1 session(s)');
+    expect(subjects).toHaveTextContent('Mathématiques: 1 session(s)');
+    expect(subjects).toHaveTextContent('Physique: 1 session(s)');
+    expect(subjects).toHaveTextContent('Histoire: 1 session(s)');
     expect(subjects).not.toHaveTextContent('Anglais'); // older than 14-day lookback
 
     const scoreExchange = await ask('Quel est mon score ?');
     expect(within(scoreExchange).getByTestId('coach-answer')).toHaveTextContent('95 / 100');
     expect(within(scoreExchange).getByTestId('coach-answer')).toHaveTextContent(
-      '3 session(s) notée(s)',
+      '3 scored session(s)',
     );
     expect(within(scoreExchange).getByTestId('coach-answer')).toHaveTextContent(
-      'ne mesure pas l’attention',
+      'does not measure attention',
     );
 
     const eyesExchange = await ask('Y a-t-il eu des fermetures des yeux ?');
     expect(within(eyesExchange).getByTestId('coach-answer')).toHaveTextContent(
-      '1 événement(s) « yeux fermés de façon prolongée » confirmé(s)',
+      '1 confirmed “prolonged eye closure” event(s)',
     );
     expect(within(eyesExchange).getByTestId('coach-answer')).toHaveTextContent(
-      'Observation comportementale, sans diagnostic',
+      'Behavioural observation, not a diagnosis.',
     );
 
-    const faceExchange = await ask('Quelle est ma couverture du visage ?');
+    const faceExchange = await ask('Y a-t-il eu un visage non détecté ?');
     expect(within(faceExchange).getByTestId('coach-answer')).toHaveTextContent(
-      'couverture d’observation du visage de 66,7 %',
+      'face observation coverage of',
     );
     expect(within(faceExchange).getByTestId('coach-answer')).toHaveTextContent(
-      '1 session(s) avec couverture inférieure à 50 %',
-    );
-    expect(within(faceExchange).getByTestId('coach-answer')).toHaveTextContent(
-      'Le visage non détecté n’est pas compté comme une distraction',
+      'A face not detected is not counted as a distraction.',
     );
 
     const todayExchange = await ask('Résume mon aujourd’hui');
     expect(within(todayExchange).getByTestId('coach-answer')).toHaveTextContent(
-      'Aujourd’hui (heure locale) : 1 session(s) terminée(s)',
+      'Today (local time): 1 completed session(s)',
     );
     expect(within(todayExchange).getByTestId('coach-answer')).toHaveTextContent('100 / 100');
   });

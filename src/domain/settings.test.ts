@@ -325,7 +325,7 @@ describe('AppSettings and session config snapshot', () => {
     const snapshot = createSessionConfigSnapshot(settings);
     expect(snapshot).toMatchObject({
       configVersion: 'config-v1',
-      appVersion: '1.0.0',
+      appVersion: '2.0.0',
       preferredCameraDeviceId: 'cam-1',
       sampleMaxDimension: 640,
     });

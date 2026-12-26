@@ -61,7 +61,7 @@ describe('DashboardPage — real local data', () => {
       { now: () => NOW },
     );
 
-    renderWithRouter(<AppRoutes />, ['/'], { repository, now: () => NOW });
+    renderWithRouter(<AppRoutes />, ['/dashboard'], { repository, now: () => NOW });
 
     expect(await screen.findByTestId('dashboard-period-score')).toHaveTextContent('97');
     expect(screen.queryByTestId('demo-banner')).not.toBeInTheDocument();
@@ -113,7 +113,7 @@ describe('DashboardPage — real local data', () => {
       now: () => NOW,
     });
 
-    renderWithRouter(<AppRoutes />, ['/'], { repository, now: () => NOW });
+    renderWithRouter(<AppRoutes />, ['/dashboard'], { repository, now: () => NOW });
 
     const notice = await screen.findByTestId('recovered-sessions-notice');
     expect(notice).toHaveTextContent(copy.storage.recoveredNoticeTitle);
@@ -156,7 +156,7 @@ describe('DashboardPage — real local data', () => {
       pruneSessionsBefore: (cutoff) => base.pruneSessionsBefore(cutoff),
     };
 
-    renderWithRouter(<AppRoutes />, ['/'], { repository, now: () => NOW });
+    renderWithRouter(<AppRoutes />, ['/dashboard'], { repository, now: () => NOW });
     const errorAlert = await screen.findByTestId('dashboard-error');
     expect(errorAlert).toHaveTextContent(copy.storage.loadError);
     expect(errorAlert).toHaveTextContent(copy.storageErrors.STORAGE_READ_FAILED);

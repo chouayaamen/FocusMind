@@ -260,7 +260,7 @@ describe('SettingsPage — persisted rules and local data controls', () => {
     expect(headToggle.closest('label')).toHaveTextContent(text.headOrientationNote);
   });
 
-  it('shows scoped demo previews for the remaining camera/appearance cards and real data controls', async () => {
+  it('shows the redesigned account, appearance, camera/privacy sections and real data controls', async () => {
     await renderSettings();
     expect(screen.getByLabelText(copy.pages.settings.cameraSelectLabel)).toBeDisabled();
     await waitFor(() => {
@@ -268,7 +268,12 @@ describe('SettingsPage — persisted rules and local data controls', () => {
     });
     expect(screen.getByLabelText(copy.pages.settings.retentionLabel)).toBeEnabled();
     expect(screen.getByRole('button', { name: copy.pages.settings.deleteAllLabel })).toBeEnabled();
-    expect(screen.getAllByText(copy.demo.badge).length).toBeGreaterThanOrEqual(2);
+    expect(screen.getByRole('heading', { name: 'Account & profile' })).toBeInTheDocument();
+    expect(screen.getByRole('heading', { name: 'Appearance' })).toBeInTheDocument();
+    expect(screen.getByRole('radiogroup', { name: 'Theme' })).toBeInTheDocument();
+    expect(screen.getByRole('heading', { name: 'Camera & privacy' })).toBeInTheDocument();
+    expect(screen.getByRole('heading', { name: 'Security' })).toBeInTheDocument();
+    expect(screen.queryByText(copy.demo.badge)).not.toBeInTheDocument();
   });
 
   it('persists rules and retention in IndexedDB through the default persistent store', async () => {

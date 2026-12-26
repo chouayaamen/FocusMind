@@ -1,0 +1,523 @@
+- main:
+  - banner:
+    - link "Opal home":
+      - /url: /
+    - navigation:
+      - link "Our Story":
+        - /url: /about
+      - link "Use Cases":
+        - /url: /use-cases
+      - link "Pricing":
+        - /url: /pricing
+      - link "For Schools":
+        - /url: /for-schools
+      - link "Support":
+        - /url: /help
+      - link "Try for free":
+        - /url: https://opalapp.com/pricing
+  - heading "Attention on autopilot." [level=1]
+  - paragraph: Opal protects your focus automatically, so you can make technology work for you, not against you.
+  - link "Download on the App Store":
+    - /url: https://apps.apple.com/us/app/opal-screen-time-control/id1497465230
+  - link "Get it on Google Play":
+    - /url: https://play.google.com/store/apps/details?id=com.withopal.opal
+  - link "Download for Mac":
+    - /url: https://opalapp.com/mac/download
+  - text: "4.8"
+  - img
+  - img
+  - img
+  - img
+  - img
+  - text: 200k+ ratings
+  - paragraph: Watch our new launch video
+  - iframe
+  - heading "5 to 6 hours. That’s the average time you’ll spend on your phone today — often without realizing. It’s time to fight back." [level=3]
+  - text: Opal Score ®
+  - heading "Your day in one score" [level=4]
+  - paragraph: Opal Score combines signals from your sleep, focus, and rest into a single measure of how technology aligns with your wellbeing.
+  - text: Focus Rules ®
+  - heading "Set your Rules" [level=4]
+  - paragraph: Take control of your day by blocking the apps of your choice, whether it's on your phone or desktop.
+  - text: Focus Timer ®
+  - heading "Tap into focus" [level=4]
+  - paragraph: Choose what you want to focus on, set the length, and lock in until the timer runs out.
+  - text: Focus Gems ®
+  - heading "Unlock precious Milestones" [level=3]
+  - paragraph: Discover beautiful rewards that celebrate every moment of focus
+  - list:
+    - listitem: Original Gem
+    - listitem: Motivated Gem
+    - listitem: Determined Gem
+    - listitem: Dutiful Gem
+    - listitem: Driven Gem
+    - listitem: Skilled Gem
+    - listitem: Unwavering Gem
+    - listitem: Committed Gem
+    - listitem: Devoted Gem
+    - listitem: Soulful Gem
+    - listitem: Diligent Gem
+    - listitem: Balanced Gem
+    - listitem: Loyal Gem
+    - listitem: First Gem
+    - listitem: Popular Gem
+  - list:
+    - listitem: Balanced Gem
+    - listitem: Committed Gem
+    - listitem: Determined Gem
+    - listitem: Devoted Gem
+    - listitem: Diligent Gem
+    - listitem: Driven Gem
+    - listitem: Dutiful Gem
+    - listitem: First Gem
+    - listitem: Loyal Gem
+    - listitem: Motivated Gem
+    - listitem: Original Gem
+    - listitem: Popular Gem
+    - listitem: Skilled Gem
+    - listitem: Soulful Gem
+    - listitem: Unwavering Gem
+  - list:
+    - listitem: Earth Gem
+    - listitem: Easter Gem
+    - listitem: Holi Gem
+    - listitem: Love Gem
+    - listitem: Passover Gem
+    - listitem: Ramadan Gem
+    - listitem: Spring Gem
+    - listitem: Summer Gem
+  - list:
+    - listitem: Easter Gem
+    - listitem: Summer Gem
+    - listitem: Ramadan Gem
+    - listitem: Spring Gem
+    - listitem: Winter Gem
+    - listitem: Passover Gem
+    - listitem: Love Gem
+    - listitem: Earth Gem
+  - heading "Available on iPhone, Mac and Android" [level=3]
+  - paragraph: Better than screen time settings, Opal helps you focus on what matters so you can make the most out of every day.
+  - link "Download on the App Store":
+    - /url: https://apps.apple.com/us/app/opal-screen-time-control/id1497465230
+    - img "Download on the App Store"
+  - link "Get it on Google Play":
+    - /url: https://play.google.com/store/apps/details?id=com.withopal.opal
+    - img "Get it on Google Play"
+  - link "Download for Mac":
+    - /url: https://opalapp.com/mac/download
+    - img "Download for Mac"
+  - heading "Average time saved thanks to Opal" [level=3]
+  - text: 1h 23m
+  - heading "saved daily" [level=4]
+  - text: 1 month
+  - heading "saved each year" [level=4]
+  - text: 6 years
+  - heading "of life reclaimed" [level=4]
+  - text: "*Calculated on the basis of daily Screen Time before and after Opal for over N=300,000 => 94% Less distracted"
+  - paragraph: Stay focused and minimize disruptions with proven, effective results.
+  - text: 93% More productive
+  - paragraph: Achieve significantly more each day with enhanced efficiency.
+  - text: 90% Improved mental health
+  - paragraph: Experience a substantial boost in mental well-being and overall life balance.
+  - strong: Hard Mode
+  - text: No way out. You can't turn Opal off. Unlimited Rules Advanced Timers & Soundscapes Allow Only Opal Score with History
+  - heading "“This app has changed my life”" [level=3]
+  - paragraph: Hear how Opal transforms lives, directly from those who've made the journey
+  - list:
+    - listitem:
+      - link "Vivian Phung 🇺🇸 New York, USA iOS Engineer at Instagram":
+        - /url: https://twitter.com/vivianphung/status/1354193262689579014?ref_src=twsrc%5Etfw%7Ctwcamp%5Eembeddedtimeline%7Ctwterm%5Ecollection%3A1322428140166160385%7Ctwgr%5EeyJ0ZndfZXhwZXJpbWVudHNfY29va2llX2V4cGlyYXRpb24iOnsiYnVja2V0IjoxMjA5NjAwLCJ2ZXJzaW9uIjpudWxsfSwidGZ3X2hvcml6b25fdHdlZXRfZW1iZWRfOTU1NSI6eyJidWNrZXQiOiJodGUiLCJ2ZXJzaW9uIjpudWxsfSwidGZ3X3NwYWNlX2NhcmQiOnsiYnVja2V0Ijoib2ZmIiwidmVyc2lvbiI6bnVsbH19%7Ctwcon%5Etimelinechrome&ref_url=https%3A%2F%2Fwww.opal.so%2Flove
+        - text: Vivian Phung 🇺🇸
+        - paragraph: New York, USA
+        - paragraph: iOS Engineer at Instagram
+    - listitem:
+      - link "Kevin Parry 🇨🇦 Toronto, Canada Stop-Motion Animator + Video Wizard":
+        - /url: https://twitter.com/kevinbparry/status/1367819256314880002?ref_src=twsrc%5Etfw%7Ctwcamp%5Eembeddedtimeline%7Ctwterm%5Ecollection%3A1322428140166160385%7Ctwgr%5EeyJ0ZndfZXhwZXJpbWVudHNfY29va2llX2V4cGlyYXRpb24iOnsiYnVja2V0IjoxMjA5NjAwLCJ2ZXJzaW9uIjpudWxsfSwidGZ3X2hvcml6b25fdHdlZXRfZW1iZWRfOTU1NSI6eyJidWNrZXQiOiJodGUiLCJ2ZXJzaW9uIjpudWxsfSwidGZ3X3NwYWNlX2NhcmQiOnsiYnVja2V0Ijoib2ZmIiwidmVyc2lvbiI6bnVsbH19%7Ctwcon%5Etimelinechrome&ref_url=https%3A%2F%2Fwww.opal.so%2Flove
+        - text: Kevin Parry 🇨🇦
+        - paragraph: Toronto, Canada
+        - paragraph: Stop-Motion Animator + Video Wizard
+    - listitem:
+      - link "Hugo 🇫🇷 Paris, France Journalist":
+        - /url: "#"
+        - text: Hugo 🇫🇷
+        - paragraph: Paris, France
+        - paragraph: Journalist
+    - listitem:
+      - link "Ella Emhoff 🇺🇸 Brooklyn, NY Artist and Fashion Designer":
+        - /url: https://www.instagram.com/p/DBq9eBJPHCc/?img_index=1
+        - text: Ella Emhoff 🇺🇸
+        - paragraph: Brooklyn, NY
+        - paragraph: Artist and Fashion Designer
+    - listitem:
+      - link "Katie Chiou 🇺🇸 New York, USA Platform at FirstMark Capital":
+        - /url: https://twitter.com/katiewav/status/1324770248449470464?ref_src=twsrc%5Etfw%7Ctwcamp%5Eembeddedtimeline%7Ctwterm%5Ecollection%3A1322428140166160385%7Ctwgr%5EeyJ0ZndfZXhwZXJpbWVudHNfY29va2llX2V4cGlyYXRpb24iOnsiYnVja2V0IjoxMjA5NjAwLCJ2ZXJzaW9uIjpudWxsfSwidGZ3X2hvcml6b25fdHdlZXRfZW1iZWRfOTU1NSI6eyJidWNrZXQiOiJodGUiLCJ2ZXJzaW9uIjpudWxsfSwidGZ3X3NwYWNlX2NhcmQiOnsiYnVja2V0Ijoib2ZmIiwidmVyc2lvbiI6bnVsbH19%7Ctwcon%5Etimelinechrome&ref_url=https%3A%2F%2Fwww.opal.so%2Flove
+        - text: Katie Chiou 🇺🇸
+        - paragraph: New York, USA
+        - paragraph: Platform at FirstMark Capital
+    - listitem:
+      - link "Meher Goel 🇺🇸 New York, USA Senior Product Designer Etsy":
+        - /url: https://twitter.com/mehermakes/status/1328059212610605056?ref_src=twsrc%5Etfw%7Ctwcamp%5Eembeddedtimeline%7Ctwterm%5Ecollection%3A1322428140166160385%7Ctwgr%5EeyJ0ZndfZXhwZXJpbWVudHNfY29va2llX2V4cGlyYXRpb24iOnsiYnVja2V0IjoxMjA5NjAwLCJ2ZXJzaW9uIjpudWxsfSwidGZ3X2hvcml6b25fdHdlZXRfZW1iZWRfOTU1NSI6eyJidWNrZXQiOiJodGUiLCJ2ZXJzaW9uIjpudWxsfSwidGZ3X3NwYWNlX2NhcmQiOnsiYnVja2V0Ijoib2ZmIiwidmVyc2lvbiI6bnVsbH19%7Ctwcon%5Etimelinechrome&ref_url=https%3A%2F%2Fwww.opal.so%2Flove
+        - text: Meher Goel 🇺🇸
+        - paragraph: New York, USA
+        - paragraph: Senior Product Designer Etsy
+    - listitem:
+      - link "Cathy Dinas 🇺🇸 Los Angeles, USA Director of Operations at Backstage Capital":
+        - /url: https://twitter.com/cathydinas/status/1320590620210032640?ref_src=twsrc%5Etfw%7Ctwcamp%5Eembeddedtimeline%7Ctwterm%5Ecollection%3A1322428140166160385%7Ctwgr%5EeyJ0ZndfZXhwZXJpbWVudHNfY29va2llX2V4cGlyYXRpb24iOnsiYnVja2V0IjoxMjA5NjAwLCJ2ZXJzaW9uIjpudWxsfSwidGZ3X2hvcml6b25fdHdlZXRfZW1iZWRfOTU1NSI6eyJidWNrZXQiOiJodGUiLCJ2ZXJzaW9uIjpudWxsfSwidGZ3X3NwYWNlX2NhcmQiOnsiYnVja2V0Ijoib2ZmIiwidmVyc2lvbiI6bnVsbH19&ref_url=https%3A%2F%2Fwww.opal.so%2Flove
+        - text: Cathy Dinas 🇺🇸
+        - paragraph: Los Angeles, USA
+        - paragraph: Director of Operations at Backstage Capital
+    - listitem:
+      - link "Lars 🇺🇸 New York, USA Activist":
+        - /url: "#"
+        - text: Lars 🇺🇸
+        - paragraph: New York, USA
+        - paragraph: Activist
+    - listitem:
+      - link "David Shanhun 🇳🇿 New Zealand Musician":
+        - /url: "#"
+        - text: David Shanhun 🇳🇿
+        - paragraph: New Zealand
+        - paragraph: Musician
+    - listitem:
+      - link "Nicole Vignola 🇺🇸 USA Neuroscientist":
+        - /url: "#"
+        - text: Nicole Vignola 🇺🇸
+        - paragraph: USA
+        - paragraph: Neuroscientist
+  - list:
+    - listitem:
+      - link "Vivian Phung 🇺🇸 New York, USA iOS Engineer at Instagram":
+        - /url: https://twitter.com/vivianphung/status/1354193262689579014?ref_src=twsrc%5Etfw%7Ctwcamp%5Eembeddedtimeline%7Ctwterm%5Ecollection%3A1322428140166160385%7Ctwgr%5EeyJ0ZndfZXhwZXJpbWVudHNfY29va2llX2V4cGlyYXRpb24iOnsiYnVja2V0IjoxMjA5NjAwLCJ2ZXJzaW9uIjpudWxsfSwidGZ3X2hvcml6b25fdHdlZXRfZW1iZWRfOTU1NSI6eyJidWNrZXQiOiJodGUiLCJ2ZXJzaW9uIjpudWxsfSwidGZ3X3NwYWNlX2NhcmQiOnsiYnVja2V0Ijoib2ZmIiwidmVyc2lvbiI6bnVsbH19%7Ctwcon%5Etimelinechrome&ref_url=https%3A%2F%2Fwww.opal.so%2Flove
+        - text: Vivian Phung 🇺🇸
+        - paragraph: New York, USA
+        - paragraph: iOS Engineer at Instagram
+    - listitem:
+      - link "Kevin Parry 🇨🇦 Toronto, Canada Stop-Motion Animator + Video Wizard":
+        - /url: https://twitter.com/kevinbparry/status/1367819256314880002?ref_src=twsrc%5Etfw%7Ctwcamp%5Eembeddedtimeline%7Ctwterm%5Ecollection%3A1322428140166160385%7Ctwgr%5EeyJ0ZndfZXhwZXJpbWVudHNfY29va2llX2V4cGlyYXRpb24iOnsiYnVja2V0IjoxMjA5NjAwLCJ2ZXJzaW9uIjpudWxsfSwidGZ3X2hvcml6b25fdHdlZXRfZW1iZWRfOTU1NSI6eyJidWNrZXQiOiJodGUiLCJ2ZXJzaW9uIjpudWxsfSwidGZ3X3NwYWNlX2NhcmQiOnsiYnVja2V0Ijoib2ZmIiwidmVyc2lvbiI6bnVsbH19%7Ctwcon%5Etimelinechrome&ref_url=https%3A%2F%2Fwww.opal.so%2Flove
+        - text: Kevin Parry 🇨🇦
+        - paragraph: Toronto, Canada
+        - paragraph: Stop-Motion Animator + Video Wizard
+    - listitem:
+      - link "Hugo 🇫🇷 Paris, France Journalist":
+        - /url: "#"
+        - text: Hugo 🇫🇷
+        - paragraph: Paris, France
+        - paragraph: Journalist
+    - listitem:
+      - link "Ella Emhoff 🇺🇸 Brooklyn, NY Artist and Fashion Designer":
+        - /url: https://www.instagram.com/p/DBq9eBJPHCc/?img_index=1
+        - text: Ella Emhoff 🇺🇸
+        - paragraph: Brooklyn, NY
+        - paragraph: Artist and Fashion Designer
+    - listitem:
+      - link "Katie Chiou 🇺🇸 New York, USA Platform at FirstMark Capital":
+        - /url: https://twitter.com/katiewav/status/1324770248449470464?ref_src=twsrc%5Etfw%7Ctwcamp%5Eembeddedtimeline%7Ctwterm%5Ecollection%3A1322428140166160385%7Ctwgr%5EeyJ0ZndfZXhwZXJpbWVudHNfY29va2llX2V4cGlyYXRpb24iOnsiYnVja2V0IjoxMjA5NjAwLCJ2ZXJzaW9uIjpudWxsfSwidGZ3X2hvcml6b25fdHdlZXRfZW1iZWRfOTU1NSI6eyJidWNrZXQiOiJodGUiLCJ2ZXJzaW9uIjpudWxsfSwidGZ3X3NwYWNlX2NhcmQiOnsiYnVja2V0Ijoib2ZmIiwidmVyc2lvbiI6bnVsbH19%7Ctwcon%5Etimelinechrome&ref_url=https%3A%2F%2Fwww.opal.so%2Flove
+        - text: Katie Chiou 🇺🇸
+        - paragraph: New York, USA
+        - paragraph: Platform at FirstMark Capital
+    - listitem:
+      - link "Meher Goel 🇺🇸 New York, USA Senior Product Designer Etsy":
+        - /url: https://twitter.com/mehermakes/status/1328059212610605056?ref_src=twsrc%5Etfw%7Ctwcamp%5Eembeddedtimeline%7Ctwterm%5Ecollection%3A1322428140166160385%7Ctwgr%5EeyJ0ZndfZXhwZXJpbWVudHNfY29va2llX2V4cGlyYXRpb24iOnsiYnVja2V0IjoxMjA5NjAwLCJ2ZXJzaW9uIjpudWxsfSwidGZ3X2hvcml6b25fdHdlZXRfZW1iZWRfOTU1NSI6eyJidWNrZXQiOiJodGUiLCJ2ZXJzaW9uIjpudWxsfSwidGZ3X3NwYWNlX2NhcmQiOnsiYnVja2V0Ijoib2ZmIiwidmVyc2lvbiI6bnVsbH19%7Ctwcon%5Etimelinechrome&ref_url=https%3A%2F%2Fwww.opal.so%2Flove
+        - text: Meher Goel 🇺🇸
+        - paragraph: New York, USA
+        - paragraph: Senior Product Designer Etsy
+    - listitem:
+      - link "Cathy Dinas 🇺🇸 Los Angeles, USA Director of Operations at Backstage Capital":
+        - /url: https://twitter.com/cathydinas/status/1320590620210032640?ref_src=twsrc%5Etfw%7Ctwcamp%5Eembeddedtimeline%7Ctwterm%5Ecollection%3A1322428140166160385%7Ctwgr%5EeyJ0ZndfZXhwZXJpbWVudHNfY29va2llX2V4cGlyYXRpb24iOnsiYnVja2V0IjoxMjA5NjAwLCJ2ZXJzaW9uIjpudWxsfSwidGZ3X2hvcml6b25fdHdlZXRfZW1iZWRfOTU1NSI6eyJidWNrZXQiOiJodGUiLCJ2ZXJzaW9uIjpudWxsfSwidGZ3X3NwYWNlX2NhcmQiOnsiYnVja2V0Ijoib2ZmIiwidmVyc2lvbiI6bnVsbH19&ref_url=https%3A%2F%2Fwww.opal.so%2Flove
+        - text: Cathy Dinas 🇺🇸
+        - paragraph: Los Angeles, USA
+        - paragraph: Director of Operations at Backstage Capital
+    - listitem:
+      - link "Lars 🇺🇸 New York, USA Activist":
+        - /url: "#"
+        - text: Lars 🇺🇸
+        - paragraph: New York, USA
+        - paragraph: Activist
+    - listitem:
+      - link "David Shanhun 🇳🇿 New Zealand Musician":
+        - /url: "#"
+        - text: David Shanhun 🇳🇿
+        - paragraph: New Zealand
+        - paragraph: Musician
+    - listitem:
+      - link "Nicole Vignola 🇺🇸 USA Neuroscientist":
+        - /url: "#"
+        - text: Nicole Vignola 🇺🇸
+        - paragraph: USA
+        - paragraph: Neuroscientist
+  - list:
+    - listitem:
+      - link "Dr Chris Lee 🇺🇸 USA Digital Creator":
+        - /url: "#"
+        - text: Dr Chris Lee 🇺🇸
+        - paragraph: USA
+        - paragraph: Digital Creator
+    - listitem:
+      - link "Mollie Eastman 🇺🇸 USA Entrepreneur":
+        - /url: "#"
+        - text: Mollie Eastman 🇺🇸
+        - paragraph: USA
+        - paragraph: Entrepreneur
+    - listitem:
+      - link "Steve Schlafman 🇺🇸 New York, USA Professional Coach. Founder of HighOutput":
+        - /url: "#"
+        - text: Steve Schlafman 🇺🇸
+        - paragraph: New York, USA
+        - paragraph: Professional Coach. Founder of HighOutput
+    - listitem:
+      - link "Simone 🇺🇸 Los Angeles, CA Pro Soccer Player":
+        - /url: "#"
+        - text: Simone 🇺🇸
+        - paragraph: Los Angeles, CA
+        - paragraph: Pro Soccer Player
+    - listitem:
+      - link "Job van der Voort 🇳🇱 Amsterdam, NL Co-founder and CEO of Remote":
+        - /url: https://twitter.com/Jobvo/status/1374722678813306881?ref_src=twsrc%5Etfw%7Ctwcamp%5Eembeddedtimeline%7Ctwterm%5Ecollection%3A1322428140166160385%7Ctwgr%5EeyJ0ZndfZXhwZXJpbWVudHNfY29va2llX2V4cGlyYXRpb24iOnsiYnVja2V0IjoxMjA5NjAwLCJ2ZXJzaW9uIjpudWxsfSwidGZ3X2hvcml6b25fdHdlZXRfZW1iZWRfOTU1NSI6eyJidWNrZXQiOiJodGUiLCJ2ZXJzaW9uIjpudWxsfSwidGZ3X3NwYWNlX2NhcmQiOnsiYnVja2V0Ijoib2ZmIiwidmVyc2lvbiI6bnVsbH19%7Ctwcon%5Etimelinechrome&ref_url=https%3A%2F%2Fwww.opal.so%2Flove
+        - text: Job van der Voort 🇳🇱
+        - paragraph: Amsterdam, NL
+        - paragraph: Co-founder and CEO of Remote
+    - listitem:
+      - link "Frank Bach 🇺🇸 Los Angeles, CA Lead Designer":
+        - /url: https://twitter.com/francois_bach/status/1354190270917558272?ref_src=twsrc%5Etfw%7Ctwcamp%5Eembeddedtimeline%7Ctwterm%5Ecollection%3A1322428140166160385%7Ctwgr%5EeyJ0ZndfZXhwZXJpbWVudHNfY29va2llX2V4cGlyYXRpb24iOnsiYnVja2V0IjoxMjA5NjAwLCJ2ZXJzaW9uIjpudWxsfSwidGZ3X2hvcml6b25fdHdlZXRfZW1iZWRfOTU1NSI6eyJidWNrZXQiOiJodGUiLCJ2ZXJzaW9uIjpudWxsfSwidGZ3X3NwYWNlX2NhcmQiOnsiYnVja2V0Ijoib2ZmIiwidmVyc2lvbiI6bnVsbH19%7Ctwcon%5Etimelinechrome&ref_url=https%3A%2F%2Fwww.opal.so%2Flove
+        - text: Frank Bach 🇺🇸
+        - paragraph: Los Angeles, CA
+        - paragraph: Lead Designer
+    - listitem:
+      - link "Lily Nguyen 🇺🇸 San Francisco, USA Computational Designer, Zora":
+        - /url: https://twitter.com/lily___digital/status/1360497677713088517?ref_src=twsrc%5Etfw%7Ctwcamp%5Eembeddedtimeline%7Ctwterm%5Ecollection%3A1322428140166160385%7Ctwgr%5EeyJ0ZndfZXhwZXJpbWVudHNfY29va2llX2V4cGlyYXRpb24iOnsiYnVja2V0IjoxMjA5NjAwLCJ2ZXJzaW9uIjpudWxsfSwidGZ3X2hvcml6b25fdHdlZXRfZW1iZWRfOTU1NSI6eyJidWNrZXQiOiJodGUiLCJ2ZXJzaW9uIjpudWxsfSwidGZ3X3NwYWNlX2NhcmQiOnsiYnVja2V0Ijoib2ZmIiwidmVyc2lvbiI6bnVsbH19%7Ctwcon%5Etimelinechrome&ref_url=https%3A%2F%2Fwww.opal.so%2Flove
+        - text: Lily Nguyen 🇺🇸
+        - paragraph: San Francisco, USA
+        - paragraph: Computational Designer, Zora
+    - listitem:
+      - link "Stewart Scott-Curran 🇺🇸 San Francisco, USA Senior Director of Brand at Loom":
+        - /url: https://twitter.com/stewartsc/status/1354091677485387776?ref_src=twsrc%5Etfw%7Ctwcamp%5Eembeddedtimeline%7Ctwterm%5Ecollection%3A1322428140166160385%7Ctwgr%5EeyJ0ZndfZXhwZXJpbWVudHNfY29va2llX2V4cGlyYXRpb24iOnsiYnVja2V0IjoxMjA5NjAwLCJ2ZXJzaW9uIjpudWxsfSwidGZ3X2hvcml6b25fdHdlZXRfZW1iZWRfOTU1NSI6eyJidWNrZXQiOiJodGUiLCJ2ZXJzaW9uIjpudWxsfSwidGZ3X3NwYWNlX2NhcmQiOnsiYnVja2V0Ijoib2ZmIiwidmVyc2lvbiI6bnVsbH19%7Ctwcon%5Etimelinechrome&ref_url=https%3A%2F%2Fwww.opal.so%2Flove
+        - text: Stewart Scott-Curran 🇺🇸
+        - paragraph: San Francisco, USA
+        - paragraph: Senior Director of Brand at Loom
+    - listitem:
+      - link "Clarkisha 🇺🇸 USA Critic":
+        - /url: https://www.instagram.com/clarkishakent/?hl=en
+        - text: Clarkisha 🇺🇸
+        - paragraph: USA
+        - paragraph: Critic
+  - list:
+    - listitem:
+      - link "Dr Chris Lee 🇺🇸 USA Digital Creator":
+        - /url: "#"
+        - text: Dr Chris Lee 🇺🇸
+        - paragraph: USA
+        - paragraph: Digital Creator
+    - listitem:
+      - link "Mollie Eastman 🇺🇸 USA Entrepreneur":
+        - /url: "#"
+        - text: Mollie Eastman 🇺🇸
+        - paragraph: USA
+        - paragraph: Entrepreneur
+    - listitem:
+      - link "Steve Schlafman 🇺🇸 New York, USA Professional Coach. Founder of HighOutput":
+        - /url: "#"
+        - text: Steve Schlafman 🇺🇸
+        - paragraph: New York, USA
+        - paragraph: Professional Coach. Founder of HighOutput
+    - listitem:
+      - link "Simone 🇺🇸 Los Angeles, CA Pro Soccer Player":
+        - /url: "#"
+        - text: Simone 🇺🇸
+        - paragraph: Los Angeles, CA
+        - paragraph: Pro Soccer Player
+    - listitem:
+      - link "Job van der Voort 🇳🇱 Amsterdam, NL Co-founder and CEO of Remote":
+        - /url: https://twitter.com/Jobvo/status/1374722678813306881?ref_src=twsrc%5Etfw%7Ctwcamp%5Eembeddedtimeline%7Ctwterm%5Ecollection%3A1322428140166160385%7Ctwgr%5EeyJ0ZndfZXhwZXJpbWVudHNfY29va2llX2V4cGlyYXRpb24iOnsiYnVja2V0IjoxMjA5NjAwLCJ2ZXJzaW9uIjpudWxsfSwidGZ3X2hvcml6b25fdHdlZXRfZW1iZWRfOTU1NSI6eyJidWNrZXQiOiJodGUiLCJ2ZXJzaW9uIjpudWxsfSwidGZ3X3NwYWNlX2NhcmQiOnsiYnVja2V0Ijoib2ZmIiwidmVyc2lvbiI6bnVsbH19%7Ctwcon%5Etimelinechrome&ref_url=https%3A%2F%2Fwww.opal.so%2Flove
+        - text: Job van der Voort 🇳🇱
+        - paragraph: Amsterdam, NL
+        - paragraph: Co-founder and CEO of Remote
+    - listitem:
+      - link "Frank Bach 🇺🇸 Los Angeles, CA Lead Designer":
+        - /url: https://twitter.com/francois_bach/status/1354190270917558272?ref_src=twsrc%5Etfw%7Ctwcamp%5Eembeddedtimeline%7Ctwterm%5Ecollection%3A1322428140166160385%7Ctwgr%5EeyJ0ZndfZXhwZXJpbWVudHNfY29va2llX2V4cGlyYXRpb24iOnsiYnVja2V0IjoxMjA5NjAwLCJ2ZXJzaW9uIjpudWxsfSwidGZ3X2hvcml6b25fdHdlZXRfZW1iZWRfOTU1NSI6eyJidWNrZXQiOiJodGUiLCJ2ZXJzaW9uIjpudWxsfSwidGZ3X3NwYWNlX2NhcmQiOnsiYnVja2V0Ijoib2ZmIiwidmVyc2lvbiI6bnVsbH19%7Ctwcon%5Etimelinechrome&ref_url=https%3A%2F%2Fwww.opal.so%2Flove
+        - text: Frank Bach 🇺🇸
+        - paragraph: Los Angeles, CA
+        - paragraph: Lead Designer
+    - listitem:
+      - link "Lily Nguyen 🇺🇸 San Francisco, USA Computational Designer, Zora":
+        - /url: https://twitter.com/lily___digital/status/1360497677713088517?ref_src=twsrc%5Etfw%7Ctwcamp%5Eembeddedtimeline%7Ctwterm%5Ecollection%3A1322428140166160385%7Ctwgr%5EeyJ0ZndfZXhwZXJpbWVudHNfY29va2llX2V4cGlyYXRpb24iOnsiYnVja2V0IjoxMjA5NjAwLCJ2ZXJzaW9uIjpudWxsfSwidGZ3X2hvcml6b25fdHdlZXRfZW1iZWRfOTU1NSI6eyJidWNrZXQiOiJodGUiLCJ2ZXJzaW9uIjpudWxsfSwidGZ3X3NwYWNlX2NhcmQiOnsiYnVja2V0Ijoib2ZmIiwidmVyc2lvbiI6bnVsbH19%7Ctwcon%5Etimelinechrome&ref_url=https%3A%2F%2Fwww.opal.so%2Flove
+        - text: Lily Nguyen 🇺🇸
+        - paragraph: San Francisco, USA
+        - paragraph: Computational Designer, Zora
+    - listitem:
+      - link "Stewart Scott-Curran 🇺🇸 San Francisco, USA Senior Director of Brand at Loom":
+        - /url: https://twitter.com/stewartsc/status/1354091677485387776?ref_src=twsrc%5Etfw%7Ctwcamp%5Eembeddedtimeline%7Ctwterm%5Ecollection%3A1322428140166160385%7Ctwgr%5EeyJ0ZndfZXhwZXJpbWVudHNfY29va2llX2V4cGlyYXRpb24iOnsiYnVja2V0IjoxMjA5NjAwLCJ2ZXJzaW9uIjpudWxsfSwidGZ3X2hvcml6b25fdHdlZXRfZW1iZWRfOTU1NSI6eyJidWNrZXQiOiJodGUiLCJ2ZXJzaW9uIjpudWxsfSwidGZ3X3NwYWNlX2NhcmQiOnsiYnVja2V0Ijoib2ZmIiwidmVyc2lvbiI6bnVsbH19%7Ctwcon%5Etimelinechrome&ref_url=https%3A%2F%2Fwww.opal.so%2Flove
+        - text: Stewart Scott-Curran 🇺🇸
+        - paragraph: San Francisco, USA
+        - paragraph: Senior Director of Brand at Loom
+    - listitem:
+      - link "Clarkisha 🇺🇸 USA Critic":
+        - /url: https://www.instagram.com/clarkishakent/?hl=en
+        - text: Clarkisha 🇺🇸
+        - paragraph: USA
+        - paragraph: Critic
+  - heading "Opal in the press" [level=3]
+  - list:
+    - listitem:
+      - link "Everything You Need to Break Up With Your Phone, From Free Tricks to Phone Safes":
+        - /url: https://www.nytimes.com/wirecutter/reviews/break-up-with-your-phone/
+    - listitem:
+      - link "Gentle Parenting My Smartphone Addiction":
+        - /url: https://www.newyorker.com/culture/infinite-scroll/gentle-parenting-my-smartphone-addiction
+    - listitem:
+      - link "I’m spending £100 to block social media. We’re so hooked on mindless scrolling that companies are now helping us quit":
+        - /url: https://www.telegraph.co.uk/money/consumer-affairs/im-spending-100-to-block-social-media/
+    - listitem:
+      - link "I asked experts how to reduce screen time – here’s what they said":
+        - /url: https://www.theguardian.com/thefilter-us/2026/jan/06/how-to-reduce-phone-screen-time
+    - listitem:
+      - link "It’s the third day of 2026. Are you resolving to get off your phone this year? Our writers have been grappling with their screen time lately.":
+        - /url: https://link.newyorker.com/view/5be9c9c92ddf9c72dc1729d3psxa9.4ewr/1b61e70b
+    - listitem:
+      - link "What a Digital Detox Can Do for You":
+        - /url: https://www.wsj.com/health/wellness/what-a-digital-detox-can-do-for-you-e4b0b893
+    - listitem:
+      - link "Harvard-Westlake blocks TikTok and Clash Royale on student phones. How’s that going down?":
+        - /url: https://www.latimes.com/california/story/2025-12-31/harvard-westlake-blocks-tiktok-clash-royale-on-student-phones-hows-that-going-down
+    - listitem:
+      - link "The best distraction blockers to jump-start your focus in the new year":
+        - /url: https://techcrunch.com/2025/12/25/the-best-distraction-blockers-to-jumpstart-your-focus-in-the-new-year/
+    - listitem:
+      - link "Future of work piece “Your Phone Is Costing You Hours A Day — And Your Company Millions”":
+        - /url: https://www.forbes.com/sites/jaimecatmull/2025/11/21/your-phone-is-costing-you-hours-a-day---and-your-company-millions/
+    - listitem:
+      - link "I helped build the architecture of addiction for social media and I see warning labels coming. That’s just a start.":
+        - /url: https://fortune.com/2025/11/19/opal-founder-ceo-kenneth-schlenker-warning-labels-for-social-media-addiction-doomscrolling/
+    - listitem:
+      - link "The Real-Life Diet of Chris Williamson, Who Thinks Fiber Is Coming for Protein’s Throne":
+        - /url: https://www.gq.com/story/real-life-diet-chris-williamson-modern-wisdom
+    - listitem:
+      - 'link "Hold an ice cube – and shake like a dog: therapists on 16 simple, surprising ways to beat stress"':
+        - /url: https://www.theguardian.com/lifeandstyle/2025/nov/20/hold-an-ice-cube-and-shake-like-a-dog-therapists-on-16-simple-surprising-ways-to-beat-stress
+  - heading "Stay in the Loop" [level=3]
+  - paragraph: Join the community and learn how other Gems use Opal for focus
+  - link "Join Community Forum":
+    - /url: https://community.opalapp.com/
+  - group "1 / 9":
+    - link "Watch on YouTube":
+      - /url: https://youtu.be/u22rrhAPNwM
+  - group "2 / 9":
+    - link "Watch on YouTube":
+      - /url: https://youtu.be/AIqgkc7eaF0
+  - group "3 / 9":
+    - link "Watch on YouTube":
+      - /url: https://youtu.be/cjQpA-KU0N0?feature=shared
+  - group "4 / 9":
+    - link "Watch on YouTube":
+      - /url: https://youtu.be/K231oY133FY
+  - group "5 / 9":
+    - link "Watch on YouTube":
+      - /url: https://youtu.be/mtHdpVv-LoI
+  - group "6 / 9":
+    - link "Watch on YouTube":
+      - /url: https://youtu.be/eSngAAKDLQg
+  - group "7 / 9":
+    - link "Watch on YouTube":
+      - /url: https://www.youtube.com/watch?v=zEQgoPBOz_s
+  - group "8 / 9":
+    - link "Watch on YouTube":
+      - /url: https://www.youtube.com/watch?v=QMtbqLCMeEY
+  - group "9 / 9":
+    - link "Watch on YouTube":
+      - /url: https://youtu.be/oiMBqQFjE7M
+  - paragraph: Check out our Youtube channel to learn more about Opal
+  - link "Opal on YouTube":
+    - /url: https://www.youtube.com/@opalapp
+  - heading "Improve your focus, find your flow." [level=2]
+  - link "Try Opal for free":
+    - /url: /quiz
+  - text: © 2026 Opal OS Corporation. All rights reserved.
+  - link "Opal on YouTube":
+    - /url: https://www.youtube.com/@opalapp
+    - img
+  - link "Opal on X":
+    - /url: https://x.com/opalapp
+    - img
+  - link "Opal on TikTok":
+    - /url: https://www.tiktok.com/@opal
+    - img
+  - link "Opal on Instagram":
+    - /url: https://www.instagram.com/opalapp/
+    - img
+  - text: Product
+  - link "Free Trial":
+    - /url: /pricing
+  - link "Pricing":
+    - /url: /pricing
+  - link "Features":
+    - /url: /features
+  - link "Download for iOS":
+    - /url: https://apps.apple.com/us/app/opal-screen-time-for-focus/id1497465230
+  - link "Download for Mac":
+    - /url: https://opalapp.com/mac/download
+  - link "Download for Android":
+    - /url: /android
+  - text: About
+  - link "Scrolling Kills":
+    - /url: https://scrollingkills.us/
+  - link "Our Story":
+    - /url: /about
+  - link "Careers":
+    - /url: /careers
+  - link "Merch Store":
+    - /url: https://shop.opalapp.com
+  - link "Press Kit":
+    - /url: https://brandkit.opalapp.com/press.html
+  - link "Brand Kit":
+    - /url: https://brandkit.opalapp.com
+  - link "Contact Us":
+    - /url: https://help.opalapp.com/article/how-to-contact-opal-support
+  - text: Learn
+  - link "How to Block Instagram":
+    - /url: /blog/how-to-block-instagram-on-iphone
+  - link "How to Block TikTok":
+    - /url: /blog/how-to-block-tiktok-on-an-iphone
+  - link "How to Block Twitter":
+    - /url: /blog/how-to-block-twitter-on-an-iphone
+  - link "How to Block Facebook":
+    - /url: /blog/how-to-block-facebook-on-an-iphone
+  - link "How to use Shortcuts":
+    - /url: /blog/5-ways-to-use-opal-with-shortcuts
+  - link "Screen Time":
+    - /url: /screentime
+  - text: Community
+  - link "Community Forum":
+    - /url: https://community.opalapp.com/
+  - link "Blog":
+    - /url: /blog
+  - link "Screen Time Blogs":
+    - /url: /screentime-blogs
+  - link "Focus Coaching":
+    - /url: /purchase/focus-coaching
+  - text: Support
+  - link "Help Centre":
+    - /url: /help
+  - link "Terms of Use":
+    - /url: /terms
+  - link "Privacy Policy":
+    - /url: /terms
+  - link "For Students":
+    - /url: /students
+  - link "Gift Cards":
+    - /url: /gift
+  - link "7 1 7 , 8 1 9 , 6 7 9 0 6 7 8 9 0 1 2 3 4 5 6 7 8 9 hours saved with Opal":
+    - /url: https://opalapp.com/blog/opal-saved-humans-over-500-million-hours
+- dialog "Want a mystery discount?":
+  - button "Close"
+  - paragraph: Mystery discount
+  - heading "Want a mystery discount?" [level=2]
+  - paragraph: Answer one quick question to unlock up to 40% off Opal Pro.
+  - group "How often does your phone distract you?":
+    - text: How often does your phone distract you?
+    - group "How often does your phone distract you?":
+      - button "All the time"
+      - button "Often"
+      - button "Sometimes"
+      - button "Rarely"
+  - button "Maybe later"
+  - img "Apple Design Award, Social Impact, 2025"
+  - text: 4.8 stars from 200k+ ratings

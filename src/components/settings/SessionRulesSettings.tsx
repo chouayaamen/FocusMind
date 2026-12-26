@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import {
   ALERTABLE_EVENT_TYPES,
+  ALERT_TONES,
   type AlertableEventType,
   type EventAlertRuleInput,
 } from '../../domain/alerts';
@@ -77,8 +78,35 @@ export function SessionRulesSettings() {
   const [audioUnlocked, setAudioUnlocked] = useState(() => audioService.isUnlocked());
   const [audioBusy, setAudioBusy] = useState(false);
   const [audioMessage, setAudioMessage] = useState<string | null>(null);
+  const [testMessage, setTestMessage] = useState<string | null>(null);
 
   const soundReady = settings.alerts.audioEnabledByPreference && audioUnlocked;
+
+  const handleTestSound = async () => {
+    setTestMessage(null);
+    let unlocked = audioService.isUnlocked();
+    if (!unlocked) {
+      try {
+        unlocked = await audioService.unlock();
+      } catch {
+        unlocked = false;
+      }
+      setAudioUnlocked(unlocked);
+    }
+    if (!unlocked) {
+      setAudioMessage(text.soundUnlockFailed);
+      return;
+    }
+    const outcome = await audioService.playAlertTone(
+      ALERT_TONES.phone_detected,
+      store.getSettings().alerts.volume,
+    );
+    setTestMessage(
+      outcome === 'played'
+        ? 'Test sound played — you should hear the alert tone.'
+        : 'Could not play the test tone. Check that sound is enabled and your device is not muted.',
+    );
+  };
 
   const attemptUnlock = async (enablePreference: boolean) => {
     setAudioBusy(true);
@@ -154,10 +182,24 @@ export function SessionRulesSettings() {
                 {text.soundUnlockNow}
               </Button>
             ) : null}
+            <Button
+              variant="secondary"
+              size="sm"
+              disabled={audioBusy}
+              onClick={() => void handleTestSound()}
+              data-testid="settings-sound-test"
+            >
+              Play test sound
+            </Button>
           </div>
           {audioMessage ? (
             <Alert variant="warning" role="alert" data-testid="sound-error">
               {audioMessage}
+            </Alert>
+          ) : null}
+          {testMessage ? (
+            <Alert variant="info" role="status" data-testid="sound-test-status">
+              {testMessage}
             </Alert>
           ) : null}
           <div className="space-y-1.5">

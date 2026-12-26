@@ -1,6 +1,6 @@
 {
   "protocolVersion": "phase6-alert-fp-v1",
-  "generatedAt": "2026-12-25T16:02:38.745Z",
+  "generatedAt": "2026-12-26T00:54:58.450Z",
   "description": "Deterministic virtual-time protocol: ground-truth-negative scenarios simulated for one hour each at 4 Hz through the real FocusEngine + AlertManager with approved default configs. Zero false-positive events/alerts expected. Synthetic protocol, not a field study with real users.",
   "simulation": {
     "samplingHz": 4,

@@ -175,7 +175,7 @@ describe('SessionManager persistence — checkpoints, events, alerts and complet
       state: 'active',
       subjectKey: 'mathématiques',
       startedAt: START_WALL,
-      appVersion: '1.0.0',
+      appVersion: '2.0.0',
       source: 'user',
     });
 

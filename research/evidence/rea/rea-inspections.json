@@ -1,0 +1,56 @@
+{
+  "capturedAt": "2026-12-25T20:16:18Z",
+  "tool": "REA MCP tools.rea.inspect_web_page (passive CDP inspection, Chrome/147.0.7727.15 headless, 1440x900 window)",
+  "method": "REA passive page inspection of public pages only; observation starts at attach. No authentication was attempted or bypassed. For each call detail=summary retained the full capture under the parent evidence id.",
+  "records": [
+    {
+      "reference": "opal",
+      "requestedUrl": "https://opalapp.com/",
+      "observedUrl": "https://opalapp.com/",
+      "title": "Opal: Screen Time App and App Blocker",
+      "targetId": "FEB10C60B21E75833302CE779B2ED9B9",
+      "summaryEvidenceId": "ev_e1369305df5faeefab47d56f5fdcfa8a9983fb472f4bdbd534aca5ff4a97b2a4",
+      "parentEvidenceId": "ev_a0ca697d45b7a5ca70465db7db9e6bdedf94636701b3ae7f896fca95de718cc2",
+      "counts": { "domNodes": 3035, "accessibilityNodes": 2414, "scripts": 37, "resources": 15, "frames": 1, "workers": 0, "networkRequests": 0, "consoleEvents": 0 },
+      "completeness": "policy_filtered + attach_limited; prior activity before attach unavailable; 1 out-of-process child frame not captured; network/console/script-source sections excluded by default capture policy",
+      "path": "research/references/opal"
+    },
+    {
+      "reference": "freedom",
+      "requestedUrl": "https://freedom.to/",
+      "observedUrl": "https://freedom.to/",
+      "title": "Freedom | App, Website & Internet Blocker",
+      "targetId": "9CA7D0430C3A17AA4E3089CFD94431CD",
+      "summaryEvidenceId": "ev_db3489442ecbc3dc759ddeac07510cec7dda7c36e08528095c7206829ea2962a",
+      "parentEvidenceId": "ev_c163166d02040835f17166d7859df3cf6ef15358352a806b7b3eea48155a3f82",
+      "counts": { "domNodes": 1384, "accessibilityNodes": 1506, "scripts": 14, "resources": 0, "frames": 1, "workers": 0, "networkRequests": 0, "consoleEvents": 0 },
+      "completeness": "policy_filtered + attach_limited; prior activity before attach unavailable; network/console/script-source sections excluded by default capture policy",
+      "path": "research/references/freedom"
+    },
+    {
+      "reference": "centered",
+      "requestedUrl": "https://www.centered.app/",
+      "observedUrl": "https://www.thesukha.co/",
+      "title": "Sukha | your flow state app for focus",
+      "note": "www.centered.app responded with HTTP 308 redirect to https://www.thesukha.co/ (verified by Playwright and REA). The inspected site is the current live successor brand Sukha for the requested Centered reference.",
+      "targetId": "FB3613DB4644364A6123E62D991F3197",
+      "summaryEvidenceId": "ev_c7849d924bf3e5a11a9b3eac7ef17635e1132b133e7314a9edf37eaea3080bcd",
+      "parentEvidenceId": "ev_e441970bd60186a27ac20881dc08b9cd68612ae27a54f32f2b4a0e9f1021cff4",
+      "counts": { "domNodes": 7847, "accessibilityNodes": 5070, "scripts": 94, "resources": 80, "frames": 1, "workers": 0, "networkRequests": 0, "consoleEvents": 0 },
+      "completeness": "policy_filtered + attach_limited; prior activity before attach unavailable; network/console/script-source sections excluded by default capture policy",
+      "path": "research/references/centered"
+    },
+    {
+      "reference": "linear",
+      "requestedUrl": "https://linear.app/",
+      "observedUrl": "https://linear.app/",
+      "title": "Linear – Plan, build, and review software",
+      "targetId": "49F31614B1446DBA9B88AE72C0FD6C1A",
+      "summaryEvidenceId": "ev_e7b766962f631c925f07145034a964441833da4ddb7496df3d394c42874b15dd",
+      "parentEvidenceId": "ev_1c497096f18ede1c2873cea03b314ae677cd00c11311a9d89b2815caf9eec19d",
+      "counts": { "domNodes": 4516, "accessibilityNodes": 1024, "scripts": 11, "resources": 12, "frames": 1, "workers": 0, "networkRequests": 0, "consoleEvents": 0 },
+      "completeness": "policy_filtered + attach_limited; prior activity before attach unavailable; network/console/script-source sections excluded by default capture policy",
+      "path": "research/references/linear"
+    }
+  ]
+}

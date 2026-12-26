@@ -14,7 +14,7 @@ async function setup(now: () => number = () => NOW) {
   const repository = new IndexedDbPersistenceRepository({ indexedDB: factory, now });
   repos.push(repository);
   await repository.open();
-  const privacy = new PrivacyService({ repository, now, appVersion: '1.0.0' });
+  const privacy = new PrivacyService({ repository, now, appVersion: '2.0.0' });
   return { repository, privacy };
 }
 
@@ -65,7 +65,7 @@ describe('PrivacyService — local JSON export v1', () => {
     expect(result.bundle.exportFormat).toBe('focusmind-export');
     expect(result.bundle.exportVersion).toBe(1);
     expect(result.bundle.exportedAt).toBe(NOW);
-    expect(result.bundle.appVersion).toBe('1.0.0');
+    expect(result.bundle.appVersion).toBe('2.0.0');
     expect(result.bundle.dbSchemaVersion).toBe(1);
     expect(result.bundle.settings.privacy.retentionDays).toBe(30);
     expect(result.bundle.sessions).toHaveLength(1);

@@ -22,3 +22,8 @@ prototypes/phase2/test-results/
 # Playwright / browser artifacts
 playwright-report/
 blob-report/
+
+# Local environment configuration (never commit secrets)
+.env
+.env.local
+.env.*.local

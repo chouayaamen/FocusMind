@@ -1,106 +1,99 @@
-# FocusMind AI
+# FocusMind AI — v2.0.0
 
-**Local-first, single-user study companion** that observes a few behavioral signals with the camera **entirely in your browser**, tracks study sessions, explains a behavioral Focus Score, alerts you to configured observations, keeps local history/analytics and offers a local deterministic study coach.
+**Understand your focus. Improve your flow.**
 
-- **Version:** `1.0.0` (release candidate; see [RELEASE_NOTES.md](RELEASE_NOTES.md))
-- **Status:** Phases 0–10 implemented and verified; final owner sign-off on the Gate 9 QA/privacy/performance reports and Gate 10 release checklist is pending.
-- **UI language:** French (centralized in `src/i18n/fr.ts`); code identifiers and docs are English.
-- **No backend, no account, no cloud, no external AI/LLM, no telemetry.** All data stays in the browser's IndexedDB on your origin.
+FocusMind AI is a private, local-first focus companion with **cloud identity** (Supabase Auth) and **local intelligence** (on-device vision, focus sessions, explainable behavioural score, local analytics and a rules-based coach). The v2.0.0 release delivers the complete product redesign defined in [`docs/redesign/`](docs/redesign/README.md): public website, authentication UI and provider integration, guided onboarding, adaptive Light/Dark/System theming, a redesigned authenticated workspace, per-account local data and expanded automated tests.
 
-> **Not a medical or attention-measurement device.** The Focus Score is a transparent behavioral estimate from confirmed visible-phone and prolonged-eye-closure events + observation coverage. It never measures attention, fatigue, sleepiness or mental state; a missing face is never counted as distraction.
+> **Important:** FocusMind provides **behavioural focus estimates** — it does not measure attention, fatigue or mental state and is not a medical device. A missing face is never counted as distraction.
+
+## What is included
+
+- **Public website:** `/` (Welcome/Landing), `/features`, `/how-it-works`, `/privacy` — responsive, accessible, Light/Dark/System themes, no third-party trackers, no fabricated metrics or testimonials.
+- **Cloud authentication:** sign-up (name, email, password, confirmation, terms), email verification state, sign-in (visibility toggle, unverified state, resend), forgot password, reset password, auth callback — powered by Supabase Auth when configured, with a clearly labelled browser-local **demo mode** when no Supabase project is configured.
+- **Guided onboarding:** 8 steps — Welcome, Preferences, Camera explanation, explicit Camera permission, Camera test, readiness check, Alert preferences (explicit audio unlock), Completion — with a first-class **limited mode** when the camera is refused or unavailable.
+- **Profile & identity:** choose an optional **pseudo** (username) at sign-up or in Settings and upload a **profile photo** (square-cropped/resized locally to 256×256, stored per account in this browser only, never uploaded). The avatar and pseudo appear in the sidebar, mobile menu, dashboard greeting and account menu.
+- **Authenticated application:**
+  - `/dashboard` — personalized greeting, today's/weekly focus time, behavioural focus score, distraction indicators, weekly chart, coach recommendation, recent sessions.
+  - `/focus` — focus session workspace (setup, active HUD with timer/status/preview, pause/resume/end, alerts, camera/privacy indicator, error/limited states, summary) preserving the existing local vision pipeline.
+  - `/analytics` — overview plus **Session history** view (tab; `/history` redirects into it), period/subject filters, charts, distraction events, session reports.
+  - `/coach` — local deterministic coach: session summary, observations, recommendations, local keyword assistant. Explicitly labelled **Local coach · Rules-based**; no external LLM is simulated.
+  - `/settings` — Account & profile (avatar upload/remove, pseudo, full name, email, send password reset), Appearance (Light/Dark/System), Camera & privacy, Alerts & focus preferences (with a **Play test sound** button, explicit sound unlock, existing experimental rules and thresholds), Security, Sign out, Delete account.
+- **Privacy-first architecture:** cloud identity only (Supabase Auth); webcam frames, observations, sessions, analytics and coach data stay local. Per-account IndexedDB databases (`focusmind_u_<userId>`); sign-out stops the camera/session and preserves that account's local history; account deletion removes local data (and calls the optional cloud deletion function when available).
+- **Design system:** tokenised Light/Dark/System palette (violet/cyan), Inter + JetBrains Mono (self-hosted), accessible components (buttons, inputs, password input, cards, modals, dropdowns, tooltips, toasts, skeletons, tabs, accordion, stepper, badges, progress/score ring) in `src/components/ui/`.
+- **Preserved v1.0.0 core:** MediaPipe Face Landmarker + EfficientDet-Lite0 int8 in a classic Web Worker (self-hosted WASM/models), Focus Engine, Focus Score v1, SessionManager state machine/checkpoints/recovery/lock, IndexedDB schema v1, analytics, deterministic coach, alerts, wording guardrails and strict CSP/COOP/COEP headers.
 
 ## Quick start
 
-Prerequisites: Node.js 24.x and npm 12.x (tested with Node 24.18.0 / npm 12.2.3), Windows/macOS/Linux desktop browser (Tier-1: current Chromium/Edge; Firefox/Safari best-effort but not validated here).
+Prerequisites: Node.js 24.x and npm 12.x (tested with Node 24.18.0), modern desktop browser (Edge/Chromium primary).
 
 ```bash
-npm ci                      # install pinned dependencies
-npm run prepare-assets      # copy self-hosted MediaPipe WASM + download & SHA-256 verify models into public/
-npm run dev                 # local dev server: http://127.0.0.1:5173
+npm ci
+npm run prepare-assets      # copies self-hosted MediaPipe WASM and downloads + SHA-256 verifies models
+cp .env.example .env.local  # optional: add Supabase project URL + anon key for real cloud auth
+npm run dev                 # http://127.0.0.1:5173
 ```
 
-Production build:
+Without `.env.local` (or Supabase variables), the app runs in **local demo mode**: accounts are stored in this browser only and every auth/onboarding screen says so. Add the Supabase values to `.env.local` for real email/password authentication (see [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md) and [docs/redesign/AUTH_ARCHITECTURE.md](docs/redesign/AUTH_ARCHITECTURE.md)).
+
+Production build & strict-CSP preview:
 
 ```bash
-npm run build               # tsc --noEmit && vite build -> dist/ (includes WASM/models/worker)
-npm run preview             # local strict-CSP preview at http://127.0.0.1:4173
+npm run build     # tsc --noEmit && vite build -> dist/
+npm run preview   # http://127.0.0.1:4173
 ```
 
-The camera requires a **secure context** (`https://` or `localhost`/`127.0.0.1`). Any static host must serve the strict CSP/COOP/COEP headers listed in [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md); do not host the `dist/` files without them.
+The camera requires a **secure context** (`https://` or `localhost`/`127.0.0.1`). A deployment host must serve the CSP and COOP/COEP headers documented in [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md).
 
-Quality commands: `npm run typecheck`, `npm run lint`, `npm run format:check`, `npm run test` (Vitest, 32 files / 323 tests), `npm run build`. Browser validation harnesses are documented in the [Developer Guide](DEVELOPER_GUIDE.md).
+## Quality commands
 
-## What it does
+```bash
+npm run typecheck
+npm run lint
+npm run format:check
+npm run test          # 39 Vitest files / 351 tests
+npm run build
+```
 
-- **Local camera + vision:** explicit-click camera start, preview and immediate stop; MediaPipe Face Landmarker + EfficientDet-Lite0 int8 (CPU) in a classic Web Worker; no frame/image/video is sent or stored.
-- **Sessions:** subject/objective/optional planned duration, start/pause/resume/end, hidden-tab auto-pause (never auto-resume), error retry/discard, multi-tab single-active-session lock, 5 s checkpoints and crash/reload recovery without extrapolation.
-- **Focus Engine & alerts:** confirmed events only (`face_absent`, `eyes_closed_prolonged`, `phone_detected`, opt-in head-orientation indicator), cautious wording, configurable visual/synthesized-Web-Audio alerts with cooldown and single alert per occurrence.
-- **Focus Score v1:** explainable behavioral estimate (`focus-score-v1`, phone 60 / eyes 40, coverage-aware partial renormalization, insufficient-data state, estimated focus time labeled as derived).
-- **Local persistence:** IndexedDB `focusmind` schema v1 with migrations, defensive media-key rejection, JSON v1 export (no media/no import), cascade single/all deletion with confirmation, configurable retention (keep by default or ≥7 days).
-- **Dashboard, Analytics, History:** real data only, daily/weekly charts, subject filters, timeline/report, session comparison, pagination, loading/empty/error states.
-- **Local deterministic Coach:** data-grounded rules with explicit session/event/value evidence, observation vs method suggestion separated, daily summary, ISO-week trend, subject breakdown and a local keyword assistant with source links and explicit unknown/no-data refusals. No external LLM exists in this version.
-- **Accessibility:** keyboard navigation, focus-visible, labelled landmarks/controls/charts, contrast and responsive layouts audited on all six routes at 1440/1024/768/390 px.
+Browser validation:
 
-## Screenshots (real production validation captures)
+```bash
+# with the strict-CSP preview running on http://127.0.0.1:4173:
+NODE_PATH=%APPDATA%\npm\node_modules node scripts/validation/redesign-e2e.cjs
+```
 
-Captured from the production build with synthetic validation fixtures/test sessions (not real user data):
+The redesign E2E covers public pages across 5 viewports, theme switching/persistence, sign-up validation and flow, limited-mode onboarding, profile pseudo + photo upload and persistence, authenticated routes, session history tab/legacy redirect, mobile drawer, sign-out lock and zero external requests/console errors (61/61 checks; results and screenshots under `docs/qa/evidence/redesign/`). Existing v1 browser harnesses (`scripts/validation/phase5…9-*.cjs`) remain available for vision/session/persistence/coach regression.
 
-| Session (active) | Session summary |
-| --- | --- |
-| ![Active session](docs/screenshots/session-active.png) | ![Session summary](docs/screenshots/session-summary.png) |
+## Environment variables
 
-| Dashboard (recovered-session notice) | History report |
-| --- | --- |
-| ![Dashboard](docs/screenshots/dashboard.png) | ![History report](docs/screenshots/history-report.png) |
+| Variable | Required | Description |
+| --- | --- | --- |
+| `VITE_SUPABASE_URL` | For cloud auth | Supabase project URL (e.g. `https://<ref>.supabase.co`). Adds its exact origin to CSP `connect-src` and the runtime network guard allowlist. |
+| `VITE_SUPABASE_ANON_KEY` | For cloud auth | Supabase **anon/publishable** key (safe in browsers; protected by RLS). |
+| `VITE_AUTH_REDIRECT_URL` | No | Optional production origin for email verification/recovery redirects. |
 
-| Coach overview | Local coach assistant |
-| --- | --- |
-| ![Coach overview](docs/screenshots/coach-overview.png) | ![Coach assistant](docs/screenshots/coach-assistant.png) |
-
-| Settings data controls | Second tab blocked by active-session lock |
-| --- | --- |
-| ![Settings data](docs/screenshots/settings-data.png) | ![Second tab lock](docs/screenshots/second-tab-locked.png) |
+Never commit `.env.local` and never put a Supabase service-role key or other secret in client env variables.
 
 ## Documentation
 
 | Document | Purpose |
 | --- | --- |
-| [USER_GUIDE.md](USER_GUIDE.md) | End-user guide: setup, sessions, score, history, coach, data/privacy, troubleshooting, limits |
-| [DEVELOPER_GUIDE.md](DEVELOPER_GUIDE.md) | Architecture, modules, commands, harnesses, conventions, extension/release workflow |
-| [RELEASE_NOTES.md](RELEASE_NOTES.md) | v1.0.0 release candidate notes, verification summary, known limitations |
-| [docs/qa/TEST_PLAN.md](docs/qa/TEST_PLAN.md) | QA strategy, matrix, environments, entry/exit/defect rules, test data |
-| [docs/qa/QA_REPORT.md](docs/qa/QA_REPORT.md) | Executed test/browser results, AC-01–AC-12 assessment, defects fixed, gaps |
-| [docs/qa/PRIVACY_AUDIT.md](docs/qa/PRIVACY_AUDIT.md) | Data inventory, network/CSP controls, capability audit, storage/deletion, license/privacy findings |
-| [docs/qa/PERFORMANCE_REPORT.md](docs/qa/PERFORMANCE_REPORT.md) | Measured sampling/CPU/heap, payload footprint, historical worker latency, limits |
-| [docs/qa/RELEASE_CHECKLIST.md](docs/qa/RELEASE_CHECKLIST.md) | Release/gate checklist and open owner decisions |
-| [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md) | Static HTTPS hosting requirements, required headers, SPA fallback, examples |
-| [docs/README.md](docs/README.md) | Documentation index and phase artifacts |
-| [docs/architecture/ARCHITECTURE.md](docs/architecture/ARCHITECTURE.md) | Accepted architecture, module boundaries, contracts, privacy/wording guardrails |
-| [docs/architecture/DATA_MODEL.md](docs/architecture/DATA_MODEL.md) | IndexedDB schema v1, record types, repository contract, export/delete/retention, Phase 7 notes |
-| [docs/architecture/EVENT_TAXONOMY.md](docs/architecture/EVENT_TAXONOMY.md) | Observations/events/alerts, temporal rules, experimental thresholds |
-| [docs/architecture/FOCUS_SCORING_SPEC.md](docs/architecture/FOCUS_SCORING_SPEC.md) | Focus Score v1 formula, coverage, explainability, analytics aggregation definitions |
-| [docs/architecture/ADR/](docs/architecture/ADR/README.md) | Architecture Decision Records ADR-0001–0012 |
-| [OPEN_QUESTIONS.md](OPEN_QUESTIONS.md) | Decision log, open questions, gate history |
-| [REQUIREMENTS_TRACEABILITY.md](REQUIREMENTS_TRACEABILITY.md) | PRD/Roadmap requirement traceability and phase evidence |
-| [docs/legal/THIRD_PARTY_NOTICES.md](docs/legal/THIRD_PARTY_NOTICES.md) | Generated third-party license notices and full lockfile inventory |
-| [research/technical-discovery/LICENSE_AUDIT.md](research/technical-discovery/LICENSE_AUDIT.md) | License/asset provenance audit |
-| [research/technical-discovery/PHASE5_VALIDATION.md](research/technical-discovery/PHASE5_VALIDATION.md) · [PHASE6](research/technical-discovery/PHASE6_VALIDATION.md) · [PHASE7](research/technical-discovery/PHASE7_VALIDATION.md) · [PHASE8](research/technical-discovery/PHASE8_VALIDATION.md) · [PHASE9](research/technical-discovery/PHASE9_VALIDATION.md) · [PHASE10](research/technical-discovery/PHASE10_VALIDATION.md) | Per-phase validation reports with evidence under `research/technical-discovery/evidence/` |
+| [docs/redesign/README.md](docs/redesign/README.md) | Redesign blueprint index (audit, research, UX strategy, flows, IA, design system, page specs, auth/privacy architecture, roadmap, QA plan) |
+| [docs/redesign/QA_PLAN.md](docs/redesign/QA_PLAN.md) · [docs/qa/REDESIGN_QA_REPORT.md](docs/qa/REDESIGN_QA_REPORT.md) | QA plan and executed redesign QA report (tests, E2E results, limitations) |
+| [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md) | Static HTTPS hosting, CSP/COOP/COEP headers, Supabase Auth setup, redirect URLs, verification |
+| [USER_GUIDE.md](USER_GUIDE.md) · [DEVELOPER_GUIDE.md](DEVELOPER_GUIDE.md) | Legacy v1.0 guides (still useful for domain/application architecture; routes and copy now follow the redesign) |
+| [research/references/](research/references/) · [research/comparison/](research/comparison/) · [research/evidence/](research/evidence/) | Phase 1 reverse-engineering research on Opal, Freedom, Centered (→ Sukha), Linear — screenshots, reports, observations, REA evidence index |
+| [docs/architecture/](docs/architecture/) | Architecture, data model, event taxonomy, Focus Score spec, ADRs |
+| [docs/qa/](docs/qa/) | Privacy audit, performance report, test plan, v1 QA report, release checklist |
+| [docs/legal/THIRD_PARTY_NOTICES.md](docs/legal/THIRD_PARTY_NOTICES.md) | Third-party license notices |
 
-## Verification at a glance
+## Known limitations
 
-- **323 automated tests** (32 files) pass: typecheck, ESLint, Prettier, Vitest, production build.
-- **Browser validation (Edge 159, production preview, fake-camera Y4M fixtures, real MediaPipe):** Phase 5 26/26 · Phase 6 20/20 · Phase 7 12/12 · Phase 8 11/11 · Phase 9 QA 16/16 assertions passed; all harnesses report zero external requests, strict CSP/COOP/COEP, guard-blocked 0, no app errors.
-- **Phase 9 static privacy/CSP/license audit:** 0 violations; production dependencies all permissive; full third-party notices generated.
-- **Phase 10 clean-install check:** fresh copy → `npm ci` → `prepare-assets` (models downloaded and SHA-256 verified) → typecheck → lint → format check → tests → build all passed; clean `dist/` byte-identical to the working-tree build (30 files).
-
-## Known limitations (summary)
-
-- Behavioral estimate only; not attention/fatigue/sleep diagnosis; phone detection only when visible in the camera field, with pose/scale recall limits and a small evaluation corpus (no representative real-world field study yet).
-- Prolonged eye closure relies on experimental thresholds; clear closed-eye fixture confirms, weaker closed-eye candidates can be missed; no real blink-video calibration.
-- Browser validation on Edge 159 (Chromium) only; Firefox/Safari untested. Performance measured with synthetic short sessions on the reference machine + emulated 4× CPU throttling (not physical low-end hardware or long soak). Audible sound output not listened to.
-- Coach/assistant is deterministic and keyword-based (no external LLM/network path; OQ-05 deferred). No import/restore (export is local JSON only).
-- Project license (`OQ-04`) and production hosting/offline target (`OQ-30`) remain owner decisions; see `OPEN_QUESTIONS.md` and `docs/qa/RELEASE_CHECKLIST.md`.
+- **Cloud authentication provider verification:** the Supabase adapter is implemented and configured via env variables, but no live Supabase project was connected in this environment. Real email delivery/verification/recovery and server-side account deletion (optional `delete-account` Edge Function) require a configured project and must be verified there. Local demo mode is fully functional for evaluation.
+- Focus score, event detection and the local coach remain behavioural estimates based on the existing experimental thresholds; phone detection only works when the phone is visible in the camera field. Small evaluation corpus; Firefox/Safari not validated.
+- Local history is device/browser-bound and not synchronized. Clearing site data or deleting local data is irreversible; exported JSON is up to the user.
+- In limited mode (no camera), focus sessions run as manual timers with no score or detected events.
+- Account deletion removes local data and calls the optional `delete-account` Edge Function when deployed; if that function is not configured, the cloud account must be removed by the project admin.
 
 ## License
 
-Project license is not yet selected (`OQ-04`). Third-party components retain their own licenses; see [docs/legal/THIRD_PARTY_NOTICES.md](docs/legal/THIRD_PARTY_NOTICES.md) and [LICENSE_AUDIT.md](research/technical-discovery/LICENSE_AUDIT.md).
+Project license is not yet selected (OQ-04). Third-party components retain their own licenses (see [docs/legal/THIRD_PARTY_NOTICES.md](docs/legal/THIRD_PARTY_NOTICES.md)).

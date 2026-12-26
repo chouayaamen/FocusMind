@@ -1,0 +1,2255 @@
+{
+  "site": "freedom",
+  "sourceUrl": "https://freedom.to/",
+  "viewport": "1280x800",
+  "actions": [],
+  "consoleErrors": [],
+  "failedRequests": [
+    "POST https://www.google.com/ccm/collect?rcb=18&frm=0&apvc=0&auid=1614886871.1798229899&dt=Freedom%20%7C%20App%2C%20Website%20%26%20Internet%20Blo :: net::ERR_ABORTED",
+    "POST https://www.google.com/rmkt/collect/987890656/?random=1798229897885&cv=11&fst=1798229897885&fmt=8&bg=ffffff&guid=ON&async=1&gtm=45be6cg1v923 :: net::ERR_ABORTED",
+    "POST https://www.google.com/measurement/conversion?random=1798229898073&cv=11&tid=G-001LFD78DJ&fst=1798229898073&fmt=8&en=session_start&gtm=45je6 :: net::ERR_ABORTED",
+    "POST https://www.google.com/rmkt/collect/987890656/?random=1798229897883&cv=11&fst=1798229897883&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&g :: net::ERR_ABORTED",
+    "POST https://www.google.com/ccm/collect?rcb=18&frm=0&apvc=0&ae=g&auid=1614886871.1798229899&dt=Freedom%20%7C%20App%2C%20Website%20%26%20Internet% :: net::ERR_ABORTED",
+    "POST https://www.google.com/ccm/collect?rcb=12&frm=0&apvc=1&ae=g&auid=1614886871.1798229899&dt=Freedom%20%7C%20App%2C%20Website%20%26%20Internet% :: net::ERR_ABORTED",
+    "POST https://ad.doubleclick.net/ccm/s/collect?auid=1614886871.1798229899&gtm=45He6cg1v71038604za200zd71038604xeaxf1&fmt=8 :: net::ERR_ABORTED",
+    "POST https://analytics.google.com/g/collect?v=2&tid=G-001LFD78DJ&gtm=45je6cg1v9103467094za20ozb71038604zd71038604xf1&_p=1798229896715&_gaz=1&gcs= :: net::ERR_ABORTED"
+  ],
+  "status": 200,
+  "loadMsDomContentLoaded": 1084,
+  "screenshot": "freedom/screenshots/home-1280x800.png",
+  "fullScreenshot": "freedom/screenshots/home-1280x800-full.png",
+  "data": {
+    "url": "https://freedom.to/",
+    "title": "Freedom | App, Website & Internet Blocker",
+    "lang": "en",
+    "meta": {
+      "description": "Freedom is the app and website blocker that syncs across Mac, Windows, iOS, Android, and Chrome. Schedule focus sessions, block distractions, and reclaim time.",
+      "themeColor": null,
+      "ogTitle": "Freedom | App, Website & Internet Blocker",
+      "ogDescription": "Freedom is the app and website blocker that syncs across Mac, Windows, iOS, Android, and Chrome. Schedule focus sessions, block distractions, and reclaim time.",
+      "colorScheme": null
+    },
+    "document": {
+      "scrollHeight": 14206,
+      "scrollWidth": 1280,
+      "innerWidth": 1280,
+      "innerHeight": 800,
+      "bodyBg": "rgb(251, 255, 240)",
+      "bodyColor": "rgb(31, 74, 48)",
+      "bodyFont": "Gabarito, Arial, sans-serif"
+    },
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "Block distractions, unblock your life",
+        "fontSize": "80px",
+        "fontWeight": "400",
+        "color": "rgb(251, 255, 240)",
+        "fontFamily": "\"Young Serif\""
+      },
+      {
+        "tag": "H2",
+        "text": "Whether that’s work, hobbies, or just a moment of calm.",
+        "fontSize": "68px",
+        "fontWeight": "400",
+        "color": "rgb(31, 74, 48)",
+        "fontFamily": "\"Young Serif\""
+      },
+      {
+        "tag": "H2",
+        "text": "Rated 5 stars by creators, learners, and teams. Loved by remarkable minds.",
+        "fontSize": "48px",
+        "fontWeight": "400",
+        "color": "rgb(31, 74, 48)",
+        "fontFamily": "\"Young Serif\""
+      },
+      {
+        "tag": "H2",
+        "text": "Real Focus. Real Productivity. Real Results.",
+        "fontSize": "48px",
+        "fontWeight": "400",
+        "color": "rgb(31, 74, 48)",
+        "fontFamily": "\"Young Serif\""
+      },
+      {
+        "tag": "H2",
+        "text": "increasing productivity",
+        "fontSize": "80px",
+        "fontWeight": "400",
+        "color": "rgb(251, 255, 240)",
+        "fontFamily": "\"Young Serif\""
+      },
+      {
+        "tag": "H2",
+        "text": "building new habits",
+        "fontSize": "80px",
+        "fontWeight": "400",
+        "color": "rgb(251, 255, 240)",
+        "fontFamily": "\"Young Serif\""
+      },
+      {
+        "tag": "H2",
+        "text": "improving relationships",
+        "fontSize": "80px",
+        "fontWeight": "400",
+        "color": "rgb(251, 255, 240)",
+        "fontFamily": "\"Young Serif\""
+      },
+      {
+        "tag": "H2",
+        "text": "It’s a science-backed tool for high-impact work.",
+        "fontSize": "56px",
+        "fontWeight": "400",
+        "color": "rgb(31, 74, 48)",
+        "fontFamily": "\"Young Serif\""
+      },
+      {
+        "tag": "H2",
+        "text": "Now it’s your turn.",
+        "fontSize": "80px",
+        "fontWeight": "400",
+        "color": "rgb(251, 255, 240)",
+        "fontFamily": "\"Young Serif\""
+      },
+      {
+        "tag": "H2",
+        "text": "One session. All devices. Zero distractions.",
+        "fontSize": "56px",
+        "fontWeight": "400",
+        "color": "rgb(31, 74, 48)",
+        "fontFamily": "\"Young Serif\""
+      },
+      {
+        "tag": "H2",
+        "text": "Freedom is available on",
+        "fontSize": "40px",
+        "fontWeight": "400",
+        "color": "rgb(31, 74, 48)",
+        "fontFamily": "\"Young Serif\""
+      },
+      {
+        "tag": "H3",
+        "text": "MacOS",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "color": "rgb(31, 74, 48)",
+        "fontFamily": "Gabarito"
+      },
+      {
+        "tag": "H3",
+        "text": "Windows",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "color": "rgb(31, 74, 48)",
+        "fontFamily": "Gabarito"
+      },
+      {
+        "tag": "H3",
+        "text": "iOS",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "color": "rgb(31, 74, 48)",
+        "fontFamily": "Gabarito"
+      },
+      {
+        "tag": "H3",
+        "text": "Android",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "color": "rgb(31, 74, 48)",
+        "fontFamily": "Gabarito"
+      },
+      {
+        "tag": "H3",
+        "text": "Chromebook",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "color": "rgb(31, 74, 48)",
+        "fontFamily": "Gabarito"
+      },
+      {
+        "tag": "H3",
+        "text": "Linux",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "color": "rgb(31, 74, 48)",
+        "fontFamily": "Gabarito"
+      },
+      {
+        "tag": "H2",
+        "text": "Reclaim your time in 3 easy steps.",
+        "fontSize": "56px",
+        "fontWeight": "400",
+        "color": "rgb(31, 74, 48)",
+        "fontFamily": "\"Young Serif\""
+      },
+      {
+        "tag": "H3",
+        "text": "Select your devices",
+        "fontSize": "32px",
+        "fontWeight": "400",
+        "color": "rgb(56, 108, 77)",
+        "fontFamily": "Gabarito"
+      },
+      {
+        "tag": "H3",
+        "text": "Choose what to block",
+        "fontSize": "32px",
+        "fontWeight": "400",
+        "color": "rgb(56, 108, 77)",
+        "fontFamily": "Gabarito"
+      },
+      {
+        "tag": "H3",
+        "text": "Set it and you're free!",
+        "fontSize": "32px",
+        "fontWeight": "400",
+        "color": "rgb(56, 108, 77)",
+        "fontFamily": "Gabarito"
+      },
+      {
+        "tag": "H2",
+        "text": "Features that unblock your life.",
+        "fontSize": "56px",
+        "fontWeight": "400",
+        "color": "rgb(251, 255, 240)",
+        "fontFamily": "\"Young Serif\""
+      },
+      {
+        "tag": "H3",
+        "text": "Block Apps, Websites, or the entire Internet",
+        "fontSize": "32px",
+        "fontWeight": "400",
+        "color": "rgb(251, 255, 240)",
+        "fontFamily": "Gabarito"
+      },
+      {
+        "tag": "H3",
+        "text": "Scheduling",
+        "fontSize": "32px",
+        "fontWeight": "400",
+        "color": "rgb(251, 255, 240)",
+        "fontFamily": "Gabarito"
+      },
+      {
+        "tag": "H3",
+        "text": "Locked Mode",
+        "fontSize": "32px",
+        "fontWeight": "400",
+        "color": "rgb(251, 255, 240)",
+        "fontFamily": "Gabarito"
+      },
+      {
+        "tag": "H3",
+        "text": "Blocklists",
+        "fontSize": "32px",
+        "fontWeight": "400",
+        "color": "rgb(251, 255, 240)",
+        "fontFamily": "Gabarito"
+      },
+      {
+        "tag": "H3",
+        "text": "Ambient Sound for Focus",
+        "fontSize": "32px",
+        "fontWeight": "400",
+        "color": "rgb(251, 255, 240)",
+        "fontFamily": "Gabarito"
+      },
+      {
+        "tag": "H2",
+        "text": "Frequently Asked Questions",
+        "fontSize": "40px",
+        "fontWeight": "400",
+        "color": "rgb(31, 74, 48)",
+        "fontFamily": "\"Young Serif\""
+      },
+      {
+        "tag": "H3",
+        "text": "What makes Freedom different from other focus and screen time apps?",
+        "fontSize": "20px",
+        "fontWeight": "400",
+        "color": "rgb(31, 74, 48)",
+        "fontFamily": "Gabarito"
+      },
+      {
+        "tag": "H3",
+        "text": "Is Freedom free?",
+        "fontSize": "20px",
+        "fontWeight": "400",
+        "color": "rgb(31, 74, 48)",
+        "fontFamily": "Gabarito"
+      },
+      {
+        "tag": "H3",
+        "text": "Does Freedom block both apps and websites?",
+        "fontSize": "20px",
+        "fontWeight": "400",
+        "color": "rgb(31, 74, 48)",
+        "fontFamily": "Gabarito"
+      },
+      {
+        "tag": "H3",
+        "text": "What are some other cool Freedom features I should know about?",
+        "fontSize": "20px",
+        "fontWeight": "400",
+        "color": "rgb(31, 74, 48)",
+        "fontFamily": "Gabarito"
+      },
+      {
+        "tag": "H3",
+        "text": "Why should I believe you? Who else uses Freedom and gets these results?",
+        "fontSize": "20px",
+        "fontWeight": "400",
+        "color": "rgb(31, 74, 48)",
+        "fontFamily": "Gabarito"
+      },
+      {
+        "tag": "H3",
+        "text": "How can I get Freedom for everyone in my company?",
+        "fontSize": "20px",
+        "fontWeight": "400",
+        "color": "rgb(31, 74, 48)",
+        "fontFamily": "Gabarito"
+      },
+      {
+        "tag": "H2",
+        "text": "Make your next hour count.",
+        "fontSize": "56px",
+        "fontWeight": "400",
+        "color": "rgb(31, 74, 48)",
+        "fontFamily": "\"Young Serif\""
+      }
+    ],
+    "landmarks": 15,
+    "landmarkBreakdown": [
+      {
+        "tag": "header",
+        "count": 0
+      },
+      {
+        "tag": "nav",
+        "count": 1
+      },
+      {
+        "tag": "main",
+        "count": 0
+      },
+      {
+        "tag": "footer",
+        "count": 0
+      },
+      {
+        "tag": "aside",
+        "count": 0
+      },
+      {
+        "tag": "section",
+        "count": 14
+      },
+      {
+        "tag": "article",
+        "count": 0
+      },
+      {
+        "tag": "form",
+        "count": 0
+      }
+    ],
+    "header": null,
+    "headerCandidates": [
+      {
+        "tag": "DIV",
+        "cls": "nav w-nav",
+        "top": 24,
+        "height": 59,
+        "position": "absolute",
+        "bg": "rgba(255, 255, 255, 0)",
+        "text": "Features Download Why Freedom LOGIN Features Download Why Freedom START FOR FREE"
+      },
+      {
+        "tag": "DIV",
+        "cls": "header_static",
+        "top": 32,
+        "height": 43,
+        "position": "static",
+        "bg": "rgba(0, 0, 0, 0)",
+        "text": "Features Download Why Freedom LOGIN"
+      },
+      {
+        "tag": "NAV",
+        "cls": "nav_links-wrapper w-nav-menu",
+        "top": 32,
+        "height": 42,
+        "position": "static",
+        "bg": "rgba(255, 255, 255, 0)",
+        "text": "Features Download Why Freedom"
+      },
+      {
+        "tag": "A",
+        "cls": "button-link-white nav_link header-light_nav_link w-nav-link",
+        "top": 32,
+        "height": 42,
+        "position": "relative",
+        "bg": "rgba(0, 0, 0, 0)",
+        "text": "Features"
+      },
+      {
+        "tag": "A",
+        "cls": "button-link-white nav_link header-light_nav_link w-nav-link",
+        "top": 32,
+        "height": 42,
+        "position": "relative",
+        "bg": "rgba(0, 0, 0, 0)",
+        "text": "Download"
+      },
+      {
+        "tag": "A",
+        "cls": "button-link-white nav_link header-light_nav_link w-nav-link",
+        "top": 32,
+        "height": 42,
+        "position": "relative",
+        "bg": "rgba(0, 0, 0, 0)",
+        "text": "Why Freedom"
+      }
+    ],
+    "links": [
+      {
+        "text": "",
+        "ariaLabel": null,
+        "href": "https://freedom.to/",
+        "rect": {
+          "x": 16,
+          "y": 42,
+          "w": 149,
+          "h": 24
+        },
+        "color": "rgb(51, 51, 51)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": "_blank"
+      },
+      {
+        "text": "Features",
+        "ariaLabel": null,
+        "href": "https://freedom.to/features",
+        "rect": {
+          "x": 508,
+          "y": 32,
+          "w": 86,
+          "h": 42
+        },
+        "color": "rgb(251, 255, 240)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "14px",
+        "fontWeight": "500",
+        "radius": "100px",
+        "textDecoration": "none",
+        "target": "_blank"
+      },
+      {
+        "text": "Download",
+        "ariaLabel": null,
+        "href": "https://freedom.to/downloads",
+        "rect": {
+          "x": 598,
+          "y": 32,
+          "w": 95,
+          "h": 42
+        },
+        "color": "rgb(251, 255, 240)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "14px",
+        "fontWeight": "500",
+        "radius": "100px",
+        "textDecoration": "none",
+        "target": "_blank"
+      },
+      {
+        "text": "Why Freedom",
+        "ariaLabel": null,
+        "href": "https://freedom.to/why",
+        "rect": {
+          "x": 697,
+          "y": 32,
+          "w": 120,
+          "h": 42
+        },
+        "color": "rgb(251, 255, 240)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "14px",
+        "fontWeight": "500",
+        "radius": "100px",
+        "textDecoration": "none",
+        "target": "_blank"
+      },
+      {
+        "text": "LOGIN",
+        "ariaLabel": null,
+        "href": "https://freedom.to/log-in",
+        "rect": {
+          "x": 1161,
+          "y": 32,
+          "w": 103,
+          "h": 43
+        },
+        "color": "rgb(251, 255, 240)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "14px",
+        "fontWeight": "500",
+        "radius": "100px",
+        "textDecoration": "none",
+        "target": "_blank"
+      },
+      {
+        "text": "START FOR FREE",
+        "ariaLabel": null,
+        "href": "https://freedom.to/sign-up?utm_campaign=splash_new",
+        "rect": {
+          "x": 861,
+          "y": -87,
+          "w": 208,
+          "h": 56
+        },
+        "color": "rgb(31, 74, 48)",
+        "bg": "rgb(219, 255, 128)",
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "radius": "100px",
+        "textDecoration": "none",
+        "target": null
+      },
+      {
+        "text": "START FOR FREE",
+        "ariaLabel": null,
+        "href": "https://freedom.to/sign-up",
+        "rect": {
+          "x": 584,
+          "y": 515,
+          "w": 208,
+          "h": 56
+        },
+        "color": "rgb(31, 74, 48)",
+        "bg": "rgb(251, 255, 240)",
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "radius": "100px",
+        "textDecoration": "none",
+        "target": null
+      },
+      {
+        "text": "WHY USE FREEDOM?",
+        "ariaLabel": null,
+        "href": "https://freedom.to/why",
+        "rect": {
+          "x": 518,
+          "y": 2480,
+          "w": 244,
+          "h": 58
+        },
+        "color": "rgb(56, 108, 77)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "radius": "100px",
+        "textDecoration": "none",
+        "target": null
+      },
+      {
+        "text": "TRY FOR FREE",
+        "ariaLabel": null,
+        "href": "https://freedom.to/sign-up",
+        "rect": {
+          "x": 545,
+          "y": 3660,
+          "w": 190,
+          "h": 56
+        },
+        "color": "rgb(31, 74, 48)",
+        "bg": "rgb(219, 255, 128)",
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "radius": "100px",
+        "textDecoration": "none",
+        "target": null
+      },
+      {
+        "text": "Read More",
+        "ariaLabel": null,
+        "href": "https://weis2021.econinfosec.org/wp-content/uploads/sites/3/2017/06/WEIS_2017_paper_26.pdf",
+        "rect": {
+          "x": 57,
+          "y": 4541,
+          "w": 76,
+          "h": 26
+        },
+        "color": "rgb(56, 108, 77)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": "_blank"
+      },
+      {
+        "text": "Read More",
+        "ariaLabel": null,
+        "href": "https://www.microsoft.com/en-us/research/publication/how-blocking-distractions-affects-workplace-focus-and-productivity/#:~:text=distractions%20were%20blocked%20with%20software,taking%20breaks%20and%20therefore%2C%20experienced",
+        "rect": {
+          "x": 372,
+          "y": 4541,
+          "w": 76,
+          "h": 26
+        },
+        "color": "rgb(56, 108, 77)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": "_blank"
+      },
+      {
+        "text": "Read More",
+        "ariaLabel": null,
+        "href": "https://academic.oup.com/pnasnexus/article/4/2/pgaf017/8016017",
+        "rect": {
+          "x": 686,
+          "y": 4541,
+          "w": 76,
+          "h": 26
+        },
+        "color": "rgb(56, 108, 77)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": "_blank"
+      },
+      {
+        "text": "Read More",
+        "ariaLabel": null,
+        "href": "https://www.cogitatiopress.com/mediaandcommunication/article/view/8586",
+        "rect": {
+          "x": 1001,
+          "y": 4541,
+          "w": 76,
+          "h": 26
+        },
+        "color": "rgb(56, 108, 77)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": "_blank"
+      },
+      {
+        "text": "Read More",
+        "ariaLabel": null,
+        "href": "https://doi.org/10.1080/03634523.2016.1159317",
+        "rect": {
+          "x": 57,
+          "y": 4851,
+          "w": 76,
+          "h": 26
+        },
+        "color": "rgb(56, 108, 77)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": "_blank"
+      },
+      {
+        "text": "Read More",
+        "ariaLabel": null,
+        "href": "https://doi.org/10.5206/cjsotl-rcacea.2019.1.8002",
+        "rect": {
+          "x": 372,
+          "y": 4851,
+          "w": 76,
+          "h": 26
+        },
+        "color": "rgb(56, 108, 77)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": "_blank"
+      },
+      {
+        "text": "Read More",
+        "ariaLabel": null,
+        "href": "https://nsuworks.nova.edu/fdla-journal/vol8/iss1/9/?utm_source=nsuworks.nova.edu%2Ffdla-journal%2Fvol8%2Fiss1%2F9&utm_medium=PDF&utm_campaign=PDFCoverPages",
+        "rect": {
+          "x": 686,
+          "y": 4851,
+          "w": 76,
+          "h": 26
+        },
+        "color": "rgb(56, 108, 77)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": "_blank"
+      },
+      {
+        "text": "Read More",
+        "ariaLabel": null,
+        "href": "https://doi.org/10.1080/10447318.2024.2431364",
+        "rect": {
+          "x": 1001,
+          "y": 4851,
+          "w": 76,
+          "h": 26
+        },
+        "color": "rgb(56, 108, 77)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": "_blank"
+      },
+      {
+        "text": "DOWNLOAD FOR FREE",
+        "ariaLabel": null,
+        "href": "https://freedom.to/downloads",
+        "rect": {
+          "x": 514,
+          "y": 6739,
+          "w": 252,
+          "h": 56
+        },
+        "color": "rgb(31, 74, 48)",
+        "bg": "rgb(251, 255, 240)",
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "radius": "100px",
+        "textDecoration": "none",
+        "target": "_blank"
+      },
+      {
+        "text": "BE INCREDIBLY PRODUCTIVE",
+        "ariaLabel": null,
+        "href": "https://freedom.to/sign-up",
+        "rect": {
+          "x": 491,
+          "y": 7848,
+          "w": 297,
+          "h": 56
+        },
+        "color": "rgb(31, 74, 48)",
+        "bg": "rgb(219, 255, 128)",
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "radius": "100px",
+        "textDecoration": "none",
+        "target": null
+      },
+      {
+        "text": "GET FREEDOM",
+        "ariaLabel": null,
+        "href": "https://freedom.to/sign-up",
+        "rect": {
+          "x": 543,
+          "y": 12947,
+          "w": 194,
+          "h": 56
+        },
+        "color": "rgb(31, 74, 48)",
+        "bg": "rgb(219, 255, 128)",
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "radius": "100px",
+        "textDecoration": "none",
+        "target": null
+      },
+      {
+        "text": "Freedom Premium",
+        "ariaLabel": null,
+        "href": "https://freedom.to/premium",
+        "rect": {
+          "x": 17,
+          "y": 13305,
+          "w": 300,
+          "h": 17
+        },
+        "color": "rgb(31, 74, 48)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": "_blank"
+      },
+      {
+        "text": "Freedom Forever",
+        "ariaLabel": null,
+        "href": "https://freedom.to/forever",
+        "rect": {
+          "x": 17,
+          "y": 13334,
+          "w": 300,
+          "h": 17
+        },
+        "color": "rgb(31, 74, 48)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": "_blank"
+      },
+      {
+        "text": "Freedom on App Store",
+        "ariaLabel": null,
+        "href": "https://apps.apple.com/us/app/freedom-screen-time-control/id1269788228",
+        "rect": {
+          "x": 17,
+          "y": 13363,
+          "w": 300,
+          "h": 17
+        },
+        "color": "rgb(31, 74, 48)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": "_blank"
+      },
+      {
+        "text": "Freedom on Play Store",
+        "ariaLabel": null,
+        "href": "https://play.google.com/store/apps/details?id=to.freedom.android2",
+        "rect": {
+          "x": 17,
+          "y": 13391,
+          "w": 300,
+          "h": 17
+        },
+        "color": "rgb(31, 74, 48)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": "_blank"
+      },
+      {
+        "text": "For Companies",
+        "ariaLabel": null,
+        "href": "https://freedom.to/teams",
+        "rect": {
+          "x": 17,
+          "y": 13420,
+          "w": 300,
+          "h": 17
+        },
+        "color": "rgb(31, 74, 48)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": "_blank"
+      },
+      {
+        "text": "For Schools",
+        "ariaLabel": null,
+        "href": "https://freedom.to/teams",
+        "rect": {
+          "x": 17,
+          "y": 13449,
+          "w": 300,
+          "h": 17
+        },
+        "color": "rgb(31, 74, 48)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": "_blank"
+      },
+      {
+        "text": "Limit on App Store",
+        "ariaLabel": null,
+        "href": "https://apps.apple.com/us/app/limit-control-the-scroll/id6738286409",
+        "rect": {
+          "x": 17,
+          "y": 13478,
+          "w": 300,
+          "h": 17
+        },
+        "color": "rgb(31, 74, 48)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": "_blank"
+      },
+      {
+        "text": "Get Perks",
+        "ariaLabel": null,
+        "href": "https://freedom.to/perks",
+        "rect": {
+          "x": 333,
+          "y": 13305,
+          "w": 300,
+          "h": 17
+        },
+        "color": "rgb(31, 74, 48)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": "_blank"
+      },
+      {
+        "text": "Give Freedom",
+        "ariaLabel": null,
+        "href": "https://giftup.app/place-order/4df6275b-7b75-4018-08b3-08dc32f38740?platform=hosted",
+        "rect": {
+          "x": 333,
+          "y": 13334,
+          "w": 300,
+          "h": 17
+        },
+        "color": "rgb(31, 74, 48)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": "_blank"
+      },
+      {
+        "text": "Partner With Us",
+        "ariaLabel": null,
+        "href": "https://freedom.to/partners",
+        "rect": {
+          "x": 333,
+          "y": 13363,
+          "w": 300,
+          "h": 17
+        },
+        "color": "rgb(31, 74, 48)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": "_blank"
+      },
+      {
+        "text": "Become an Affiliate",
+        "ariaLabel": null,
+        "href": "https://freedom.to/affiliate",
+        "rect": {
+          "x": 333,
+          "y": 13391,
+          "w": 300,
+          "h": 17
+        },
+        "color": "rgb(31, 74, 48)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": "_blank"
+      },
+      {
+        "text": "Merch Store",
+        "ariaLabel": null,
+        "href": "https://unblockedlife.myshopify.com/",
+        "rect": {
+          "x": 333,
+          "y": 13420,
+          "w": 300,
+          "h": 17
+        },
+        "color": "rgb(31, 74, 48)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": "_blank"
+      },
+      {
+        "text": "Resources",
+        "ariaLabel": null,
+        "href": "https://freedom.to/resources",
+        "rect": {
+          "x": 333,
+          "y": 13478,
+          "w": 300,
+          "h": 17
+        },
+        "color": "rgb(31, 74, 48)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": "_blank"
+      },
+      {
+        "text": "Learn",
+        "ariaLabel": null,
+        "href": "https://support.freedom.to/en/collections/59443-set-up",
+        "rect": {
+          "x": 333,
+          "y": 13535,
+          "w": 300,
+          "h": 17
+        },
+        "color": "rgb(31, 74, 48)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": "_blank"
+      },
+      {
+        "text": "Contact Us",
+        "ariaLabel": null,
+        "href": "https://freedom.to/contact",
+        "rect": {
+          "x": 648,
+          "y": 13305,
+          "w": 300,
+          "h": 17
+        },
+        "color": "rgb(31, 74, 48)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": "_blank"
+      },
+      {
+        "text": "Downloads",
+        "ariaLabel": null,
+        "href": "https://freedom.to/downloads",
+        "rect": {
+          "x": 648,
+          "y": 13334,
+          "w": 300,
+          "h": 17
+        },
+        "color": "rgb(31, 74, 48)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": "_blank"
+      },
+      {
+        "text": "Knowledge Base",
+        "ariaLabel": null,
+        "href": "https://support.freedom.to/en/",
+        "rect": {
+          "x": 648,
+          "y": 13363,
+          "w": 300,
+          "h": 17
+        },
+        "color": "rgb(31, 74, 48)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": "_blank"
+      },
+      {
+        "text": "Troubleshooting",
+        "ariaLabel": null,
+        "href": "https://support.freedom.to/en/collections/59477-troubleshooting",
+        "rect": {
+          "x": 648,
+          "y": 13391,
+          "w": 300,
+          "h": 17
+        },
+        "color": "rgb(31, 74, 48)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": "_blank"
+      },
+      {
+        "text": "How to Block YouTube",
+        "ariaLabel": null,
+        "href": "https://support.freedom.to/en/articles/7880639-how-to-block-youtube",
+        "rect": {
+          "x": 648,
+          "y": 13420,
+          "w": 300,
+          "h": 17
+        },
+        "color": "rgb(31, 74, 48)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": "_blank"
+      },
+      {
+        "text": "How to Block TikTok",
+        "ariaLabel": null,
+        "href": "https://support.freedom.to/en/articles/7880522-how-to-block-tiktok",
+        "rect": {
+          "x": 648,
+          "y": 13449,
+          "w": 300,
+          "h": 17
+        },
+        "color": "rgb(31, 74, 48)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": "_blank"
+      },
+      {
+        "text": "How to Block X (Twitter)",
+        "ariaLabel": null,
+        "href": "https://support.freedom.to/en/articles/7880686-how-to-block-x-twitter",
+        "rect": {
+          "x": 648,
+          "y": 13478,
+          "w": 300,
+          "h": 17
+        },
+        "color": "rgb(31, 74, 48)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": "_blank"
+      },
+      {
+        "text": "How to Block Facebook",
+        "ariaLabel": null,
+        "href": "https://support.freedom.to/en/articles/7880516-how-to-block-facebook",
+        "rect": {
+          "x": 648,
+          "y": 13507,
+          "w": 300,
+          "h": 17
+        },
+        "color": "rgb(31, 74, 48)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": "_blank"
+      },
+      {
+        "text": "How to Block Instagram",
+        "ariaLabel": null,
+        "href": "https://support.freedom.to/en/articles/7880433-how-to-block-instagram",
+        "rect": {
+          "x": 648,
+          "y": 13535,
+          "w": 300,
+          "h": 17
+        },
+        "color": "rgb(31, 74, 48)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": "_blank"
+      },
+      {
+        "text": "About Us",
+        "ariaLabel": null,
+        "href": "https://freedom.to/about",
+        "rect": {
+          "x": 964,
+          "y": 13305,
+          "w": 300,
+          "h": 17
+        },
+        "color": "rgb(31, 74, 48)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": "_blank"
+      },
+      {
+        "text": "Blog",
+        "ariaLabel": null,
+        "href": "https://freedom.to/blog/",
+        "rect": {
+          "x": 964,
+          "y": 13334,
+          "w": 300,
+          "h": 17
+        },
+        "color": "rgb(31, 74, 48)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": "_blank"
+      },
+      {
+        "text": "Podcast",
+        "ariaLabel": null,
+        "href": "https://creators.spotify.com/pod/profile/freedom-matters/",
+        "rect": {
+          "x": 964,
+          "y": 13363,
+          "w": 300,
+          "h": 17
+        },
+        "color": "rgb(31, 74, 48)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": "_blank"
+      },
+      {
+        "text": "Careers",
+        "ariaLabel": null,
+        "href": "https://freedom.to/careers",
+        "rect": {
+          "x": 964,
+          "y": 13391,
+          "w": 300,
+          "h": 17
+        },
+        "color": "rgb(31, 74, 48)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": "_blank"
+      },
+      {
+        "text": "Press",
+        "ariaLabel": null,
+        "href": "https://freedom.to/press",
+        "rect": {
+          "x": 964,
+          "y": 13420,
+          "w": 300,
+          "h": 17
+        },
+        "color": "rgb(31, 74, 48)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": "_blank"
+      },
+      {
+        "text": "",
+        "ariaLabel": null,
+        "href": "https://www.linkedin.com/company/frdm",
+        "rect": {
+          "x": 17,
+          "y": 13592,
+          "w": 32,
+          "h": 33
+        },
+        "color": "rgb(0, 0, 238)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "radius": "8px",
+        "textDecoration": "underline",
+        "target": "_blank"
+      },
+      {
+        "text": "",
+        "ariaLabel": null,
+        "href": "https://www.facebook.com/freedomapp/",
+        "rect": {
+          "x": 57,
+          "y": 13592,
+          "w": 32,
+          "h": 33
+        },
+        "color": "rgb(0, 0, 238)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "radius": "8px",
+        "textDecoration": "underline",
+        "target": "_blank"
+      },
+      {
+        "text": "",
+        "ariaLabel": null,
+        "href": "https://instagram.com/freedom.to",
+        "rect": {
+          "x": 97,
+          "y": 13592,
+          "w": 32,
+          "h": 33
+        },
+        "color": "rgb(0, 0, 238)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "radius": "8px",
+        "textDecoration": "underline",
+        "target": "_blank"
+      },
+      {
+        "text": "",
+        "ariaLabel": null,
+        "href": "https://www.youtube.com/c/Freedomapp",
+        "rect": {
+          "x": 137,
+          "y": 13592,
+          "w": 32,
+          "h": 33
+        },
+        "color": "rgb(0, 0, 238)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "radius": "8px",
+        "textDecoration": "underline",
+        "target": "_blank"
+      },
+      {
+        "text": "",
+        "ariaLabel": null,
+        "href": "https://soundcloud.com/freedom_matters",
+        "rect": {
+          "x": 177,
+          "y": 13592,
+          "w": 32,
+          "h": 33
+        },
+        "color": "rgb(0, 0, 238)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "radius": "8px",
+        "textDecoration": "underline",
+        "target": "_blank"
+      },
+      {
+        "text": "",
+        "ariaLabel": null,
+        "href": "https://x.com/freedom",
+        "rect": {
+          "x": 217,
+          "y": 13592,
+          "w": 32,
+          "h": 33
+        },
+        "color": "rgb(0, 0, 238)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "radius": "8px",
+        "textDecoration": "underline",
+        "target": "_blank"
+      },
+      {
+        "text": "",
+        "ariaLabel": null,
+        "href": "https://www.pinterest.com/freedomapp/",
+        "rect": {
+          "x": 257,
+          "y": 13592,
+          "w": 32,
+          "h": 33
+        },
+        "color": "rgb(0, 0, 238)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "radius": "8px",
+        "textDecoration": "underline",
+        "target": "_blank"
+      },
+      {
+        "text": "",
+        "ariaLabel": null,
+        "href": "https://medium.com/freedom-matters",
+        "rect": {
+          "x": 297,
+          "y": 13592,
+          "w": 32,
+          "h": 33
+        },
+        "color": "rgb(0, 0, 238)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "radius": "8px",
+        "textDecoration": "underline",
+        "target": "_blank"
+      },
+      {
+        "text": "BACK TO THE TOP",
+        "ariaLabel": null,
+        "href": "https://freedom.to/#hero",
+        "rect": {
+          "x": 1097,
+          "y": 13592,
+          "w": 166,
+          "h": 33
+        },
+        "color": "rgb(56, 108, 77)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "14px",
+        "fontWeight": "500",
+        "radius": "8px",
+        "textDecoration": "none",
+        "target": null
+      },
+      {
+        "text": "Privacy Policy",
+        "ariaLabel": null,
+        "href": "https://freedom.to/privacy",
+        "rect": {
+          "x": 577,
+          "y": 13669,
+          "w": 84,
+          "h": 17
+        },
+        "color": "rgb(31, 74, 48)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": null
+      },
+      {
+        "text": "Terms of Use",
+        "ariaLabel": null,
+        "href": "https://freedom.to/terms",
+        "rect": {
+          "x": 694,
+          "y": 13669,
+          "w": 79,
+          "h": 17
+        },
+        "color": "rgb(31, 74, 48)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": "_blank"
+      },
+      {
+        "text": "Created by",
+        "ariaLabel": null,
+        "href": "https://www.atomsixstudio.com/pt-br",
+        "rect": {
+          "x": 1164,
+          "y": 13665,
+          "w": 99,
+          "h": 24
+        },
+        "color": "rgb(0, 0, 238)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": "_blank"
+      }
+    ],
+    "linkCount": 89,
+    "buttons": [],
+    "forms": [],
+    "inputCount": 0,
+    "palette": {
+      "textColors": [
+        {
+          "value": "rgb(31, 74, 48)",
+          "count": 619
+        },
+        {
+          "value": "rgb(251, 255, 240)",
+          "count": 26
+        },
+        {
+          "value": "rgb(56, 108, 77)",
+          "count": 25
+        },
+        {
+          "value": "rgb(0, 0, 238)",
+          "count": 18
+        },
+        {
+          "value": "rgb(255, 255, 255)",
+          "count": 10
+        },
+        {
+          "value": "rgb(51, 51, 51)",
+          "count": 4
+        },
+        {
+          "value": "rgb(248, 173, 23)",
+          "count": 4
+        },
+        {
+          "value": "rgb(90, 197, 250)",
+          "count": 3
+        },
+        {
+          "value": "rgb(232, 134, 92)",
+          "count": 2
+        }
+      ],
+      "backgrounds": [
+        {
+          "value": "rgba(255, 255, 255, 0.8)",
+          "count": 33
+        },
+        {
+          "value": "rgb(31, 74, 48)",
+          "count": 19
+        },
+        {
+          "value": "rgb(56, 108, 77)",
+          "count": 9
+        },
+        {
+          "value": "rgb(251, 255, 240)",
+          "count": 8
+        },
+        {
+          "value": "rgba(56, 108, 77, 0.1)",
+          "count": 8
+        },
+        {
+          "value": "rgb(219, 255, 128)",
+          "count": 6
+        },
+        {
+          "value": "rgb(255, 255, 255)",
+          "count": 4
+        },
+        {
+          "value": "rgba(255, 255, 255, 0)",
+          "count": 2
+        },
+        {
+          "value": "rgba(0, 0, 0, 0.2)",
+          "count": 2
+        },
+        {
+          "value": "rgba(255, 255, 255, 0.2)",
+          "count": 2
+        },
+        {
+          "value": "rgb(244, 246, 238)",
+          "count": 1
+        }
+      ],
+      "backgroundImages": [
+        {
+          "value": "url(\"https://cdn.prod.website-files.com/68c1724cc1eae0d50ce78c99/68c206ccce7c0b31f09d341f_texture.avif\"), linear-gradien",
+          "count": 1
+        },
+        {
+          "value": "url(\"https://cdn.prod.website-files.com/68c1724cc1eae0d50ce78c99%2F68c48031c738b4051c5830a3_0_Conversation_Talking_3840x",
+          "count": 1
+        },
+        {
+          "value": "url(\"https://cdn.prod.website-files.com/68c1724cc1eae0d50ce78c99%2F68c480238478bec5c6c64d6d_1165075_Woman_Hand_3840x2160",
+          "count": 1
+        },
+        {
+          "value": "url(\"https://cdn.prod.website-files.com/68c1724cc1eae0d50ce78c99%2F68c46531be65a50c8d8bb3bf_0_Successful_Man_3840x2160%2",
+          "count": 1
+        },
+        {
+          "value": "url(\"https://cdn.prod.website-files.com/68c1724cc1eae0d50ce78c99%2F68c844fc2f12b32785820332_5397021_Coll_wavebreak_Peopl",
+          "count": 1
+        },
+        {
+          "value": "url(\"https://cdn.prod.website-files.com/68c1724cc1eae0d50ce78c99/690e430ffa220bebefe0a0ea_home_devices_mobile_bg.webp\")",
+          "count": 1
+        }
+      ],
+      "borderColors": [
+        {
+          "value": "rgba(31, 74, 48, 0.1)",
+          "count": 8
+        },
+        {
+          "value": "rgba(0, 0, 0, 0)",
+          "count": 8
+        },
+        {
+          "value": "rgba(56, 108, 77, 0.1)",
+          "count": 8
+        },
+        {
+          "value": "rgba(31, 74, 48, 0)",
+          "count": 7
+        },
+        {
+          "value": "rgba(56, 108, 77, 0.2)",
+          "count": 2
+        }
+      ]
+    },
+    "typography": {
+      "families": [
+        {
+          "value": "Gabarito",
+          "count": 684
+        },
+        {
+          "value": "Young Serif",
+          "count": 27
+        }
+      ],
+      "sizes": [
+        {
+          "value": "16px",
+          "count": 504
+        },
+        {
+          "value": "14px",
+          "count": 87
+        },
+        {
+          "value": "24px",
+          "count": 34
+        },
+        {
+          "value": "12px",
+          "count": 32
+        },
+        {
+          "value": "20px",
+          "count": 12
+        },
+        {
+          "value": "32px",
+          "count": 11
+        },
+        {
+          "value": "56px",
+          "count": 10
+        },
+        {
+          "value": "80px",
+          "count": 5
+        },
+        {
+          "value": "40px",
+          "count": 5
+        },
+        {
+          "value": "64px",
+          "count": 4
+        },
+        {
+          "value": "68px",
+          "count": 3
+        },
+        {
+          "value": "48px",
+          "count": 3
+        },
+        {
+          "value": "11px",
+          "count": 1
+        }
+      ],
+      "weights": [
+        {
+          "value": "400",
+          "count": 613
+        },
+        {
+          "value": "500",
+          "count": 91
+        },
+        {
+          "value": "700",
+          "count": 7
+        }
+      ],
+      "h1": {
+        "fontFamily": "\"Young Serif\", Arial, sans-serif",
+        "fontSize": "80px",
+        "fontWeight": "400",
+        "lineHeight": "80px",
+        "letterSpacing": "-0.8px",
+        "color": "rgb(251, 255, 240)"
+      },
+      "body": {
+        "fontFamily": "Gabarito, Arial, sans-serif",
+        "fontSize": "16px",
+        "lineHeight": "19.2px",
+        "color": "rgb(31, 74, 48)",
+        "backgroundColor": "rgb(251, 255, 240)"
+      }
+    },
+    "shape": {
+      "radii": [
+        {
+          "value": "10px",
+          "count": 32
+        },
+        {
+          "value": "100px",
+          "count": 27
+        },
+        {
+          "value": "16px",
+          "count": 18
+        },
+        {
+          "value": "8px",
+          "count": 9
+        },
+        {
+          "value": "0px 0px 80px 80px",
+          "count": 1
+        }
+      ],
+      "shadows": [],
+      "maxWidths": [
+        {
+          "value": "100%",
+          "count": 34
+        },
+        {
+          "value": "365px",
+          "count": 5
+        },
+        {
+          "value": "770px",
+          "count": 2
+        },
+        {
+          "value": "600px",
+          "count": 2
+        },
+        {
+          "value": "900px",
+          "count": 1
+        },
+        {
+          "value": "800px",
+          "count": 1
+        },
+        {
+          "value": "7014px",
+          "count": 1
+        },
+        {
+          "value": "780px",
+          "count": 1
+        },
+        {
+          "value": "714px",
+          "count": 1
+        },
+        {
+          "value": "1064px",
+          "count": 1
+        },
+        {
+          "value": "366px",
+          "count": 1
+        },
+        {
+          "value": "326px",
+          "count": 1
+        }
+      ],
+      "gaps": [
+        {
+          "value": "24px",
+          "count": 62
+        },
+        {
+          "value": "16px",
+          "count": 56
+        },
+        {
+          "value": "8px",
+          "count": 11
+        },
+        {
+          "value": "4px",
+          "count": 4
+        },
+        {
+          "value": "12px",
+          "count": 4
+        },
+        {
+          "value": "48px",
+          "count": 3
+        },
+        {
+          "value": "40px",
+          "count": 2
+        },
+        {
+          "value": "0px",
+          "count": 1
+        },
+        {
+          "value": "79px",
+          "count": 1
+        },
+        {
+          "value": "6px",
+          "count": 1
+        },
+        {
+          "value": "10px",
+          "count": 1
+        },
+        {
+          "value": "180px",
+          "count": 1
+        }
+      ]
+    },
+    "cssVariables": {
+      "root": {
+        "--freedom--brand--focus-mist": "#fbfff0",
+        "--freedom--brand--deep-work": "#1f4a30",
+        "--freedom--brand--concentration": "#386c4d",
+        "--freedom--lime-light--300": "#dbff80",
+        "--transparent": "#fff0",
+        "--freedom--momentum-orange--200": "#e8865c",
+        "--freedom--clarity-blue--300": "#5ac5fa",
+        "--freedom--intent-glow--300": "#f8ad17",
+        "--freedom--brand--white": "white",
+        "--freedom--brand--digital-detox": "#92c181",
+        "--freedom--brand--grounded-flow": "#7d9f76",
+        "--freedom--momentum-orange--300": "#f77d4d"
+      },
+      "body": {}
+    },
+    "cssVariableCount": 16,
+    "sections": [
+      {
+        "top": 0,
+        "height": 794,
+        "heading": "Block distractions, unblock your life",
+        "text": "Block distractions, unblock your life START FOR FREE",
+        "bg": "rgb(31, 74, 48)",
+        "bgImage": false,
+        "bgVideo": false,
+        "id": "hero",
+        "cls": "home_hero-v2"
+      },
+      {
+        "top": 794,
+        "height": 172,
+        "heading": null,
+        "text": "As seen in",
+        "bg": "rgba(0, 0, 0, 0)",
+        "bgImage": false,
+        "bgVideo": false,
+        "id": null,
+        "cls": "logos"
+      },
+      {
+        "top": 966,
+        "height": 757,
+        "heading": "Whether that’s work, hobbies, or just a moment of calm.",
+        "text": "Freedom lets you focus on what truly matters. Whether that’s work, hobbies, or just a moment of calm.",
+        "bg": "rgba(0, 0, 0, 0)",
+        "bgImage": false,
+        "bgVideo": false,
+        "id": null,
+        "cls": "home_hand"
+      },
+      {
+        "top": 1723,
+        "height": 935,
+        "heading": "Rated 5 stars by creators, learners, and teams. Loved by remarkable minds.",
+        "text": "Rated 5 stars by creators, learners, and teams. Loved by remarkable minds. Best Blocker! “Hands down the best blocker that I’ve used. Hard to bypass and no glit",
+        "bg": "rgba(0, 0, 0, 0)",
+        "bgImage": false,
+        "bgVideo": false,
+        "id": null,
+        "cls": "home_rate"
+      },
+      {
+        "top": 2658,
+        "height": 574,
+        "heading": "Real Focus. Real Productivity. Real Results.",
+        "text": "Real Focus. Real Productivity. Real Results. 4M+ people block distractions with Freedom +2.5 hrs of focused time gained every day 96% of users said they were mo",
+        "bg": "rgba(0, 0, 0, 0)",
+        "bgImage": false,
+        "bgVideo": false,
+        "id": null,
+        "cls": "home_numbers"
+      },
+      {
+        "top": 3233,
+        "height": 680,
+        "heading": "increasing productivity",
+        "text": "Freedom is perfect for increasing productivity building new habits improving relationships TRY FOR FREE",
+        "bg": "rgba(0, 0, 0, 0)",
+        "bgImage": false,
+        "bgVideo": true,
+        "id": null,
+        "cls": "home_perfect"
+      },
+      {
+        "top": 3913,
+        "height": 1100,
+        "heading": "It’s a science-backed tool for high-impact work.",
+        "text": "Freedom isn’t just an app. It’s a science-backed tool for high-impact work. This study found 22% higher hourly earnings when the Freedom app was used. Read More",
+        "bg": "rgba(0, 0, 0, 0)",
+        "bgImage": false,
+        "bgVideo": false,
+        "id": null,
+        "cls": "home_cases"
+      },
+      {
+        "top": 5661,
+        "height": 716,
+        "heading": "One session. All devices. Zero distractions.",
+        "text": "One session. All devices. Zero distractions.",
+        "bg": "rgb(251, 255, 240)",
+        "bgImage": false,
+        "bgVideo": false,
+        "id": null,
+        "cls": "home_devices"
+      },
+      {
+        "top": 6376,
+        "height": 539,
+        "heading": "Freedom is available on",
+        "text": "Freedom is available on MacOS Windows iOS Android Chromebook Linux DOWNLOAD FOR FREE",
+        "bg": "rgb(219, 255, 128)",
+        "bgImage": false,
+        "bgVideo": false,
+        "id": null,
+        "cls": "home_down"
+      },
+      {
+        "top": 6915,
+        "height": 1109,
+        "heading": "Reclaim your time in 3 easy steps.",
+        "text": "Reclaim your time in 3 easy steps. 1 Select your devices Phone, tablet, laptop, or all three. Freedom syncs them all. 2 Choose what to block Apps, websites, or ",
+        "bg": "rgb(244, 246, 238)",
+        "bgImage": false,
+        "bgVideo": false,
+        "id": null,
+        "cls": "home_steps"
+      },
+      {
+        "top": 8024,
+        "height": 3803,
+        "heading": "Features that unblock your life.",
+        "text": "Features that unblock your life. Block Apps, Websites, or the entire Internet Whether it's Instagram, TikTok, ESPN, or YouTube, block an unlimited number of dis",
+        "bg": "rgb(56, 108, 77)",
+        "bgImage": false,
+        "bgVideo": false,
+        "id": null,
+        "cls": "home_feats"
+      },
+      {
+        "top": 11827,
+        "height": 788,
+        "heading": "Frequently Asked Questions",
+        "text": "Frequently Asked Questions What makes Freedom different from other focus and screen time apps? Is Freedom free? Does Freedom block both apps and websites? What ",
+        "bg": "rgb(255, 255, 255)",
+        "bgImage": false,
+        "bgVideo": false,
+        "id": null,
+        "cls": "faq"
+      },
+      {
+        "top": 12615,
+        "height": 568,
+        "heading": "Make your next hour count.",
+        "text": "Make your next hour count. GET FREEDOM",
+        "bg": "rgb(251, 255, 240)",
+        "bgImage": false,
+        "bgVideo": false,
+        "id": null,
+        "cls": "cta"
+      },
+      {
+        "top": 13183,
+        "height": 587,
+        "heading": null,
+        "text": "Get Started Freedom Premium Freedom Forever Freedom on App Store Freedom on Play Store For Companies For Schools Limit on App Store Do More Get Perks Give Freed",
+        "bg": "rgb(251, 255, 240)",
+        "bgImage": false,
+        "bgVideo": false,
+        "id": null,
+        "cls": "footer_default"
+      }
+    ],
+    "videos": [
+      {
+        "src": "https://cdn.prod.website-files.com/68c1724cc1eae0d50ce78c99%2F68c48031c738b4051c5830a3_0_Conversation_Talking_3840x2020%20%281%29-transcode.mp4",
+        "autoplay": true,
+        "loop": true,
+        "muted": true,
+        "poster": false
+      },
+      {
+        "src": "https://cdn.prod.website-files.com/68c1724cc1eae0d50ce78c99%2F68c480238478bec5c6c64d6d_1165075_Woman_Hand_3840x2160%20%281%29-transcode.mp4",
+        "autoplay": true,
+        "loop": true,
+        "muted": true,
+        "poster": false
+      },
+      {
+        "src": "https://cdn.prod.website-files.com/68c1724cc1eae0d50ce78c99%2F68c46531be65a50c8d8bb3bf_0_Successful_Man_3840x2160%20%281%29-transcode.mp4",
+        "autoplay": true,
+        "loop": true,
+        "muted": true,
+        "poster": false
+      },
+      {
+        "src": "https://cdn.prod.website-files.com/68c1724cc1eae0d50ce78c99%2F68c844fc2f12b32785820332_5397021_Coll_wavebreak_People_1920x1080%20%281%29-transcode.mp4",
+        "autoplay": true,
+        "loop": true,
+        "muted": true,
+        "poster": false
+      }
+    ],
+    "images": {
+      "total": 129,
+      "missingAlt": 0,
+      "emptyAlt": 50,
+      "decorativeSvg": 18
+    },
+    "a11y": {
+      "skipLink": false,
+      "htmlLang": "en",
+      "h1Count": 1,
+      "headingsOrder": [
+        "H1",
+        "H2",
+        "H2",
+        "H2",
+        "H2",
+        "H2",
+        "H2",
+        "H2",
+        "H2",
+        "H2",
+        "H2",
+        "H3",
+        "H3",
+        "H3",
+        "H3",
+        "H3",
+        "H3",
+        "H2",
+        "H3",
+        "H3",
+        "H3",
+        "H2",
+        "H3",
+        "H3",
+        "H3",
+        "H3",
+        "H3",
+        "H2",
+        "H3",
+        "H3",
+        "H3",
+        "H3",
+        "H3",
+        "H3",
+        "H2"
+      ],
+      "unnamedLinks": 0,
+      "unnamedButtons": 0,
+      "inputsWithoutLabel": 0,
+      "ariaHiddenFocusable": 0,
+      "focusableCount": 67
+    },
+    "contentOutline": [
+      {
+        "tag": "H1",
+        "text": "Block distractions, unblock your life"
+      },
+      {
+        "tag": "H2",
+        "text": "Whether that’s work, hobbies, or just a moment of calm."
+      },
+      {
+        "tag": "H2",
+        "text": "Rated 5 stars by creators, learners, and teams. Loved by remarkable minds."
+      },
+      {
+        "tag": "H2",
+        "text": "Real Focus. Real Productivity. Real Results."
+      },
+      {
+        "tag": "H2",
+        "text": "increasing productivity"
+      },
+      {
+        "tag": "H2",
+        "text": "building new habits"
+      },
+      {
+        "tag": "H2",
+        "text": "improving relationships"
+      },
+      {
+        "tag": "H2",
+        "text": "It’s a science-backed tool for high-impact work."
+      },
+      {
+        "tag": "H2",
+        "text": "Now it’s your turn."
+      },
+      {
+        "tag": "H2",
+        "text": "One session. All devices. Zero distractions."
+      },
+      {
+        "tag": "H2",
+        "text": "Freedom is available on"
+      },
+      {
+        "tag": "H3",
+        "text": "MacOS"
+      },
+      {
+        "tag": "H3",
+        "text": "Windows"
+      },
+      {
+        "tag": "H3",
+        "text": "iOS"
+      },
+      {
+        "tag": "H3",
+        "text": "Android"
+      },
+      {
+        "tag": "H3",
+        "text": "Chromebook"
+      },
+      {
+        "tag": "H3",
+        "text": "Linux"
+      },
+      {
+        "tag": "H2",
+        "text": "Reclaim your time in 3 easy steps."
+      },
+      {
+        "tag": "H3",
+        "text": "Select your devices"
+      },
+      {
+        "tag": "H3",
+        "text": "Choose what to block"
+      },
+      {
+        "tag": "H3",
+        "text": "Set it and you're free!"
+      },
+      {
+        "tag": "H2",
+        "text": "Features that unblock your life."
+      },
+      {
+        "tag": "H3",
+        "text": "Block Apps, Websites, or the entire Internet"
+      },
+      {
+        "tag": "H3",
+        "text": "Scheduling"
+      },
+      {
+        "tag": "H3",
+        "text": "Locked Mode"
+      },
+      {
+        "tag": "H3",
+        "text": "Blocklists"
+      },
+      {
+        "tag": "H3",
+        "text": "Ambient Sound for Focus"
+      },
+      {
+        "tag": "H2",
+        "text": "Frequently Asked Questions"
+      },
+      {
+        "tag": "H3",
+        "text": "What makes Freedom different from other focus and screen time apps?"
+      },
+      {
+        "tag": "H3",
+        "text": "Is Freedom free?"
+      },
+      {
+        "tag": "H3",
+        "text": "Does Freedom block both apps and websites?"
+      },
+      {
+        "tag": "H3",
+        "text": "What are some other cool Freedom features I should know about?"
+      },
+      {
+        "tag": "H3",
+        "text": "Why should I believe you? Who else uses Freedom and gets these results?"
+      },
+      {
+        "tag": "H3",
+        "text": "How can I get Freedom for everyone in my company?"
+      },
+      {
+        "tag": "H2",
+        "text": "Make your next hour count."
+      }
+    ]
+  }
+}

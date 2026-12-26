@@ -10,6 +10,8 @@ import { PersistentSettingsStore, type SettingsStore } from '../../application/s
 import type { CameraService } from '../../domain/camera';
 import type { PersistenceRepository } from '../../domain/persistence';
 import { CameraProvider } from './CameraProvider';
+import { userDbName } from '../../lib/user-db';
+import { AppServicesPresentContext } from './app-services-context';
 import { DataChangeBus } from './persistence-context';
 import { PersistenceProvider } from './PersistenceProvider';
 import { SessionProvider } from './SessionProvider';
@@ -17,6 +19,8 @@ import { SettingsProvider } from './SettingsProvider';
 
 export interface AppProvidersProps {
   children: ReactNode;
+  /** Authenticated account id; namespaces local IndexedDB per user (PRIVACY_ARCHITECTURE §3). */
+  userId?: string | null;
   cameraService?: CameraService;
   settingsStore?: SettingsStore;
   audioService?: AudioService;
@@ -48,6 +52,7 @@ interface AppServices {
  */
 export function AppProviders({
   children,
+  userId,
   cameraService,
   settingsStore,
   audioService,
@@ -73,7 +78,11 @@ export function AppProviders({
       resolveGate();
     };
     const camera = cameraService ?? new BrowserCameraService();
-    const repo = repository ?? new IndexedDbPersistenceRepository({ now: nowFn });
+    // Per-account local history: one IndexedDB database per authenticated user.
+    const dbName = userId ? userDbName(userId) : undefined;
+    const repo =
+      repository ??
+      new IndexedDbPersistenceRepository({ now: nowFn, ...(dbName ? { dbName } : {}) });
     const store = settingsStore ?? new PersistentSettingsStore({ repository: repo, now: nowFn });
     const audio = audioService ?? new WebAudioService();
     const privacy = privacyService ?? new PrivacyService({ repository: repo, now: nowFn });
@@ -114,22 +123,24 @@ export function AppProviders({
   });
 
   return (
-    <PersistenceProvider
-      repository={services.repository}
-      privacy={services.privacy}
-      store={services.store}
-      manager={services.manager}
-      bus={services.bus}
-      now={services.now}
-      onInitialAttempted={services.resolveInitGate}
-    >
-      <CameraProvider service={services.camera}>
-        <SettingsProvider store={services.store}>
-          <SessionProvider manager={services.manager} audioService={services.audio}>
-            {children}
-          </SessionProvider>
-        </SettingsProvider>
-      </CameraProvider>
-    </PersistenceProvider>
+    <AppServicesPresentContext.Provider value={true}>
+      <PersistenceProvider
+        repository={services.repository}
+        privacy={services.privacy}
+        store={services.store}
+        manager={services.manager}
+        bus={services.bus}
+        now={services.now}
+        onInitialAttempted={services.resolveInitGate}
+      >
+        <CameraProvider service={services.camera}>
+          <SettingsProvider store={services.store}>
+            <SessionProvider manager={services.manager} audioService={services.audio}>
+              {children}
+            </SessionProvider>
+          </SettingsProvider>
+        </CameraProvider>
+      </PersistenceProvider>
+    </AppServicesPresentContext.Provider>
   );
 }

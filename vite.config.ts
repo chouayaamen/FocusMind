@@ -1,37 +1,33 @@
-import { defineConfig } from 'vite';
+import { defineConfig, loadEnv } from 'vite';
 import react from '@vitejs/plugin-react';
 import tailwindcss from '@tailwindcss/vite';
 
-// Strict local-only CSP from ADR-0005. A production static host MUST serve these headers
-// on every response (HTML, JS, worker, WASM, models); Vite preview applies them locally.
-const STRICT_CSP = [
-  "default-src 'self'",
-  "script-src 'self' 'wasm-unsafe-eval'",
-  "worker-src 'self'",
-  "connect-src 'self'",
-  "img-src 'self' data: blob:",
-  "style-src 'self' 'unsafe-inline'",
-  "media-src 'self' blob:",
-  "object-src 'none'",
-  "base-uri 'self'",
-  "form-action 'none'",
-  "frame-ancestors 'none'",
-].join('; ');
+// Strict local-only CSP from ADR-0005, extended with the exact configured Supabase origin
+// for cloud identity only (AUTH_ARCHITECTURE §6). A production static host MUST serve these
+// headers on every response (HTML, JS, worker, WASM, models); Vite preview applies them locally.
+function buildCsp(options: { dev: boolean; supabaseOrigin: string | null }): string {
+  const connect = ["'self'"];
+  if (options.dev) connect.push('ws://127.0.0.1:5173');
+  if (options.supabaseOrigin) connect.push(options.supabaseOrigin);
 
-// Development only: Vite injects the React Refresh preamble inline and uses an HMR WebSocket.
-const DEV_CSP = [
-  "default-src 'self'",
-  "script-src 'self' 'wasm-unsafe-eval' 'unsafe-inline'",
-  "worker-src 'self'",
-  "connect-src 'self' ws://127.0.0.1:5173",
-  "img-src 'self' data: blob:",
-  "style-src 'self' 'unsafe-inline'",
-  "media-src 'self' blob:",
-  "object-src 'none'",
-  "base-uri 'self'",
-  "form-action 'none'",
-  "frame-ancestors 'none'",
-].join('; ');
+  const parts = [
+    "default-src 'self'",
+    options.dev
+      ? "script-src 'self' 'wasm-unsafe-eval' 'unsafe-inline'"
+      : "script-src 'self' 'wasm-unsafe-eval'",
+    "worker-src 'self'",
+    `connect-src ${connect.join(' ')}`,
+    "img-src 'self' data: blob:",
+    "font-src 'self' data:",
+    "style-src 'self' 'unsafe-inline'",
+    "media-src 'self' blob:",
+    "object-src 'none'",
+    "base-uri 'self'",
+    "form-action 'none'",
+    "frame-ancestors 'none'",
+  ];
+  return parts.join('; ');
+}
 
 function securityHeaders(csp: string): Record<string, string> {
   return {
@@ -45,23 +41,39 @@ function securityHeaders(csp: string): Record<string, string> {
   };
 }
 
-// FocusMind AI — production app (Phase 5).
-export default defineConfig({
-  plugins: [react(), tailwindcss()],
-  server: {
-    host: '127.0.0.1',
-    port: 5173,
-    strictPort: true,
-    headers: securityHeaders(DEV_CSP),
-  },
-  preview: {
-    host: '127.0.0.1',
-    port: 4173,
-    strictPort: true,
-    headers: securityHeaders(STRICT_CSP),
-  },
-  build: {
-    target: 'es2022',
-    sourcemap: false,
-  },
+function supabaseOriginFromEnv(raw: string | undefined): string | null {
+  if (!raw) return null;
+  try {
+    const parsed = new URL(raw.trim());
+    if (parsed.protocol !== 'https:' && parsed.protocol !== 'http:') return null;
+    return parsed.origin;
+  } catch {
+    return null;
+  }
+}
+
+// FocusMind AI — production app.
+export default defineConfig(({ mode }) => {
+  const env = loadEnv(mode, process.cwd(), '');
+  const supabaseOrigin = supabaseOriginFromEnv(env.VITE_SUPABASE_URL);
+
+  return {
+    plugins: [react(), tailwindcss()],
+    server: {
+      host: '127.0.0.1',
+      port: 5173,
+      strictPort: true,
+      headers: securityHeaders(buildCsp({ dev: true, supabaseOrigin })),
+    },
+    preview: {
+      host: '127.0.0.1',
+      port: 4173,
+      strictPort: true,
+      headers: securityHeaders(buildCsp({ dev: false, supabaseOrigin })),
+    },
+    build: {
+      target: 'es2022',
+      sourcemap: false,
+    },
+  };
 });

@@ -1,13 +1,19 @@
 import { BrowserRouter } from 'react-router-dom';
 import { AppRoutes } from './app/router';
-import { AppProviders } from './app/providers/AppProviders';
+import { ThemeProvider } from './app/providers/ThemeProvider';
+import { AuthProvider } from './app/providers/AuthProvider';
+import { ToastProvider } from './components/ui/toast';
 
 export function App() {
   return (
     <BrowserRouter>
-      <AppProviders>
-        <AppRoutes />
-      </AppProviders>
+      <ThemeProvider>
+        <AuthProvider>
+          <ToastProvider>
+            <AppRoutes />
+          </ToastProvider>
+        </AuthProvider>
+      </ThemeProvider>
     </BrowserRouter>
   );
 }

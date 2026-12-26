@@ -1,9 +1,9 @@
 {
   "name": "focusmind-ai",
   "private": true,
-  "version": "1.0.0",
+  "version": "2.0.0",
   "type": "module",
-  "description": "FocusMind AI - local-first study companion (v1.0.0 release candidate, QA and documentation)",
+  "description": "FocusMind AI - private, local-first focus companion with cloud identity, adaptive themes and redesigned product experience",
   "scripts": {
     "prepare-assets": "node scripts/prepare-assets.mjs",
     "dev": "vite",
@@ -18,7 +18,10 @@
     "check": "npm run typecheck && npm run lint && npm run test && npm run build"
   },
   "dependencies": {
+    "@fontsource-variable/inter": "6.0.0",
+    "@fontsource-variable/jetbrains-mono": "6.0.0",
     "@mediapipe/tasks-vision": "1.5.0",
+    "@supabase/supabase-js": "2.121.0",
     "clsx": "2.1.1",
     "lucide-react": "1.96.0",
     "react": "19.3.1",

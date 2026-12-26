@@ -1,0 +1,316 @@
+{
+  "base": "http://127.0.0.1:4173",
+  "when": "2026-12-26T00:48:00.957Z",
+  "total": 61,
+  "failed": 0,
+  "results": [
+    {
+      "name": "public / has one h1",
+      "ok": true,
+      "detail": "h1=1"
+    },
+    {
+      "name": "landing h1 copy",
+      "ok": true,
+      "detail": "Understand your focus. Improve your flow."
+    },
+    {
+      "name": "landing starts at public page (not dashboard)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "public /features has one h1",
+      "ok": true,
+      "detail": "h1=1"
+    },
+    {
+      "name": "public /how-it-works has one h1",
+      "ok": true,
+      "detail": "h1=1"
+    },
+    {
+      "name": "public /privacy has one h1",
+      "ok": true,
+      "detail": "h1=1"
+    },
+    {
+      "name": "system dark preference resolves to dark theme",
+      "ok": true,
+      "detail": "data-theme=dark"
+    },
+    {
+      "name": "no horizontal overflow / @1440",
+      "ok": true,
+      "detail": "scrollWidth=1440 innerWidth=1440"
+    },
+    {
+      "name": "no horizontal overflow /features @1440",
+      "ok": true,
+      "detail": "scrollWidth=1440 innerWidth=1440"
+    },
+    {
+      "name": "no horizontal overflow /privacy @1440",
+      "ok": true,
+      "detail": "scrollWidth=1440 innerWidth=1440"
+    },
+    {
+      "name": "no horizontal overflow / @1280",
+      "ok": true,
+      "detail": "scrollWidth=1280 innerWidth=1280"
+    },
+    {
+      "name": "no horizontal overflow /features @1280",
+      "ok": true,
+      "detail": "scrollWidth=1280 innerWidth=1280"
+    },
+    {
+      "name": "no horizontal overflow /privacy @1280",
+      "ok": true,
+      "detail": "scrollWidth=1280 innerWidth=1280"
+    },
+    {
+      "name": "no horizontal overflow / @1024",
+      "ok": true,
+      "detail": "scrollWidth=1024 innerWidth=1024"
+    },
+    {
+      "name": "no horizontal overflow /features @1024",
+      "ok": true,
+      "detail": "scrollWidth=1024 innerWidth=1024"
+    },
+    {
+      "name": "no horizontal overflow /privacy @1024",
+      "ok": true,
+      "detail": "scrollWidth=1024 innerWidth=1024"
+    },
+    {
+      "name": "no horizontal overflow / @768",
+      "ok": true,
+      "detail": "scrollWidth=768 innerWidth=768"
+    },
+    {
+      "name": "no horizontal overflow /features @768",
+      "ok": true,
+      "detail": "scrollWidth=768 innerWidth=768"
+    },
+    {
+      "name": "no horizontal overflow /privacy @768",
+      "ok": true,
+      "detail": "scrollWidth=768 innerWidth=768"
+    },
+    {
+      "name": "no horizontal overflow / @390",
+      "ok": true,
+      "detail": "scrollWidth=390 innerWidth=390"
+    },
+    {
+      "name": "no horizontal overflow /features @390",
+      "ok": true,
+      "detail": "scrollWidth=390 innerWidth=390"
+    },
+    {
+      "name": "no horizontal overflow /privacy @390",
+      "ok": true,
+      "detail": "scrollWidth=390 innerWidth=390"
+    },
+    {
+      "name": "public mobile menu opens with links",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "public mobile menu closes with Escape",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "strict CSP present",
+      "ok": true,
+      "detail": "default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self'; connect-src 'self'; img-src 'self' data: blob:; font-src 'self' data:; style-src 's"
+    },
+    {
+      "name": "connect-src remains self-only without Supabase env",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "protected route redirects to sign-in",
+      "ok": true,
+      "detail": "http://127.0.0.1:4173/auth/sign-in?next=%2Fdashboard"
+    },
+    {
+      "name": "sign-up shows validation errors",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "sign-up navigates to onboarding",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "limited mode advances to alerts step",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "onboarding completion shows summary",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "dashboard reachable after onboarding",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "profile photo uploaded and previewed",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "pseudo displayed next to profile",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "avatar image shown in account menu",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "pseudo and profile photo persist across reload",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "dark theme applied from settings",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "dark theme persists across reload",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "route /dashboard renders",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "no overflow /dashboard @1440 dark",
+      "ok": true,
+      "detail": "1440/1440"
+    },
+    {
+      "name": "route /focus renders",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "no overflow /focus @1440 dark",
+      "ok": true,
+      "detail": "1440/1440"
+    },
+    {
+      "name": "route /analytics renders",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "no overflow /analytics @1440 dark",
+      "ok": true,
+      "detail": "1440/1440"
+    },
+    {
+      "name": "route /coach renders",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "no overflow /coach @1440 dark",
+      "ok": true,
+      "detail": "1440/1440"
+    },
+    {
+      "name": "route /settings renders",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "no overflow /settings @1440 dark",
+      "ok": true,
+      "detail": "1440/1440"
+    },
+    {
+      "name": "analytics hosts session history view",
+      "ok": true,
+      "detail": "http://127.0.0.1:4173/analytics?view=history"
+    },
+    {
+      "name": "legacy /history redirects into analytics history view",
+      "ok": true,
+      "detail": "http://127.0.0.1:4173/analytics?view=history"
+    },
+    {
+      "name": "sidebar navigation to analytics works",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "mobile dashboard no horizontal overflow",
+      "ok": true,
+      "detail": "390/390"
+    },
+    {
+      "name": "mobile app drawer opens",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "mobile app drawer closes with Escape",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "mobile focus no horizontal overflow",
+      "ok": true,
+      "detail": "390/390"
+    },
+    {
+      "name": "sign out redirects to sign-in",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "protected route blocked after sign-out",
+      "ok": true,
+      "detail": "http://127.0.0.1:4173/auth/sign-in?next=%2Fdashboard"
+    },
+    {
+      "name": "public landing accessible after sign-out",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "no external network requests",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "no console errors",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "no uncaught page errors",
+      "ok": true,
+      "detail": "[]"
+    }
+  ],
+  "externalRequests": [],
+  "consoleErrors": [],
+  "pageErrors": []
+}

@@ -462,10 +462,16 @@ export default function AICoachPage() {
         title={page.title}
         description={page.description}
         actions={
-          <Link to="/session" className={buttonClasses('primary')}>
-            <Play className="h-4 w-4" aria-hidden="true" />
-            {copy.pages.dashboard.startSession}
-          </Link>
+          <>
+            <span className="inline-flex items-center gap-1.5 rounded-full bg-[var(--accent-soft)] px-2.5 py-1 text-xs font-medium text-[var(--accent-text)]">
+              <span className="h-1.5 w-1.5 rounded-full bg-current" aria-hidden="true" />
+              Local coach · Rules-based
+            </span>
+            <Link to="/focus" className={buttonClasses('primary')}>
+              <Play className="h-4 w-4" aria-hidden="true" />
+              {copy.pages.dashboard.startSession}
+            </Link>
+          </>
         }
       />
 

@@ -1,0 +1,2330 @@
+{
+  "site": "centered",
+  "sourceUrl": "https://www.centered.app/",
+  "viewport": "1024x768",
+  "actions": [],
+  "consoleErrors": [],
+  "failedRequests": [
+    "GET https://www.thesukha.co/sukha/assets/images/sukha-homepage-640.webp :: net::ERR_ABORTED"
+  ],
+  "status": 200,
+  "loadMsDomContentLoaded": 1509,
+  "screenshot": "centered/screenshots/home-1024x768.png",
+  "fullScreenshot": "centered/screenshots/home-1024x768-full.png",
+  "data": {
+    "url": "https://www.thesukha.co/",
+    "title": "Sukha | your flow state app for focus",
+    "lang": "en",
+    "meta": {
+      "description": "An all-in-one focus app and distraction blocker for Mac, Windows and Chromebook: AI tasks, binaural music, website and phone blocking, Pomodoro timers.",
+      "themeColor": null,
+      "ogTitle": "Sukha | your flow state app for focus",
+      "ogDescription": "An all-in-one focus app and distraction blocker for Mac, Windows and Chromebook: AI tasks, binaural music, website and phone blocking, Pomodoro timers.",
+      "colorScheme": null
+    },
+    "document": {
+      "scrollHeight": 14558,
+      "scrollWidth": 1024,
+      "innerWidth": 1024,
+      "innerHeight": 768,
+      "bodyBg": "rgb(255, 255, 255)",
+      "bodyColor": "rgb(2, 8, 23)",
+      "bodyFont": "Inter, \"Inter Fallback\""
+    },
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "Sukha: an all-in-one focus app and distraction blocker for Mac, Windows and Chromebook, and a full flow state app for focus and healthy productivity",
+        "fontSize": "16px",
+        "fontWeight": "100",
+        "color": "rgb(2, 8, 23)",
+        "fontFamily": "Inter"
+      },
+      {
+        "tag": "H2",
+        "text": "One wasted afternoon later, I set out to never say these phrases again:",
+        "fontSize": "43.776px",
+        "fontWeight": "300",
+        "color": "rgb(255, 255, 255)",
+        "fontFamily": "Roundo"
+      },
+      {
+        "tag": "H2",
+        "text": "I get a day's worth of work done by noon. Now I lecture on how to find your Flow State.",
+        "fontSize": "43.776px",
+        "fontWeight": "300",
+        "color": "rgb(255, 255, 255)",
+        "fontFamily": "Roundo"
+      },
+      {
+        "tag": "H2",
+        "text": "I know, I know — what's a Flow State?",
+        "fontSize": "38.08px",
+        "fontWeight": "300",
+        "color": "rgb(255, 255, 255)",
+        "fontFamily": "Roundo"
+      },
+      {
+        "tag": "H2",
+        "text": "I experimented on myself. The 3 things that reliably get me into flow are:",
+        "fontSize": "43.776px",
+        "fontWeight": "300",
+        "color": "rgb(255, 255, 255)",
+        "fontFamily": "Roundo"
+      },
+      {
+        "tag": "H3",
+        "text": "Music to block out the world",
+        "fontSize": "43.776px",
+        "fontWeight": "300",
+        "color": "rgb(255, 255, 255)",
+        "fontFamily": "Roundo"
+      },
+      {
+        "tag": "H3",
+        "text": "A to-do list and a timer to stay on track",
+        "fontSize": "43.776px",
+        "fontWeight": "300",
+        "color": "rgb(255, 255, 255)",
+        "fontFamily": "Roundo"
+      },
+      {
+        "tag": "H3",
+        "text": "A friendly voice to keep me off my phone and social media",
+        "fontSize": "43.776px",
+        "fontWeight": "300",
+        "color": "rgb(255, 255, 255)",
+        "fontFamily": "Roundo"
+      },
+      {
+        "tag": "H2",
+        "text": "It works for us…and apparently a lot of others :)",
+        "fontSize": "49.92px",
+        "fontWeight": "400",
+        "color": "rgb(255, 255, 255)",
+        "fontFamily": "Roundo"
+      },
+      {
+        "tag": "H2",
+        "text": "Here’s what we stuck in it",
+        "fontSize": "49.92px",
+        "fontWeight": "400",
+        "color": "rgb(255, 255, 255)",
+        "fontFamily": "Roundo"
+      },
+      {
+        "tag": "H2",
+        "text": "Would you like a free trial?",
+        "fontSize": "43.776px",
+        "fontWeight": "300",
+        "color": "rgb(255, 255, 255)",
+        "fontFamily": "Roundo"
+      },
+      {
+        "tag": "H2",
+        "text": "Frequently asked questions",
+        "fontSize": "38.08px",
+        "fontWeight": "300",
+        "color": "rgb(255, 255, 255)",
+        "fontFamily": "Roundo"
+      }
+    ],
+    "landmarks": 18,
+    "landmarkBreakdown": [
+      {
+        "tag": "header",
+        "count": 0
+      },
+      {
+        "tag": "nav",
+        "count": 4
+      },
+      {
+        "tag": "main",
+        "count": 0
+      },
+      {
+        "tag": "footer",
+        "count": 1
+      },
+      {
+        "tag": "aside",
+        "count": 1
+      },
+      {
+        "tag": "section",
+        "count": 12
+      },
+      {
+        "tag": "article",
+        "count": 0
+      },
+      {
+        "tag": "form",
+        "count": 0
+      }
+    ],
+    "header": null,
+    "headerCandidates": [
+      {
+        "tag": "NAV",
+        "cls": "sukha-hd__actions",
+        "top": 11,
+        "height": 28,
+        "position": "static",
+        "bg": "rgba(0, 0, 0, 0)",
+        "text": "Login Start free trial"
+      },
+      {
+        "tag": "NAV",
+        "cls": "sukha-ft__col",
+        "top": 14039,
+        "height": 229,
+        "position": "static",
+        "bg": "rgba(0, 0, 0, 0)",
+        "text": "COMPARE What is a flow state app? Sukha vs coworking apps Sukha vs music apps Sukha vs timer apps Sukha vs game apps"
+      },
+      {
+        "tag": "NAV",
+        "cls": "sukha-ft__col",
+        "top": 14039,
+        "height": 229,
+        "position": "static",
+        "bg": "rgba(0, 0, 0, 0)",
+        "text": "SUKHA IS FOR... Sukha for Writers Sukha for Developers Sukha for Designers Sukha for ADHD"
+      },
+      {
+        "tag": "NAV",
+        "cls": "sukha-ft__col",
+        "top": 14039,
+        "height": 229,
+        "position": "static",
+        "bg": "rgba(0, 0, 0, 0)",
+        "text": "COMPANY Pricing The Sukha Blog Industry News Contact us About Us / Our Story"
+      }
+    ],
+    "links": [
+      {
+        "text": "Sukha : The flow state app",
+        "ariaLabel": "Sukha — The flow state app",
+        "href": "https://www.thesukha.co/",
+        "rect": {
+          "x": 24,
+          "y": 8,
+          "w": 240,
+          "h": 33
+        },
+        "color": "rgb(243, 238, 227)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "17px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": null
+      },
+      {
+        "text": "Login",
+        "ariaLabel": null,
+        "href": "https://app.thesukha.co/landing?sukha_page=%2F&sukha_cta=header-login&sukha_entry=%2F",
+        "rect": {
+          "x": 813,
+          "y": 13,
+          "w": 37,
+          "h": 24
+        },
+        "color": "rgb(255, 255, 255)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": null
+      },
+      {
+        "text": "Start free trial",
+        "ariaLabel": null,
+        "href": "https://app.thesukha.co/landing?sukha_page=%2F&sukha_cta=header&sukha_entry=%2F",
+        "rect": {
+          "x": 874,
+          "y": 11,
+          "w": 126,
+          "h": 28
+        },
+        "color": "rgb(11, 10, 7)",
+        "bg": "rgb(242, 195, 0)",
+        "fontSize": "14px",
+        "fontWeight": "500",
+        "radius": "999px",
+        "textDecoration": "none",
+        "target": null
+      },
+      {
+        "text": "I've already heard about your focus app. Lemme try it!",
+        "ariaLabel": null,
+        "href": "https://app.thesukha.co/landing?sukha_page=%2F&sukha_cta=confession&sukha_entry=%2F",
+        "rect": {
+          "x": 310,
+          "y": 540,
+          "w": 190,
+          "h": 87
+        },
+        "color": "rgb(255, 255, 255)",
+        "bg": "rgba(11, 10, 7, 0.34)",
+        "fontSize": "14px",
+        "fontWeight": "500",
+        "radius": "12px",
+        "textDecoration": "none",
+        "target": null
+      },
+      {
+        "text": "Nah, distract me",
+        "ariaLabel": null,
+        "href": "https://www.tiktok.com/",
+        "rect": {
+          "x": 524,
+          "y": 564,
+          "w": 139,
+          "h": 40
+        },
+        "color": "rgba(255, 255, 255, 0.78)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "14px",
+        "fontWeight": "500",
+        "radius": "12px",
+        "textDecoration": "none",
+        "target": "_blank"
+      },
+      {
+        "text": "watch some of them here",
+        "ariaLabel": null,
+        "href": "https://www.thesukha.co/media",
+        "rect": {
+          "x": 484,
+          "y": 2429,
+          "w": 206,
+          "h": 20
+        },
+        "color": "rgb(242, 195, 0)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "17px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "underline",
+        "target": "_blank"
+      },
+      {
+        "text": "Your prefrontal cortex that makes you self-conscious quiets down",
+        "ariaLabel": null,
+        "href": "https://pubmed.ncbi.nlm.nih.gov/12617864/",
+        "rect": {
+          "x": 566,
+          "y": 3247,
+          "w": 361,
+          "h": 58
+        },
+        "color": "rgb(255, 255, 255)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "20px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "underline",
+        "target": "_blank"
+      },
+      {
+        "text": "norepinephrine sharpens attention",
+        "ariaLabel": null,
+        "href": "https://www.nature.com/articles/nrn2573",
+        "rect": {
+          "x": 566,
+          "y": 3315,
+          "w": 328,
+          "h": 24
+        },
+        "color": "rgb(255, 255, 255)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "20px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "underline",
+        "target": "_blank"
+      },
+      {
+        "text": "People in flow get dramatically more done",
+        "ariaLabel": null,
+        "href": "https://link.springer.com/article/10.1007/s11031-008-9102-4",
+        "rect": {
+          "x": 566,
+          "y": 3417,
+          "w": 342,
+          "h": 58
+        },
+        "color": "rgb(242, 195, 0)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "20px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "underline",
+        "target": "_blank"
+      },
+      {
+        "text": "this blog post",
+        "ariaLabel": null,
+        "href": "https://www.thesukha.co/post/the-magic-and-science-of-flow-states",
+        "rect": {
+          "x": 776,
+          "y": 3609,
+          "w": 89,
+          "h": 17
+        },
+        "color": "rgb(242, 195, 0)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "underline",
+        "target": "_blank"
+      },
+      {
+        "text": "5-star review, read the original",
+        "ariaLabel": null,
+        "href": "https://www.trustpilot.com/reviews/6af8576170c85a71bce868f7",
+        "rect": {
+          "x": -1711,
+          "y": 7013,
+          "w": 74,
+          "h": 36
+        },
+        "color": "rgb(20, 17, 10)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "17px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": "_blank"
+      },
+      {
+        "text": "5-star review, read the original",
+        "ariaLabel": null,
+        "href": "https://www.trustpilot.com/review/thesukha.co",
+        "rect": {
+          "x": -1415,
+          "y": 7013,
+          "w": 74,
+          "h": 36
+        },
+        "color": "rgb(20, 17, 10)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "17px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": "_blank"
+      },
+      {
+        "text": "Read on X",
+        "ariaLabel": null,
+        "href": "https://x.com/kentcdodds/status/1462359320276848640",
+        "rect": {
+          "x": -1119,
+          "y": 7013,
+          "w": 26,
+          "h": 36
+        },
+        "color": "rgb(20, 17, 10)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "17px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": "_blank"
+      },
+      {
+        "text": "5-star review, read the original",
+        "ariaLabel": null,
+        "href": "https://www.g2.com/products/the-sukha-company/reviews",
+        "rect": {
+          "x": -823,
+          "y": 7013,
+          "w": 74,
+          "h": 36
+        },
+        "color": "rgb(20, 17, 10)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "17px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": "_blank"
+      },
+      {
+        "text": "Read on X",
+        "ariaLabel": null,
+        "href": "https://x.com/the_sukha_co",
+        "rect": {
+          "x": -527,
+          "y": 7013,
+          "w": 26,
+          "h": 36
+        },
+        "color": "rgb(20, 17, 10)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "17px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": "_blank"
+      },
+      {
+        "text": "5-star review, read the original",
+        "ariaLabel": null,
+        "href": "https://www.trustpilot.com/reviews/6afdb93d94871b9f47630b9f",
+        "rect": {
+          "x": 361,
+          "y": 7013,
+          "w": 74,
+          "h": 36
+        },
+        "color": "rgb(20, 17, 10)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "17px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": "_blank"
+      },
+      {
+        "text": "Read on Medium",
+        "ariaLabel": null,
+        "href": "https://medium.com/",
+        "rect": {
+          "x": 657,
+          "y": 7013,
+          "w": 26,
+          "h": 36
+        },
+        "color": "rgb(20, 17, 10)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "17px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": "_blank"
+      },
+      {
+        "text": "5-star review, read the original",
+        "ariaLabel": null,
+        "href": "https://www.g2.com/products/the-sukha-company/reviews?page=2",
+        "rect": {
+          "x": 3913,
+          "y": 7013,
+          "w": 74,
+          "h": 36
+        },
+        "color": "rgb(20, 17, 10)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "17px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": "_blank"
+      },
+      {
+        "text": "5-star review, read the original",
+        "ariaLabel": null,
+        "href": "https://www.trustpilot.com/reviews/6a9b3addaff59502153ddf38",
+        "rect": {
+          "x": 4801,
+          "y": 7013,
+          "w": 74,
+          "h": 36
+        },
+        "color": "rgb(20, 17, 10)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "17px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": "_blank"
+      },
+      {
+        "text": "5-star review, read the original",
+        "ariaLabel": null,
+        "href": "https://www.trustpilot.com/reviews/6afcbe3da7a356826f9c05fc",
+        "rect": {
+          "x": 5689,
+          "y": 7013,
+          "w": 74,
+          "h": 36
+        },
+        "color": "rgb(20, 17, 10)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "17px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": "_blank"
+      },
+      {
+        "text": "5-star review, read the original",
+        "ariaLabel": null,
+        "href": "https://www.g2.com/products/the-sukha-company/reviews?filters%5Bnps_score%5D%5B%5D=5&page=2#reviews",
+        "rect": {
+          "x": 8057,
+          "y": 7013,
+          "w": 74,
+          "h": 36
+        },
+        "color": "rgb(20, 17, 10)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "17px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": "_blank"
+      },
+      {
+        "text": "Read on X",
+        "ariaLabel": null,
+        "href": "https://x.com/melissawiley/status/1707789299125731710",
+        "rect": {
+          "x": 11609,
+          "y": 7013,
+          "w": 26,
+          "h": 36
+        },
+        "color": "rgb(20, 17, 10)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "17px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": "_blank"
+      },
+      {
+        "text": "Read on X",
+        "ariaLabel": null,
+        "href": "https://x.com/timonvspronsen/status/1483071359571968002",
+        "rect": {
+          "x": 13977,
+          "y": 7013,
+          "w": 26,
+          "h": 36
+        },
+        "color": "rgb(20, 17, 10)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "17px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": "_blank"
+      },
+      {
+        "text": "Read on X",
+        "ariaLabel": null,
+        "href": "https://x.com/epotignano/status/1628775461831557120",
+        "rect": {
+          "x": 15161,
+          "y": 7013,
+          "w": 26,
+          "h": 36
+        },
+        "color": "rgb(20, 17, 10)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "17px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": "_blank"
+      },
+      {
+        "text": "5-star review, read the original",
+        "ariaLabel": null,
+        "href": "https://www.trustpilot.com/reviews/6a9a2876df4f39bd215f1dc8",
+        "rect": {
+          "x": 15457,
+          "y": 7013,
+          "w": 74,
+          "h": 36
+        },
+        "color": "rgb(20, 17, 10)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "17px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": "_blank"
+      },
+      {
+        "text": "5-star review, read the original",
+        "ariaLabel": null,
+        "href": "https://www.trustpilot.com/reviews/6aceeae4afc7af697725be81",
+        "rect": {
+          "x": 15753,
+          "y": 7013,
+          "w": 74,
+          "h": 36
+        },
+        "color": "rgb(20, 17, 10)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "17px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": "_blank"
+      },
+      {
+        "text": "Start your 3-day free trial",
+        "ariaLabel": null,
+        "href": "https://app.thesukha.co/landing?sukha_page=%2F&sukha_cta=how-to-try&sukha_entry=%2F",
+        "rect": {
+          "x": 317,
+          "y": 9370,
+          "w": 271,
+          "h": 45
+        },
+        "color": "rgb(11, 10, 7)",
+        "bg": "rgb(242, 195, 0)",
+        "fontSize": "20px",
+        "fontWeight": "500",
+        "radius": "12px",
+        "textDecoration": "none",
+        "target": null
+      },
+      {
+        "text": "Sukha is a complete flow state app",
+        "ariaLabel": null,
+        "href": "https://www.thesukha.co/what-is-a-flow-state-app",
+        "rect": {
+          "x": 261,
+          "y": 10530,
+          "w": 273,
+          "h": 20
+        },
+        "color": "rgb(242, 195, 0)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "17px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "underline",
+        "target": null
+      },
+      {
+        "text": "Sukha vs Coworking Apps",
+        "ariaLabel": null,
+        "href": "https://www.thesukha.co/compare/coworking-apps",
+        "rect": {
+          "x": 429,
+          "y": 11021,
+          "w": 205,
+          "h": 20
+        },
+        "color": "rgb(242, 195, 0)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "17px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "underline",
+        "target": null
+      },
+      {
+        "text": "Sukha vs Focus Game Apps",
+        "ariaLabel": null,
+        "href": "https://www.thesukha.co/compare/focus-game-apps",
+        "rect": {
+          "x": 423,
+          "y": 11050,
+          "w": 216,
+          "h": 20
+        },
+        "color": "rgb(242, 195, 0)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "17px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "underline",
+        "target": null
+      },
+      {
+        "text": "Sukha vs Focus Music Apps",
+        "ariaLabel": null,
+        "href": "https://www.thesukha.co/compare/focus-music-apps",
+        "rect": {
+          "x": 423,
+          "y": 11079,
+          "w": 216,
+          "h": 20
+        },
+        "color": "rgb(242, 195, 0)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "17px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "underline",
+        "target": null
+      },
+      {
+        "text": "Sukha vs Pomodoro Timer Apps",
+        "ariaLabel": null,
+        "href": "https://www.thesukha.co/compare/pomodoro-timer-apps",
+        "rect": {
+          "x": 404,
+          "y": 11108,
+          "w": 255,
+          "h": 20
+        },
+        "color": "rgb(242, 195, 0)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "17px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "underline",
+        "target": null
+      },
+      {
+        "text": "Sukha for Writers",
+        "ariaLabel": null,
+        "href": "https://www.thesukha.co/for/writers",
+        "rect": {
+          "x": 461,
+          "y": 10991,
+          "w": 140,
+          "h": 20
+        },
+        "color": "rgb(242, 195, 0)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "17px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "underline",
+        "target": null
+      },
+      {
+        "text": "Sukha for Developers",
+        "ariaLabel": null,
+        "href": "https://www.thesukha.co/for/developers",
+        "rect": {
+          "x": 446,
+          "y": 11020,
+          "w": 171,
+          "h": 20
+        },
+        "color": "rgb(242, 195, 0)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "17px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "underline",
+        "target": null
+      },
+      {
+        "text": "Sukha for Designers",
+        "ariaLabel": null,
+        "href": "https://www.thesukha.co/for/designers",
+        "rect": {
+          "x": 451,
+          "y": 11049,
+          "w": 159,
+          "h": 20
+        },
+        "color": "rgb(242, 195, 0)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "17px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "underline",
+        "target": null
+      },
+      {
+        "text": "Sukha for ADHD",
+        "ariaLabel": null,
+        "href": "https://www.thesukha.co/for/adhd",
+        "rect": {
+          "x": 466,
+          "y": 11077,
+          "w": 129,
+          "h": 20
+        },
+        "color": "rgb(242, 195, 0)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "17px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "underline",
+        "target": null
+      },
+      {
+        "text": "a new category of complete flow state apps",
+        "ariaLabel": null,
+        "href": "https://www.thesukha.co/what-is-a-flow-state-app",
+        "rect": {
+          "x": 241,
+          "y": 11443,
+          "w": 546,
+          "h": 49
+        },
+        "color": "rgb(242, 195, 0)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "17px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "underline",
+        "target": null
+      },
+      {
+        "text": "Because a lot of modern distractibility is learned, it can be unlearned",
+        "ariaLabel": null,
+        "href": "https://pubmed.ncbi.nlm.nih.gov/23538911/",
+        "rect": {
+          "x": 241,
+          "y": 11390,
+          "w": 530,
+          "h": 49
+        },
+        "color": "rgb(242, 195, 0)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "17px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "underline",
+        "target": "_blank"
+      },
+      {
+        "text": "“The Magic & Science of Flow States”",
+        "ariaLabel": null,
+        "href": "https://www.thesukha.co/post/the-magic-and-science-of-flow-states",
+        "rect": {
+          "x": 385,
+          "y": 11750,
+          "w": 292,
+          "h": 20
+        },
+        "color": "rgb(242, 195, 0)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "17px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "underline",
+        "target": null
+      },
+      {
+        "text": "Start your free 3-day trial",
+        "ariaLabel": null,
+        "href": "https://app.thesukha.co/landing?sukha_page=%2F&sukha_cta=closing&sukha_entry=%2F",
+        "rect": {
+          "x": 386,
+          "y": 13243,
+          "w": 252,
+          "h": 53
+        },
+        "color": "rgb(11, 10, 7)",
+        "bg": "rgb(242, 195, 0)",
+        "fontSize": "17px",
+        "fontWeight": "500",
+        "radius": "12px",
+        "textDecoration": "none",
+        "target": null
+      },
+      {
+        "text": "",
+        "ariaLabel": "Start your free Sukha trial",
+        "href": "https://app.thesukha.co/landing?sukha_page=%2F&sukha_cta=footer-logo&sukha_entry=%2F",
+        "rect": {
+          "x": 430,
+          "y": 13613,
+          "w": 165,
+          "h": 165
+        },
+        "color": "rgb(22, 19, 13)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "17px",
+        "fontWeight": "400",
+        "radius": "50%",
+        "textDecoration": "none",
+        "target": null
+      },
+      {
+        "text": "What is a flow state app?",
+        "ariaLabel": null,
+        "href": "https://www.thesukha.co/what-is-a-flow-state-app",
+        "rect": {
+          "x": 166,
+          "y": 14075,
+          "w": 197,
+          "h": 29
+        },
+        "color": "rgb(255, 255, 255)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "17px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": null
+      },
+      {
+        "text": "Sukha vs coworking apps",
+        "ariaLabel": null,
+        "href": "https://www.thesukha.co/compare/coworking-apps",
+        "rect": {
+          "x": 166,
+          "y": 14116,
+          "w": 200,
+          "h": 29
+        },
+        "color": "rgb(255, 255, 255)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "17px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": null
+      },
+      {
+        "text": "Sukha vs music apps",
+        "ariaLabel": null,
+        "href": "https://www.thesukha.co/compare/focus-music-apps",
+        "rect": {
+          "x": 166,
+          "y": 14157,
+          "w": 162,
+          "h": 29
+        },
+        "color": "rgb(255, 255, 255)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "17px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": null
+      },
+      {
+        "text": "Sukha vs timer apps",
+        "ariaLabel": null,
+        "href": "https://www.thesukha.co/compare/pomodoro-timer-apps",
+        "rect": {
+          "x": 166,
+          "y": 14198,
+          "w": 158,
+          "h": 29
+        },
+        "color": "rgb(255, 255, 255)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "17px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": null
+      },
+      {
+        "text": "Sukha vs game apps",
+        "ariaLabel": null,
+        "href": "https://www.thesukha.co/compare/focus-game-apps",
+        "rect": {
+          "x": 166,
+          "y": 14239,
+          "w": 160,
+          "h": 29
+        },
+        "color": "rgb(255, 255, 255)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "17px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": null
+      },
+      {
+        "text": "Pricing",
+        "ariaLabel": null,
+        "href": "https://www.thesukha.co/pricing",
+        "rect": {
+          "x": 691,
+          "y": 14075,
+          "w": 55,
+          "h": 29
+        },
+        "color": "rgb(255, 255, 255)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "17px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": null
+      },
+      {
+        "text": "The Sukha Blog",
+        "ariaLabel": null,
+        "href": "https://www.thesukha.co/blog",
+        "rect": {
+          "x": 691,
+          "y": 14116,
+          "w": 122,
+          "h": 29
+        },
+        "color": "rgb(255, 255, 255)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "17px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": null
+      },
+      {
+        "text": "Industry News",
+        "ariaLabel": null,
+        "href": "https://www.thesukha.co/news",
+        "rect": {
+          "x": 691,
+          "y": 14157,
+          "w": 115,
+          "h": 29
+        },
+        "color": "rgb(255, 255, 255)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "17px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": null
+      },
+      {
+        "text": "Contact us",
+        "ariaLabel": null,
+        "href": "https://www.thesukha.co/contact",
+        "rect": {
+          "x": 691,
+          "y": 14198,
+          "w": 87,
+          "h": 29
+        },
+        "color": "rgb(255, 255, 255)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "17px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": null
+      },
+      {
+        "text": "About Us / Our Story",
+        "ariaLabel": null,
+        "href": "https://www.thesukha.co/ourstory",
+        "rect": {
+          "x": 691,
+          "y": 14239,
+          "w": 167,
+          "h": 29
+        },
+        "color": "rgb(255, 255, 255)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "17px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": null
+      },
+      {
+        "text": "Earn money by sharing Sukha",
+        "ariaLabel": null,
+        "href": "https://www.thesukha.co/ambassadors",
+        "rect": {
+          "x": 395,
+          "y": 14322,
+          "w": 235,
+          "h": 29
+        },
+        "color": "rgb(255, 255, 255)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "17px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": null
+      },
+      {
+        "text": "Terms",
+        "ariaLabel": null,
+        "href": "https://www.thesukha.co/terms",
+        "rect": {
+          "x": 424,
+          "y": 14438,
+          "w": 42,
+          "h": 24
+        },
+        "color": "rgb(255, 255, 255)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": null
+      },
+      {
+        "text": "Privacy",
+        "ariaLabel": null,
+        "href": "https://www.thesukha.co/privacy",
+        "rect": {
+          "x": 490,
+          "y": 14438,
+          "w": 48,
+          "h": 24
+        },
+        "color": "rgb(255, 255, 255)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": null
+      }
+    ],
+    "linkCount": 299,
+    "buttons": [
+      {
+        "text": "Smart Assistant",
+        "ariaLabel": "Smart Assistant",
+        "ariaExpanded": null,
+        "type": "button",
+        "w": 44,
+        "h": 44,
+        "bg": "rgba(0, 0, 0, 0)",
+        "color": "rgb(22, 19, 13)",
+        "radius": "0px",
+        "padding": "0px",
+        "fontSize": "17px",
+        "fontWeight": "400",
+        "border": "0px none rgb(22, 19, 13)"
+      },
+      {
+        "text": "Time-boxed Tasks",
+        "ariaLabel": "Time-boxed Tasks",
+        "ariaExpanded": null,
+        "type": "button",
+        "w": 44,
+        "h": 44,
+        "bg": "rgba(0, 0, 0, 0)",
+        "color": "rgb(22, 19, 13)",
+        "radius": "0px",
+        "padding": "0px",
+        "fontSize": "17px",
+        "fontWeight": "400",
+        "border": "0px none rgb(22, 19, 13)"
+      },
+      {
+        "text": "Community",
+        "ariaLabel": "Community",
+        "ariaExpanded": null,
+        "type": "button",
+        "w": 44,
+        "h": 44,
+        "bg": "rgba(0, 0, 0, 0)",
+        "color": "rgb(22, 19, 13)",
+        "radius": "0px",
+        "padding": "0px",
+        "fontSize": "17px",
+        "fontWeight": "400",
+        "border": "0px none rgb(22, 19, 13)"
+      },
+      {
+        "text": "Pomodoro Timer",
+        "ariaLabel": "Pomodoro Timer",
+        "ariaExpanded": null,
+        "type": "button",
+        "w": 44,
+        "h": 44,
+        "bg": "rgba(0, 0, 0, 0)",
+        "color": "rgb(22, 19, 13)",
+        "radius": "0px",
+        "padding": "0px",
+        "fontSize": "17px",
+        "fontWeight": "400",
+        "border": "0px none rgb(22, 19, 13)"
+      },
+      {
+        "text": "Productivity Graph",
+        "ariaLabel": "Productivity Graph",
+        "ariaExpanded": null,
+        "type": "button",
+        "w": 44,
+        "h": 44,
+        "bg": "rgba(0, 0, 0, 0)",
+        "color": "rgb(22, 19, 13)",
+        "radius": "0px",
+        "padding": "0px",
+        "fontSize": "17px",
+        "fontWeight": "400",
+        "border": "0px none rgb(22, 19, 13)"
+      },
+      {
+        "text": "Music",
+        "ariaLabel": "Music",
+        "ariaExpanded": null,
+        "type": "button",
+        "w": 44,
+        "h": 44,
+        "bg": "rgba(0, 0, 0, 0)",
+        "color": "rgb(22, 19, 13)",
+        "radius": "0px",
+        "padding": "0px",
+        "fontSize": "17px",
+        "fontWeight": "400",
+        "border": "0px none rgb(22, 19, 13)"
+      },
+      {
+        "text": "Close",
+        "ariaLabel": "Close",
+        "ariaExpanded": null,
+        "type": "button",
+        "w": 40,
+        "h": 40,
+        "bg": "rgb(255, 255, 255)",
+        "color": "rgb(58, 53, 44)",
+        "radius": "50%",
+        "padding": "0px",
+        "fontSize": "17px",
+        "fontWeight": "400",
+        "border": "1px solid rgb(214, 204, 186)"
+      },
+      {
+        "text": "I already have Spotify for music, Todoist for tasks, Cold Turkey to block websites, Brick ",
+        "ariaLabel": null,
+        "ariaExpanded": "false",
+        "type": "button",
+        "w": 619,
+        "h": 143,
+        "bg": "rgba(0, 0, 0, 0)",
+        "color": "rgb(242, 195, 0)",
+        "radius": "0px",
+        "padding": "21.44px 0px",
+        "fontSize": "20px",
+        "fontWeight": "500",
+        "border": "0px none rgb(242, 195, 0)"
+      },
+      {
+        "text": "But I'm so afraid of change…",
+        "ariaLabel": null,
+        "ariaExpanded": "false",
+        "type": "button",
+        "w": 619,
+        "h": 68,
+        "bg": "rgba(0, 0, 0, 0)",
+        "color": "rgb(242, 195, 0)",
+        "radius": "0px",
+        "padding": "21.44px 0px",
+        "fontSize": "20px",
+        "fontWeight": "500",
+        "border": "0px none rgb(242, 195, 0)"
+      },
+      {
+        "text": "OK, OK, I get it. But isn't this still just one more tool to manage? I'm tired of managing",
+        "ariaLabel": null,
+        "ariaExpanded": "false",
+        "type": "button",
+        "w": 619,
+        "h": 93,
+        "bg": "rgba(0, 0, 0, 0)",
+        "color": "rgb(242, 195, 0)",
+        "radius": "0px",
+        "padding": "21.44px 0px",
+        "fontSize": "20px",
+        "fontWeight": "500",
+        "border": "0px none rgb(242, 195, 0)"
+      },
+      {
+        "text": "Who is Sukha designed for? Is it optimized for me?",
+        "ariaLabel": null,
+        "ariaExpanded": "false",
+        "type": "button",
+        "w": 619,
+        "h": 68,
+        "bg": "rgba(0, 0, 0, 0)",
+        "color": "rgb(242, 195, 0)",
+        "radius": "0px",
+        "padding": "21.44px 0px",
+        "fontSize": "20px",
+        "fontWeight": "500",
+        "border": "0px none rgb(242, 195, 0)"
+      },
+      {
+        "text": "Be honest — are there surprise paywalls for things I thought I already paid for?",
+        "ariaLabel": null,
+        "ariaExpanded": "false",
+        "type": "button",
+        "w": 619,
+        "h": 93,
+        "bg": "rgba(0, 0, 0, 0)",
+        "color": "rgb(242, 195, 0)",
+        "radius": "0px",
+        "padding": "21.44px 0px",
+        "fontSize": "20px",
+        "fontWeight": "500",
+        "border": "0px none rgb(242, 195, 0)"
+      },
+      {
+        "text": "Do you offer student discounts, PPP discounts or help-me-between-jobs discounts?",
+        "ariaLabel": null,
+        "ariaExpanded": "false",
+        "type": "button",
+        "w": 619,
+        "h": 93,
+        "bg": "rgba(0, 0, 0, 0)",
+        "color": "rgb(242, 195, 0)",
+        "radius": "0px",
+        "padding": "21.44px 0px",
+        "fontSize": "20px",
+        "fontWeight": "500",
+        "border": "0px none rgb(242, 195, 0)"
+      },
+      {
+        "text": "I'm concerned about signing up and never using this and paying forever. I've tried so many",
+        "ariaLabel": null,
+        "ariaExpanded": "false",
+        "type": "button",
+        "w": 619,
+        "h": 118,
+        "bg": "rgba(0, 0, 0, 0)",
+        "color": "rgb(242, 195, 0)",
+        "radius": "0px",
+        "padding": "21.44px 0px",
+        "fontSize": "20px",
+        "fontWeight": "500",
+        "border": "0px none rgb(242, 195, 0)"
+      },
+      {
+        "text": "I can't seem to focus — is something wrong with me?",
+        "ariaLabel": null,
+        "ariaExpanded": "false",
+        "type": "button",
+        "w": 619,
+        "h": 68,
+        "bg": "rgba(0, 0, 0, 0)",
+        "color": "rgb(242, 195, 0)",
+        "radius": "0px",
+        "padding": "21.44px 0px",
+        "fontSize": "20px",
+        "fontWeight": "500",
+        "border": "0px none rgb(242, 195, 0)"
+      },
+      {
+        "text": "Are you sure?",
+        "ariaLabel": null,
+        "ariaExpanded": "false",
+        "type": "button",
+        "w": 619,
+        "h": 68,
+        "bg": "rgba(0, 0, 0, 0)",
+        "color": "rgb(242, 195, 0)",
+        "radius": "0px",
+        "padding": "21.44px 0px",
+        "fontSize": "20px",
+        "fontWeight": "500",
+        "border": "0px none rgb(242, 195, 0)"
+      },
+      {
+        "text": "There are so many productivity and focus apps — how am I supposed to choose?",
+        "ariaLabel": null,
+        "ariaExpanded": "false",
+        "type": "button",
+        "w": 619,
+        "h": 93,
+        "bg": "rgba(0, 0, 0, 0)",
+        "color": "rgb(242, 195, 0)",
+        "radius": "0px",
+        "padding": "21.44px 0px",
+        "fontSize": "20px",
+        "fontWeight": "500",
+        "border": "0px none rgb(242, 195, 0)"
+      },
+      {
+        "text": "Why do I open a document, close it, and check my phone instead?",
+        "ariaLabel": null,
+        "ariaExpanded": "false",
+        "type": "button",
+        "w": 619,
+        "h": 93,
+        "bg": "rgba(0, 0, 0, 0)",
+        "color": "rgb(242, 195, 0)",
+        "radius": "0px",
+        "padding": "21.44px 0px",
+        "fontSize": "20px",
+        "fontWeight": "500",
+        "border": "0px none rgb(242, 195, 0)"
+      },
+      {
+        "text": "Can I really train myself to focus better, or is it just how I'm wired?",
+        "ariaLabel": null,
+        "ariaExpanded": "false",
+        "type": "button",
+        "w": 619,
+        "h": 93,
+        "bg": "rgba(0, 0, 0, 0)",
+        "color": "rgb(242, 195, 0)",
+        "radius": "0px",
+        "padding": "21.44px 0px",
+        "fontSize": "20px",
+        "fontWeight": "500",
+        "border": "0px none rgb(242, 195, 0)"
+      },
+      {
+        "text": "Is Sukha a good focus app if I have ADHD?",
+        "ariaLabel": null,
+        "ariaExpanded": "false",
+        "type": "button",
+        "w": 619,
+        "h": 68,
+        "bg": "rgba(0, 0, 0, 0)",
+        "color": "rgb(242, 195, 0)",
+        "radius": "0px",
+        "padding": "21.44px 0px",
+        "fontSize": "20px",
+        "fontWeight": "500",
+        "border": "0px none rgb(242, 195, 0)"
+      },
+      {
+        "text": "Is Sukha based on Cal Newport's Deep Work?",
+        "ariaLabel": null,
+        "ariaExpanded": "false",
+        "type": "button",
+        "w": 619,
+        "h": 68,
+        "bg": "rgba(0, 0, 0, 0)",
+        "color": "rgb(242, 195, 0)",
+        "radius": "0px",
+        "padding": "21.44px 0px",
+        "fontSize": "20px",
+        "fontWeight": "500",
+        "border": "0px none rgb(242, 195, 0)"
+      },
+      {
+        "text": "What the heck is a ‘Flow State’?",
+        "ariaLabel": null,
+        "ariaExpanded": "false",
+        "type": "button",
+        "w": 619,
+        "h": 68,
+        "bg": "rgba(0, 0, 0, 0)",
+        "color": "rgb(242, 195, 0)",
+        "radius": "0px",
+        "padding": "21.44px 0px",
+        "fontSize": "20px",
+        "fontWeight": "500",
+        "border": "0px none rgb(242, 195, 0)"
+      },
+      {
+        "text": "How do I actually get into a Flow State?",
+        "ariaLabel": null,
+        "ariaExpanded": "false",
+        "type": "button",
+        "w": 619,
+        "h": 68,
+        "bg": "rgba(0, 0, 0, 0)",
+        "color": "rgb(242, 195, 0)",
+        "radius": "0px",
+        "padding": "21.44px 0px",
+        "fontSize": "20px",
+        "fontWeight": "500",
+        "border": "0px none rgb(242, 195, 0)"
+      },
+      {
+        "text": "How will Sukha help me?",
+        "ariaLabel": null,
+        "ariaExpanded": "false",
+        "type": "button",
+        "w": 619,
+        "h": 68,
+        "bg": "rgba(0, 0, 0, 0)",
+        "color": "rgb(242, 195, 0)",
+        "radius": "0px",
+        "padding": "21.44px 0px",
+        "fontSize": "20px",
+        "fontWeight": "500",
+        "border": "0px none rgb(242, 195, 0)"
+      },
+      {
+        "text": "Why the weird name? Why call this “Sukha”?",
+        "ariaLabel": null,
+        "ariaExpanded": "false",
+        "type": "button",
+        "w": 619,
+        "h": 68,
+        "bg": "rgba(0, 0, 0, 0)",
+        "color": "rgb(242, 195, 0)",
+        "radius": "0px",
+        "padding": "21.44px 0px",
+        "fontSize": "20px",
+        "fontWeight": "500",
+        "border": "0px none rgb(242, 195, 0)"
+      },
+      {
+        "text": "What does Sukha cost? Is there a free trial?",
+        "ariaLabel": null,
+        "ariaExpanded": "false",
+        "type": "button",
+        "w": 619,
+        "h": 68,
+        "bg": "rgba(0, 0, 0, 0)",
+        "color": "rgb(242, 195, 0)",
+        "radius": "0px",
+        "padding": "21.44px 0px",
+        "fontSize": "20px",
+        "fontWeight": "500",
+        "border": "0px none rgb(242, 195, 0)"
+      },
+      {
+        "text": "Shouldn't I just put off this decision and procrastinate?",
+        "ariaLabel": null,
+        "ariaExpanded": "false",
+        "type": "button",
+        "w": 619,
+        "h": 68,
+        "bg": "rgba(0, 0, 0, 0)",
+        "color": "rgb(242, 195, 0)",
+        "radius": "0px",
+        "padding": "21.44px 0px",
+        "fontSize": "20px",
+        "fontWeight": "500",
+        "border": "0px none rgb(242, 195, 0)"
+      },
+      {
+        "text": "How do I get the most out of the trial — and how will I know it's working?",
+        "ariaLabel": null,
+        "ariaExpanded": "false",
+        "type": "button",
+        "w": 619,
+        "h": 93,
+        "bg": "rgba(0, 0, 0, 0)",
+        "color": "rgb(242, 195, 0)",
+        "radius": "0px",
+        "padding": "21.44px 0px",
+        "fontSize": "20px",
+        "fontWeight": "500",
+        "border": "0px none rgb(242, 195, 0)"
+      },
+      {
+        "text": "Can I easily pull in my to-dos from Todoist, Linear or Google Tasks?",
+        "ariaLabel": null,
+        "ariaExpanded": "false",
+        "type": "button",
+        "w": 619,
+        "h": 93,
+        "bg": "rgba(0, 0, 0, 0)",
+        "color": "rgb(242, 195, 0)",
+        "radius": "0px",
+        "padding": "21.44px 0px",
+        "fontSize": "20px",
+        "fontWeight": "500",
+        "border": "0px none rgb(242, 195, 0)"
+      },
+      {
+        "text": "What devices and tools does it work with? Does it work on a Mac? In Edge or Brave?",
+        "ariaLabel": null,
+        "ariaExpanded": "false",
+        "type": "button",
+        "w": 619,
+        "h": 93,
+        "bg": "rgba(0, 0, 0, 0)",
+        "color": "rgb(242, 195, 0)",
+        "radius": "0px",
+        "padding": "21.44px 0px",
+        "fontSize": "20px",
+        "fontWeight": "500",
+        "border": "0px none rgb(242, 195, 0)"
+      },
+      {
+        "text": "Do you guys have too many FAQs?",
+        "ariaLabel": null,
+        "ariaExpanded": "false",
+        "type": "button",
+        "w": 619,
+        "h": 68,
+        "bg": "rgba(0, 0, 0, 0)",
+        "color": "rgb(242, 195, 0)",
+        "radius": "0px",
+        "padding": "21.44px 0px",
+        "fontSize": "20px",
+        "fontWeight": "500",
+        "border": "0px none rgb(242, 195, 0)"
+      }
+    ],
+    "forms": [],
+    "inputCount": 0,
+    "palette": {
+      "textColors": [
+        {
+          "value": "rgb(20, 17, 10)",
+          "count": 3086
+        },
+        {
+          "value": "rgb(22, 19, 13)",
+          "count": 355
+        },
+        {
+          "value": "rgb(255, 255, 255)",
+          "count": 26
+        },
+        {
+          "value": "rgb(242, 195, 0)",
+          "count": 24
+        },
+        {
+          "value": "rgb(243, 238, 227)",
+          "count": 3
+        },
+        {
+          "value": "rgb(58, 53, 44)",
+          "count": 3
+        },
+        {
+          "value": "rgb(2, 8, 23)",
+          "count": 1
+        },
+        {
+          "value": "rgb(11, 10, 7)",
+          "count": 1
+        },
+        {
+          "value": "rgba(255, 255, 255, 0.78)",
+          "count": 1
+        }
+      ],
+      "backgrounds": [
+        {
+          "value": "rgb(255, 255, 255)",
+          "count": 415
+        },
+        {
+          "value": "rgba(11, 10, 7, 0.42)",
+          "count": 8
+        },
+        {
+          "value": "rgb(242, 195, 0)",
+          "count": 7
+        },
+        {
+          "value": "rgba(11, 10, 7, 0.5)",
+          "count": 4
+        },
+        {
+          "value": "rgba(255, 255, 255, 0.035)",
+          "count": 3
+        },
+        {
+          "value": "rgba(11, 10, 7, 0.34)",
+          "count": 2
+        },
+        {
+          "value": "rgb(11, 10, 7)",
+          "count": 1
+        },
+        {
+          "value": "color(srgb 0.0431373 0.0392157 0.027451 / 0.42)",
+          "count": 1
+        },
+        {
+          "value": "rgb(4, 18, 43)",
+          "count": 1
+        },
+        {
+          "value": "rgba(255, 255, 255, 0.12)",
+          "count": 1
+        },
+        {
+          "value": "rgba(255, 255, 255, 0.04)",
+          "count": 1
+        },
+        {
+          "value": "rgb(251, 248, 242)",
+          "count": 1
+        }
+      ],
+      "backgroundImages": [
+        {
+          "value": "conic-gradient(rgb(23, 250, 255), rgb(242, 195, 0), rgb(23, 250, 255))",
+          "count": 198
+        },
+        {
+          "value": "linear-gradient(135deg, rgb(21, 180, 198) 0%, rgb(47, 159, 174) 22%, rgb(78, 148, 133) 42%, rgb(140, 146, 89) 60%, rgb(2",
+          "count": 1
+        },
+        {
+          "value": "radial-gradient(120% 90% at 50% 42%, rgba(14, 12, 8, 0.12), rgba(14, 12, 8, 0.3) 80%), linear-gradient(rgba(14, 12, 8, 0",
+          "count": 1
+        },
+        {
+          "value": "linear-gradient(rgb(255, 255, 255), rgb(255, 255, 255) 40%, rgb(255, 255, 255))",
+          "count": 1
+        },
+        {
+          "value": "radial-gradient(120% 60% at 100% 0px, rgb(252, 244, 204) 0px, rgba(0, 0, 0, 0) 55%), none",
+          "count": 1
+        }
+      ],
+      "borderColors": [
+        {
+          "value": "rgba(255, 255, 255, 0.16)",
+          "count": 8
+        },
+        {
+          "value": "rgba(255, 255, 255, 0.45)",
+          "count": 3
+        },
+        {
+          "value": "rgba(255, 255, 255, 0.4)",
+          "count": 1
+        },
+        {
+          "value": "rgba(255, 255, 255, 0.28)",
+          "count": 1
+        },
+        {
+          "value": "rgba(255, 255, 255, 0.12)",
+          "count": 1
+        },
+        {
+          "value": "rgb(214, 204, 186)",
+          "count": 1
+        }
+      ]
+    },
+    "typography": {
+      "families": [
+        {
+          "value": "Roundo",
+          "count": 3103
+        },
+        {
+          "value": "Gill Sans",
+          "count": 396
+        },
+        {
+          "value": "Inter",
+          "count": 1
+        }
+      ],
+      "sizes": [
+        {
+          "value": "17px",
+          "count": 2859
+        },
+        {
+          "value": "13.6px",
+          "count": 198
+        },
+        {
+          "value": "12.8px",
+          "count": 198
+        },
+        {
+          "value": "19.596px",
+          "count": 118
+        },
+        {
+          "value": "17.04px",
+          "count": 65
+        },
+        {
+          "value": "43.776px",
+          "count": 17
+        },
+        {
+          "value": "14.484px",
+          "count": 15
+        },
+        {
+          "value": "20px",
+          "count": 11
+        },
+        {
+          "value": "14px",
+          "count": 7
+        },
+        {
+          "value": "24px",
+          "count": 6
+        },
+        {
+          "value": "38.08px",
+          "count": 2
+        },
+        {
+          "value": "16px",
+          "count": 1
+        },
+        {
+          "value": "12px",
+          "count": 1
+        },
+        {
+          "value": "32px",
+          "count": 1
+        }
+      ],
+      "weights": [
+        {
+          "value": "400",
+          "count": 3069
+        },
+        {
+          "value": "500",
+          "count": 212
+        },
+        {
+          "value": "700",
+          "count": 198
+        },
+        {
+          "value": "300",
+          "count": 20
+        },
+        {
+          "value": "100",
+          "count": 1
+        }
+      ],
+      "h1": {
+        "fontFamily": "Inter, \"Inter Fallback\"",
+        "fontSize": "16px",
+        "fontWeight": "100",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "color": "rgb(2, 8, 23)"
+      },
+      "body": {
+        "fontFamily": "Inter, \"Inter Fallback\"",
+        "fontSize": "16px",
+        "lineHeight": "24px",
+        "color": "rgb(2, 8, 23)",
+        "backgroundColor": "rgb(255, 255, 255)"
+      }
+    },
+    "shape": {
+      "radii": [
+        {
+          "value": "50%",
+          "count": 402
+        },
+        {
+          "value": "17.04px",
+          "count": 198
+        },
+        {
+          "value": "6px",
+          "count": 11
+        },
+        {
+          "value": "12px",
+          "count": 2
+        },
+        {
+          "value": "999px",
+          "count": 1
+        }
+      ],
+      "shadows": [
+        {
+          "value": "rgba(0, 0, 0, 0.35) 0px 24px 64px 0px",
+          "count": 6
+        },
+        {
+          "value": "rgba(0, 0, 0, 0.45) 0px 2px 8px 0px",
+          "count": 6
+        },
+        {
+          "value": "rgba(0, 0, 0, 0.4) 0px 24px 64px 0px",
+          "count": 2
+        },
+        {
+          "value": "rgba(22, 19, 13, 0.06) 0px 2px 8px 0px",
+          "count": 1
+        },
+        {
+          "value": "rgba(0, 0, 0, 0.5) 0px 32px 90px 0px",
+          "count": 1
+        },
+        {
+          "value": "rgba(22, 19, 13, 0.28) -24px 0px 80px 0px",
+          "count": 1
+        },
+        {
+          "value": "rgba(0, 0, 0, 0.45) 0px 32px 90px 0px",
+          "count": 1
+        }
+      ],
+      "maxWidths": [
+        {
+          "value": "100%",
+          "count": 33
+        },
+        {
+          "value": "960px",
+          "count": 4
+        },
+        {
+          "value": "832px",
+          "count": 2
+        },
+        {
+          "value": "908.665px",
+          "count": 2
+        },
+        {
+          "value": "1024px",
+          "count": 1
+        },
+        {
+          "value": "471.04px",
+          "count": 1
+        },
+        {
+          "value": "90%",
+          "count": 1
+        },
+        {
+          "value": "512px",
+          "count": 1
+        },
+        {
+          "value": "615.264px",
+          "count": 1
+        },
+        {
+          "value": "min(90%, 640px)",
+          "count": 1
+        },
+        {
+          "value": "1472px",
+          "count": 1
+        },
+        {
+          "value": "min(92%, 1248px)",
+          "count": 1
+        }
+      ],
+      "gaps": [
+        {
+          "value": "12px",
+          "count": 205
+        },
+        {
+          "value": "8.52px",
+          "count": 198
+        },
+        {
+          "value": "1.42px",
+          "count": 108
+        },
+        {
+          "value": "24px",
+          "count": 4
+        },
+        {
+          "value": "2px",
+          "count": 1
+        },
+        {
+          "value": "normal 24px",
+          "count": 1
+        },
+        {
+          "value": "0px",
+          "count": 1
+        },
+        {
+          "value": "1px",
+          "count": 1
+        },
+        {
+          "value": "30.72px",
+          "count": 1
+        }
+      ]
+    },
+    "cssVariables": {
+      "root": {
+        "--tw-border-spacing-x": "0",
+        "--tw-border-spacing-y": "0",
+        "--tw-translate-x": "0",
+        "--tw-translate-y": "0",
+        "--tw-rotate": "0",
+        "--tw-skew-x": "0",
+        "--tw-skew-y": "0",
+        "--tw-scale-x": "1",
+        "--tw-scale-y": "1",
+        "--tw-scroll-snap-strictness": "proximity",
+        "--tw-ring-offset-width": "0px",
+        "--tw-ring-offset-color": "#fff",
+        "--tw-ring-color": "rgb(59 130 246/0.5)",
+        "--tw-ring-offset-shadow": "0 0 #0000",
+        "--tw-ring-shadow": "0 0 #0000",
+        "--tw-shadow": "0 0 #0000",
+        "--tw-shadow-colored": "0 0 #0000",
+        "--background": "0 0% 100%",
+        "--foreground": "222.2 84% 4.9%",
+        "--card": "0 0% 100%",
+        "--card-foreground": "222.2 84% 4.9%",
+        "--popover": "0 0% 100%",
+        "--popover-foreground": "222.2 84% 4.9%",
+        "--primary": "160 64% 30%",
+        "--primary-foreground": "210 40% 98%",
+        "--secondary": "210 40% 96.1%",
+        "--secondary-foreground": "222.2 47.4% 11.2%",
+        "--muted": "210 40% 96.1%",
+        "--muted-foreground": "215.4 16.3% 46.9%",
+        "--accent": "#07798A",
+        "--accent-foreground": "222.2 47.4% 11.2%",
+        "--destructive": "0 84.2% 60.2%",
+        "--destructive-foreground": "210 40% 98%",
+        "--border": "#E7DFD1",
+        "--input": "214.3 31.8% 91.4%",
+        "--ring": "222.2 84% 4.9%",
+        "--radius": "0.5rem",
+        "--sidebar-background": "0 0% 98%",
+        "--sidebar-foreground": "240 5.3% 26.1%",
+        "--sidebar-primary": "240 5.9% 10%",
+        "--sidebar-primary-foreground": "0 0% 98%",
+        "--sidebar-accent": "240 4.8% 95.9%",
+        "--sidebar-accent-foreground": "240 5.9% 10%",
+        "--sidebar-border": "220 13% 91%",
+        "--sidebar-ring": "217.2 91.2% 59.8%",
+        "--cyan": "#17FAFF",
+        "--gold": "#F2C300",
+        "--cyan-bright": "#17FAFF",
+        "--cyan-500": "#0FC3CE",
+        "--cyan-600": "#0A9AA6",
+        "--cyan-ink": "#07798A",
+        "--cyan-tint": "#E6FCFD",
+        "--gold-bright": "#F2C300",
+        "--gold-500": "#DBA800",
+        "--gold-600": "#B88A00",
+        "--gold-ink": "#7A5C00",
+        "--gold-tint": "#FCF4CC",
+        "--paper-0": "#FFFFFF",
+        "--paper-50": "#FBF8F2",
+        "--paper-100": "#F4EFE6",
+        "--paper-200": "#E7DFD1",
+        "--paper-300": "#D6CCBA",
+        "--ink-900": "#16130D",
+        "--ink-700": "#3A352C",
+        "--ink-500": "#6E675A",
+        "--ink-400": "#968E7E",
+        "--black-pure": "#0B0A07"
+      },
+      "body": {}
+    },
+    "cssVariableCount": 206,
+    "sections": [
+      {
+        "top": -14,
+        "height": 770,
+        "heading": null,
+        "text": "A CONFESSION I once opened my laptop to send an email and somehow ended up researching whether medieval monks had better attention spans than we do. Steven P. F",
+        "bg": "rgba(0, 0, 0, 0)",
+        "bgImage": false,
+        "bgVideo": false,
+        "id": null,
+        "cls": "sukha-confession"
+      },
+      {
+        "top": 756,
+        "height": 1300,
+        "heading": "One wasted afternoon later, I set out to never say these phrases again:",
+        "text": "One wasted afternoon later, I set out to never say these phrases again: “Where did the day go?” “I'll get up early and finish tomorrow.” “I’ll get to that right",
+        "bg": "rgba(0, 0, 0, 0)",
+        "bgImage": false,
+        "bgVideo": false,
+        "id": "more",
+        "cls": "sukha-stack"
+      },
+      {
+        "top": 2056,
+        "height": 860,
+        "heading": "I get a day's worth of work done by noon. Now I lecture on how to find your Flow State.",
+        "text": "I get a day's worth of work done by noon. Now I lecture on how to find your Flow State. I've given over 400 talks on Flow States and you're welcome to watch som",
+        "bg": "rgba(0, 0, 0, 0)",
+        "bgImage": false,
+        "bgVideo": false,
+        "id": null,
+        "cls": "sukha-flow"
+      },
+      {
+        "top": 2916,
+        "height": 898,
+        "heading": "I know, I know — what's a Flow State?",
+        "text": "I know, I know — what's a Flow State? Flow is a measurable, almost magical brain state. Your prefrontal cortex that makes you self-conscious quiets down… norepi",
+        "bg": "rgba(0, 0, 0, 0)",
+        "bgImage": false,
+        "bgVideo": false,
+        "id": null,
+        "cls": "sukha-flowdef"
+      },
+      {
+        "top": 3814,
+        "height": 1334,
+        "heading": "I experimented on myself. The 3 things that reliably get me into flow are:",
+        "text": "I experimented on myself. The 3 things that reliably get me into flow are: Music to block out the world A to-do list and a timer to stay on track A friendly voi",
+        "bg": "rgba(0, 0, 0, 0)",
+        "bgImage": false,
+        "bgVideo": false,
+        "id": null,
+        "cls": "sukha-feat"
+      },
+      {
+        "top": 5148,
+        "height": 1307,
+        "heading": null,
+        "text": "Based on this, Tony & I designed a simple website that runs in the background while we work: Click/tap the gold dots to learn more",
+        "bg": "rgba(0, 0, 0, 0)",
+        "bgImage": false,
+        "bgVideo": false,
+        "id": null,
+        "cls": "sukha-note"
+      },
+      {
+        "top": 6455,
+        "height": 1031,
+        "heading": "It works for us…and apparently a lot of others :)",
+        "text": "It works for us…and apparently a lot of others :) “I had become a writer who didn't write. Until I found Sukha.” 5-star review, read the original Jeanne B. Writ",
+        "bg": "rgba(0, 0, 0, 0)",
+        "bgImage": false,
+        "bgVideo": false,
+        "id": null,
+        "cls": "sukha-testi"
+      },
+      {
+        "top": 7485,
+        "height": 719,
+        "heading": "Here’s what we stuck in it",
+        "text": "Here’s what we stuck in it Here’s what we stuck in it FEATURE SUKHA WEBSITE BLOCKERS MUSIC APPS TIMER APPS COWORKING APPS PHONE‑LOCK GAMES A CALM PLACE TO WORK ",
+        "bg": "rgba(0, 0, 0, 0)",
+        "bgImage": false,
+        "bgVideo": false,
+        "id": null,
+        "cls": "cmp-table-wrap cmp-table-wrap--boxed"
+      },
+      {
+        "top": 8205,
+        "height": 834,
+        "heading": null,
+        "text": "My favorite thing any Sukha member has ever said to me: “I have two kinds of days now: 3pm I'm playing with my kids, or 6pm I'm still at my desk wondering where",
+        "bg": "rgba(0, 0, 0, 0)",
+        "bgImage": false,
+        "bgVideo": false,
+        "id": null,
+        "cls": "sukha-herot"
+      },
+      {
+        "top": 9039,
+        "height": 998,
+        "heading": "Would you like a free trial?",
+        "text": "Would you like a free trial? Get a task in mind Start your 3-day free trial Click the big play button Sukha runs in the background while you work... Runs on Mac",
+        "bg": "rgba(0, 0, 0, 0)",
+        "bgImage": false,
+        "bgVideo": false,
+        "id": null,
+        "cls": "sukha-try"
+      },
+      {
+        "top": 10037,
+        "height": 2399,
+        "heading": "Frequently asked questions",
+        "text": "Frequently asked questions I already have Spotify for music, Todoist for tasks, Cold Turkey to block websites, Brick to lock my phone and a free Pomodoro timer ",
+        "bg": "rgba(0, 0, 0, 0)",
+        "bgImage": false,
+        "bgVideo": false,
+        "id": null,
+        "cls": "sukha-faq"
+      },
+      {
+        "top": 12437,
+        "height": 1046,
+        "heading": null,
+        "text": "Tony & I have both done laundry to avoid sending an email…we have minds that wander but still want to win. We built Sukha because we wanted to feel unstoppable.",
+        "bg": "rgba(0, 0, 0, 0)",
+        "bgImage": false,
+        "bgVideo": false,
+        "id": null,
+        "cls": "sukha-cta"
+      }
+    ],
+    "videos": [],
+    "images": {
+      "total": 1005,
+      "missingAlt": 0,
+      "emptyAlt": 712,
+      "decorativeSvg": 109
+    },
+    "a11y": {
+      "skipLink": false,
+      "htmlLang": "en",
+      "h1Count": 1,
+      "headingsOrder": [
+        "H1",
+        "H2",
+        "H2",
+        "H2",
+        "H2",
+        "H3",
+        "H3",
+        "H3",
+        "H2",
+        "H2",
+        "H2",
+        "H2"
+      ],
+      "unnamedLinks": 0,
+      "unnamedButtons": 0,
+      "inputsWithoutLabel": 0,
+      "ariaHiddenFocusable": 0,
+      "focusableCount": 330
+    },
+    "contentOutline": [
+      {
+        "tag": "H1",
+        "text": "Sukha: an all-in-one focus app and distraction blocker for Mac, Windows and Chromebook, and a full flow state app for focus and healthy prod"
+      },
+      {
+        "tag": "H2",
+        "text": "One wasted afternoon later, I set out to never say these phrases again:"
+      },
+      {
+        "tag": "H2",
+        "text": "I get a day's worth of work done by noon. Now I lecture on how to find your Flow State."
+      },
+      {
+        "tag": "H2",
+        "text": "I know, I know — what's a Flow State?"
+      },
+      {
+        "tag": "H2",
+        "text": "I experimented on myself. The 3 things that reliably get me into flow are:"
+      },
+      {
+        "tag": "H3",
+        "text": "Music to block out the world"
+      },
+      {
+        "tag": "H3",
+        "text": "A to-do list and a timer to stay on track"
+      },
+      {
+        "tag": "H3",
+        "text": "A friendly voice to keep me off my phone and social media"
+      },
+      {
+        "tag": "H2",
+        "text": "It works for us…and apparently a lot of others :)"
+      },
+      {
+        "tag": "H2",
+        "text": "Here’s what we stuck in it"
+      },
+      {
+        "tag": "H2",
+        "text": "Would you like a free trial?"
+      },
+      {
+        "tag": "H2",
+        "text": "Frequently asked questions"
+      }
+    ]
+  }
+}

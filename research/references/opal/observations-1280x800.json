@@ -1,0 +1,2511 @@
+{
+  "site": "opal",
+  "sourceUrl": "https://opalapp.com/",
+  "viewport": "1280x800",
+  "actions": [],
+  "consoleErrors": [
+    "Failed to load resource: the server responded with a status of 401 ()"
+  ],
+  "failedRequests": [
+    "GET https://opalapp.com/media/video/ios-block-screen-demo.mp4 :: net::ERR_ABORTED",
+    "GET https://opalapp.com/media/video/mac-block-screen-demo.mp4 :: net::ERR_ABORTED",
+    "GET https://opalapp.com/media/video/ios-block-screen-demo.mp4 :: net::ERR_ABORTED",
+    "GET https://opalapp.com/media/video/ios-block-screen-demo.mp4 :: net::ERR_ABORTED",
+    "GET https://opalapp.com/media/video/mac-block-screen-demo.mp4 :: net::ERR_ABORTED",
+    "GET https://www.googletagmanager.com/gtm.js?id=GTM-MRKF4NNN&gtm=4e6cg1 :: net::ERR_BLOCKED_BY_ORB",
+    "GET https://opalapp.com/media/video/ios-block-screen-demo.mp4 :: net::ERR_ABORTED",
+    "POST https://www.google.com/ccm/collect?rcb=3&frm=0&apvc=1&ae=g&auid=839900319.1798229766&dt=Opal%3A%20Screen%20Time%20App%20and%20App%20Blocker& :: net::ERR_ABORTED"
+  ],
+  "status": 200,
+  "loadMsDomContentLoaded": 2036,
+  "screenshot": "opal/screenshots/home-1280x800.png",
+  "fullScreenshot": "opal/screenshots/home-1280x800-full.png",
+  "data": {
+    "url": "https://opalapp.com/",
+    "title": "Opal: Screen Time App and App Blocker",
+    "lang": "en",
+    "meta": {
+      "description": "Opal is a free screen time app for iPhone, Android and Mac. Block distracting apps on a schedule or time limit and get a focus score every day.",
+      "themeColor": null,
+      "ogTitle": "Opal: Screen Time App and App Blocker",
+      "ogDescription": "Opal is a free screen time app for iPhone, Android and Mac. Block distracting apps on a schedule or time limit and get a focus score every day.",
+      "colorScheme": null
+    },
+    "document": {
+      "scrollHeight": 16154,
+      "scrollWidth": 1280,
+      "innerWidth": 1280,
+      "innerHeight": 800,
+      "bodyBg": "rgb(4, 4, 4)",
+      "bodyColor": "rgb(255, 255, 255)",
+      "bodyFont": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", sans-serif"
+    },
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "Attention on autopilot.",
+        "fontSize": "81.3225px",
+        "fontWeight": "700",
+        "color": "rgb(255, 255, 255)",
+        "fontFamily": "system-ui"
+      },
+      {
+        "tag": "H3",
+        "text": "5 to 6 hours. That’s the average time you’ll spend on your phone today — often without realizing. It’s time to fight back.",
+        "fontSize": "51.7507px",
+        "fontWeight": "600",
+        "color": "rgb(255, 255, 255)",
+        "fontFamily": "system-ui"
+      },
+      {
+        "tag": "H4",
+        "text": "Your day in one score",
+        "fontSize": "36.9648px",
+        "fontWeight": "600",
+        "color": "rgb(255, 255, 255)",
+        "fontFamily": "system-ui"
+      },
+      {
+        "tag": "H4",
+        "text": "Set your Rules",
+        "fontSize": "36.9648px",
+        "fontWeight": "700",
+        "color": "rgb(255, 255, 255)",
+        "fontFamily": "system-ui"
+      },
+      {
+        "tag": "H4",
+        "text": "Tap into focus",
+        "fontSize": "36.9648px",
+        "fontWeight": "700",
+        "color": "rgb(255, 255, 255)",
+        "fontFamily": "system-ui"
+      },
+      {
+        "tag": "H3",
+        "text": "Unlock precious Milestones",
+        "fontSize": "51.7507px",
+        "fontWeight": "600",
+        "color": "rgb(255, 255, 255)",
+        "fontFamily": "system-ui"
+      },
+      {
+        "tag": "H3",
+        "text": "Available on iPhone, Mac and Android",
+        "fontSize": "51.7507px",
+        "fontWeight": "600",
+        "color": "rgb(255, 255, 255)",
+        "fontFamily": "system-ui"
+      },
+      {
+        "tag": "H3",
+        "text": "Average time saved thanks to Opal",
+        "fontSize": "51.7507px",
+        "fontWeight": "600",
+        "color": "rgb(255, 255, 255)",
+        "fontFamily": "system-ui"
+      },
+      {
+        "tag": "H4",
+        "text": "saved daily",
+        "fontSize": "33.2683px",
+        "fontWeight": "700",
+        "color": "rgb(255, 255, 255)",
+        "fontFamily": "system-ui"
+      },
+      {
+        "tag": "H4",
+        "text": "saved each year",
+        "fontSize": "33.2683px",
+        "fontWeight": "700",
+        "color": "rgb(255, 255, 255)",
+        "fontFamily": "system-ui"
+      },
+      {
+        "tag": "H4",
+        "text": "of life reclaimed",
+        "fontSize": "33.2683px",
+        "fontWeight": "700",
+        "color": "rgb(255, 255, 255)",
+        "fontFamily": "system-ui"
+      },
+      {
+        "tag": "H3",
+        "text": "“This app has changed my life”",
+        "fontSize": "51.7507px",
+        "fontWeight": "600",
+        "color": "rgb(255, 255, 255)",
+        "fontFamily": "system-ui"
+      },
+      {
+        "tag": "H3",
+        "text": "Opal in the press",
+        "fontSize": "59.1436px",
+        "fontWeight": "600",
+        "color": "rgb(255, 255, 255)",
+        "fontFamily": "system-ui"
+      },
+      {
+        "tag": "H3",
+        "text": "Stay in the Loop",
+        "fontSize": "51.7507px",
+        "fontWeight": "600",
+        "color": "rgb(255, 255, 255)",
+        "fontFamily": "system-ui"
+      },
+      {
+        "tag": "H2",
+        "text": "Improve your focus, find your flow.",
+        "fontSize": "59.1436px",
+        "fontWeight": "600",
+        "color": "rgb(255, 255, 255)",
+        "fontFamily": "system-ui"
+      },
+      {
+        "tag": "H2",
+        "text": "Want a mystery discount?",
+        "fontSize": "44px",
+        "fontWeight": "700",
+        "color": "rgb(255, 255, 255)",
+        "fontFamily": "system-ui"
+      }
+    ],
+    "landmarks": 13,
+    "landmarkBreakdown": [
+      {
+        "tag": "header",
+        "count": 0
+      },
+      {
+        "tag": "nav",
+        "count": 1
+      },
+      {
+        "tag": "main",
+        "count": 0
+      },
+      {
+        "tag": "footer",
+        "count": 0
+      },
+      {
+        "tag": "aside",
+        "count": 0
+      },
+      {
+        "tag": "section",
+        "count": 12
+      },
+      {
+        "tag": "article",
+        "count": 0
+      },
+      {
+        "tag": "form",
+        "count": 0
+      }
+    ],
+    "header": null,
+    "headerCandidates": [
+      {
+        "tag": "DIV",
+        "cls": "c-nav w-nav",
+        "top": 48,
+        "height": 63,
+        "position": "relative",
+        "bg": "rgba(0, 0, 0, 0)",
+        "text": "Our Story Use Cases Pricing For Schools Support Try for free"
+      },
+      {
+        "tag": "NAV",
+        "cls": "c-nav__menu w-nav-menu",
+        "top": 54,
+        "height": 51,
+        "position": "relative",
+        "bg": "rgba(0, 0, 0, 0)",
+        "text": "Our Story Use Cases Pricing For Schools Support Try for free"
+      },
+      {
+        "tag": "DIV",
+        "cls": "c-hero__app-store-ratings__header",
+        "top": 520,
+        "height": 19,
+        "position": "static",
+        "bg": "rgba(0, 0, 0, 0)",
+        "text": "4.8"
+      },
+      {
+        "tag": "DIV",
+        "cls": "c-header__content video",
+        "top": 692,
+        "height": 482,
+        "position": "sticky",
+        "bg": "rgba(0, 0, 0, 0)",
+        "text": "Watch our new launch video"
+      },
+      {
+        "tag": "DIV",
+        "cls": "c-core-feature__header",
+        "top": 4341,
+        "height": 96,
+        "position": "static",
+        "bg": "rgba(0, 0, 0, 0)",
+        "text": "Opal Score ® Your day in one score"
+      },
+      {
+        "tag": "DIV",
+        "cls": "c-header__caption cc-fade-up visible",
+        "top": 4341,
+        "height": 36,
+        "position": "static",
+        "bg": "rgba(255, 255, 255, 0.04)",
+        "text": "Opal Score ®"
+      }
+    ],
+    "links": [
+      {
+        "text": "",
+        "ariaLabel": "Opal home",
+        "href": "https://opalapp.com/",
+        "rect": {
+          "x": 96,
+          "y": 62,
+          "w": 72,
+          "h": 35
+        },
+        "color": "rgb(0, 0, 0)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "underline",
+        "target": null
+      },
+      {
+        "text": "Our Story",
+        "ariaLabel": null,
+        "href": "https://opalapp.com/about",
+        "rect": {
+          "x": 477,
+          "y": 54,
+          "w": 73,
+          "h": 51
+        },
+        "color": "rgb(255, 255, 255)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "16.6341px",
+        "fontWeight": "500",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": null
+      },
+      {
+        "text": "Use Cases",
+        "ariaLabel": null,
+        "href": "https://opalapp.com/use-cases",
+        "rect": {
+          "x": 598,
+          "y": 54,
+          "w": 74,
+          "h": 51
+        },
+        "color": "rgb(255, 255, 255)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "16.6341px",
+        "fontWeight": "500",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": null
+      },
+      {
+        "text": "Pricing",
+        "ariaLabel": null,
+        "href": "https://opalapp.com/pricing",
+        "rect": {
+          "x": 720,
+          "y": 54,
+          "w": 52,
+          "h": 51
+        },
+        "color": "rgb(255, 255, 255)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "16.6341px",
+        "fontWeight": "500",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": null
+      },
+      {
+        "text": "For Schools",
+        "ariaLabel": null,
+        "href": "https://opalapp.com/for-schools",
+        "rect": {
+          "x": 820,
+          "y": 54,
+          "w": 87,
+          "h": 51
+        },
+        "color": "rgb(255, 255, 255)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "16.6341px",
+        "fontWeight": "500",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": null
+      },
+      {
+        "text": "Support",
+        "ariaLabel": null,
+        "href": "https://opalapp.com/help",
+        "rect": {
+          "x": 955,
+          "y": 54,
+          "w": 61,
+          "h": 51
+        },
+        "color": "rgb(255, 255, 255)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "16.6341px",
+        "fontWeight": "500",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": null
+      },
+      {
+        "text": "Try for free",
+        "ariaLabel": null,
+        "href": "https://opalapp.com/pricing",
+        "rect": {
+          "x": 1065,
+          "y": 54,
+          "w": 125,
+          "h": 51
+        },
+        "color": "rgb(0, 0, 0)",
+        "bg": "rgb(255, 255, 255)",
+        "fontSize": "18px",
+        "fontWeight": "600",
+        "radius": "999px",
+        "textDecoration": "none",
+        "target": null
+      },
+      {
+        "text": "",
+        "ariaLabel": "Download on the App Store",
+        "href": "https://apps.apple.com/us/app/opal-screen-time-control/id1497465230",
+        "rect": {
+          "x": 410,
+          "y": 432,
+          "w": 142,
+          "h": 48
+        },
+        "color": "rgb(0, 0, 0)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "underline",
+        "target": "_blank"
+      },
+      {
+        "text": "",
+        "ariaLabel": "Get it on Google Play",
+        "href": "https://play.google.com/store/apps/details?id=com.withopal.opal",
+        "rect": {
+          "x": 564,
+          "y": 432,
+          "w": 152,
+          "h": 48
+        },
+        "color": "rgb(0, 0, 0)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "underline",
+        "target": "_blank"
+      },
+      {
+        "text": "",
+        "ariaLabel": "Download for Mac",
+        "href": "https://opalapp.com/mac/download",
+        "rect": {
+          "x": 728,
+          "y": 432,
+          "w": 142,
+          "h": 48
+        },
+        "color": "rgb(0, 0, 0)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "underline",
+        "target": "_blank"
+      },
+      {
+        "text": "Vivian Phung 🇺🇸 New York, USA iOS Engineer at Instagram",
+        "ariaLabel": null,
+        "href": "https://twitter.com/vivianphung/status/1354193262689579014?ref_src=twsrc%5Etfw%7Ctwcamp%5Eembeddedtimeline%7Ctwterm%5Ecollection%3A1322428140166160385%7Ctwgr%5EeyJ0ZndfZXhwZXJpbWVudHNfY29va2llX2V4cGlyYXRpb24iOnsiYnVja2V0IjoxMjA5NjAwLCJ2ZXJzaW9uIjpudWxsfSwidGZ3X2hvcml6b25fdHdlZXRfZW1iZWRfOTU1NSI6eyJidWNrZXQiOiJodGUiLCJ2ZXJzaW9uIjpudWxsfSwidGZ3X3NwYWNlX2NhcmQiOnsiYnVja2V0Ijoib2ZmIiwidmVyc2lvbiI6bnVsbH19%7Ctwcon%5Etimelinechrome&ref_url=https%3A%2F%2Fwww.opal.so%2Flove",
+        "rect": {
+          "x": -576,
+          "y": 12059,
+          "w": 280,
+          "h": 350
+        },
+        "color": "rgb(0, 0, 0)",
+        "bg": "rgba(255, 255, 255, 0.01)",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "radius": "32px",
+        "textDecoration": "none",
+        "target": null
+      },
+      {
+        "text": "Kevin Parry 🇨🇦 Toronto, Canada Stop-Motion Animator + Video Wizard",
+        "ariaLabel": null,
+        "href": "https://twitter.com/kevinbparry/status/1367819256314880002?ref_src=twsrc%5Etfw%7Ctwcamp%5Eembeddedtimeline%7Ctwterm%5Ecollection%3A1322428140166160385%7Ctwgr%5EeyJ0ZndfZXhwZXJpbWVudHNfY29va2llX2V4cGlyYXRpb24iOnsiYnVja2V0IjoxMjA5NjAwLCJ2ZXJzaW9uIjpudWxsfSwidGZ3X2hvcml6b25fdHdlZXRfZW1iZWRfOTU1NSI6eyJidWNrZXQiOiJodGUiLCJ2ZXJzaW9uIjpudWxsfSwidGZ3X3NwYWNlX2NhcmQiOnsiYnVja2V0Ijoib2ZmIiwidmVyc2lvbiI6bnVsbH19%7Ctwcon%5Etimelinechrome&ref_url=https%3A%2F%2Fwww.opal.so%2Flove",
+        "rect": {
+          "x": -248,
+          "y": 12059,
+          "w": 280,
+          "h": 350
+        },
+        "color": "rgb(0, 0, 0)",
+        "bg": "rgba(255, 255, 255, 0.01)",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "radius": "32px",
+        "textDecoration": "none",
+        "target": null
+      },
+      {
+        "text": "Hugo 🇫🇷 Paris, France Journalist",
+        "ariaLabel": null,
+        "href": "https://opalapp.com/#",
+        "rect": {
+          "x": 80,
+          "y": 12059,
+          "w": 280,
+          "h": 350
+        },
+        "color": "rgb(0, 0, 0)",
+        "bg": "rgba(255, 255, 255, 0.01)",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "radius": "32px",
+        "textDecoration": "none",
+        "target": null
+      },
+      {
+        "text": "Ella Emhoff 🇺🇸 Brooklyn, NY Artist and Fashion Designer",
+        "ariaLabel": null,
+        "href": "https://www.instagram.com/p/DBq9eBJPHCc/?img_index=1",
+        "rect": {
+          "x": 408,
+          "y": 12059,
+          "w": 280,
+          "h": 350
+        },
+        "color": "rgb(0, 0, 0)",
+        "bg": "rgba(255, 255, 255, 0.01)",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "radius": "32px",
+        "textDecoration": "none",
+        "target": null
+      },
+      {
+        "text": "Katie Chiou 🇺🇸 New York, USA Platform at FirstMark Capital",
+        "ariaLabel": null,
+        "href": "https://twitter.com/katiewav/status/1324770248449470464?ref_src=twsrc%5Etfw%7Ctwcamp%5Eembeddedtimeline%7Ctwterm%5Ecollection%3A1322428140166160385%7Ctwgr%5EeyJ0ZndfZXhwZXJpbWVudHNfY29va2llX2V4cGlyYXRpb24iOnsiYnVja2V0IjoxMjA5NjAwLCJ2ZXJzaW9uIjpudWxsfSwidGZ3X2hvcml6b25fdHdlZXRfZW1iZWRfOTU1NSI6eyJidWNrZXQiOiJodGUiLCJ2ZXJzaW9uIjpudWxsfSwidGZ3X3NwYWNlX2NhcmQiOnsiYnVja2V0Ijoib2ZmIiwidmVyc2lvbiI6bnVsbH19%7Ctwcon%5Etimelinechrome&ref_url=https%3A%2F%2Fwww.opal.so%2Flove",
+        "rect": {
+          "x": 736,
+          "y": 12059,
+          "w": 280,
+          "h": 350
+        },
+        "color": "rgb(0, 0, 0)",
+        "bg": "rgba(255, 255, 255, 0.01)",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "radius": "32px",
+        "textDecoration": "none",
+        "target": null
+      },
+      {
+        "text": "Meher Goel 🇺🇸 New York, USA Senior Product Designer Etsy",
+        "ariaLabel": null,
+        "href": "https://twitter.com/mehermakes/status/1328059212610605056?ref_src=twsrc%5Etfw%7Ctwcamp%5Eembeddedtimeline%7Ctwterm%5Ecollection%3A1322428140166160385%7Ctwgr%5EeyJ0ZndfZXhwZXJpbWVudHNfY29va2llX2V4cGlyYXRpb24iOnsiYnVja2V0IjoxMjA5NjAwLCJ2ZXJzaW9uIjpudWxsfSwidGZ3X2hvcml6b25fdHdlZXRfZW1iZWRfOTU1NSI6eyJidWNrZXQiOiJodGUiLCJ2ZXJzaW9uIjpudWxsfSwidGZ3X3NwYWNlX2NhcmQiOnsiYnVja2V0Ijoib2ZmIiwidmVyc2lvbiI6bnVsbH19%7Ctwcon%5Etimelinechrome&ref_url=https%3A%2F%2Fwww.opal.so%2Flove",
+        "rect": {
+          "x": 1064,
+          "y": 12059,
+          "w": 280,
+          "h": 350
+        },
+        "color": "rgb(0, 0, 0)",
+        "bg": "rgba(255, 255, 255, 0.01)",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "radius": "32px",
+        "textDecoration": "none",
+        "target": null
+      },
+      {
+        "text": "Cathy Dinas 🇺🇸 Los Angeles, USA Director of Operations at Backstage Capital",
+        "ariaLabel": null,
+        "href": "https://twitter.com/cathydinas/status/1320590620210032640?ref_src=twsrc%5Etfw%7Ctwcamp%5Eembeddedtimeline%7Ctwterm%5Ecollection%3A1322428140166160385%7Ctwgr%5EeyJ0ZndfZXhwZXJpbWVudHNfY29va2llX2V4cGlyYXRpb24iOnsiYnVja2V0IjoxMjA5NjAwLCJ2ZXJzaW9uIjpudWxsfSwidGZ3X2hvcml6b25fdHdlZXRfZW1iZWRfOTU1NSI6eyJidWNrZXQiOiJodGUiLCJ2ZXJzaW9uIjpudWxsfSwidGZ3X3NwYWNlX2NhcmQiOnsiYnVja2V0Ijoib2ZmIiwidmVyc2lvbiI6bnVsbH19&ref_url=https%3A%2F%2Fwww.opal.so%2Flove",
+        "rect": {
+          "x": 1392,
+          "y": 12059,
+          "w": 280,
+          "h": 350
+        },
+        "color": "rgb(0, 0, 0)",
+        "bg": "rgba(255, 255, 255, 0.01)",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "radius": "32px",
+        "textDecoration": "none",
+        "target": null
+      },
+      {
+        "text": "Lars 🇺🇸 New York, USA Activist",
+        "ariaLabel": null,
+        "href": "https://opalapp.com/#",
+        "rect": {
+          "x": 1720,
+          "y": 12059,
+          "w": 280,
+          "h": 350
+        },
+        "color": "rgb(0, 0, 0)",
+        "bg": "rgba(255, 255, 255, 0.01)",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "radius": "32px",
+        "textDecoration": "none",
+        "target": null
+      },
+      {
+        "text": "David Shanhun 🇳🇿 New Zealand Musician",
+        "ariaLabel": null,
+        "href": "https://opalapp.com/#",
+        "rect": {
+          "x": 2048,
+          "y": 12059,
+          "w": 280,
+          "h": 350
+        },
+        "color": "rgb(0, 0, 0)",
+        "bg": "rgba(255, 255, 255, 0.01)",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "radius": "32px",
+        "textDecoration": "none",
+        "target": null
+      },
+      {
+        "text": "Nicole Vignola 🇺🇸 USA Neuroscientist",
+        "ariaLabel": null,
+        "href": "https://opalapp.com/#",
+        "rect": {
+          "x": 2376,
+          "y": 12059,
+          "w": 280,
+          "h": 350
+        },
+        "color": "rgb(0, 0, 0)",
+        "bg": "rgba(255, 255, 255, 0.01)",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "radius": "32px",
+        "textDecoration": "none",
+        "target": null
+      },
+      {
+        "text": "Dr Chris Lee 🇺🇸 USA Digital Creator",
+        "ariaLabel": null,
+        "href": "https://opalapp.com/#",
+        "rect": {
+          "x": -3885,
+          "y": 12457,
+          "w": 280,
+          "h": 350
+        },
+        "color": "rgb(0, 0, 0)",
+        "bg": "rgba(255, 255, 255, 0.01)",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "radius": "32px",
+        "textDecoration": "none",
+        "target": null
+      },
+      {
+        "text": "Mollie Eastman 🇺🇸 USA Entrepreneur",
+        "ariaLabel": null,
+        "href": "https://opalapp.com/#",
+        "rect": {
+          "x": -3557,
+          "y": 12457,
+          "w": 280,
+          "h": 350
+        },
+        "color": "rgb(0, 0, 0)",
+        "bg": "rgba(255, 255, 255, 0.01)",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "radius": "32px",
+        "textDecoration": "none",
+        "target": null
+      },
+      {
+        "text": "Steve Schlafman 🇺🇸 New York, USA Professional Coach. Founder of HighOutput",
+        "ariaLabel": null,
+        "href": "https://opalapp.com/#",
+        "rect": {
+          "x": -3229,
+          "y": 12457,
+          "w": 280,
+          "h": 350
+        },
+        "color": "rgb(0, 0, 0)",
+        "bg": "rgba(255, 255, 255, 0.01)",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "radius": "32px",
+        "textDecoration": "none",
+        "target": null
+      },
+      {
+        "text": "Simone 🇺🇸 Los Angeles, CA Pro Soccer Player",
+        "ariaLabel": null,
+        "href": "https://opalapp.com/#",
+        "rect": {
+          "x": -2901,
+          "y": 12457,
+          "w": 280,
+          "h": 350
+        },
+        "color": "rgb(0, 0, 0)",
+        "bg": "rgba(255, 255, 255, 0.01)",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "radius": "32px",
+        "textDecoration": "none",
+        "target": null
+      },
+      {
+        "text": "Job van der Voort 🇳🇱 Amsterdam, NL Co-founder and CEO of Remote",
+        "ariaLabel": null,
+        "href": "https://twitter.com/Jobvo/status/1374722678813306881?ref_src=twsrc%5Etfw%7Ctwcamp%5Eembeddedtimeline%7Ctwterm%5Ecollection%3A1322428140166160385%7Ctwgr%5EeyJ0ZndfZXhwZXJpbWVudHNfY29va2llX2V4cGlyYXRpb24iOnsiYnVja2V0IjoxMjA5NjAwLCJ2ZXJzaW9uIjpudWxsfSwidGZ3X2hvcml6b25fdHdlZXRfZW1iZWRfOTU1NSI6eyJidWNrZXQiOiJodGUiLCJ2ZXJzaW9uIjpudWxsfSwidGZ3X3NwYWNlX2NhcmQiOnsiYnVja2V0Ijoib2ZmIiwidmVyc2lvbiI6bnVsbH19%7Ctwcon%5Etimelinechrome&ref_url=https%3A%2F%2Fwww.opal.so%2Flove",
+        "rect": {
+          "x": -2573,
+          "y": 12457,
+          "w": 280,
+          "h": 350
+        },
+        "color": "rgb(0, 0, 0)",
+        "bg": "rgba(255, 255, 255, 0.01)",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "radius": "32px",
+        "textDecoration": "none",
+        "target": null
+      },
+      {
+        "text": "Frank Bach 🇺🇸 Los Angeles, CA Lead Designer",
+        "ariaLabel": null,
+        "href": "https://twitter.com/francois_bach/status/1354190270917558272?ref_src=twsrc%5Etfw%7Ctwcamp%5Eembeddedtimeline%7Ctwterm%5Ecollection%3A1322428140166160385%7Ctwgr%5EeyJ0ZndfZXhwZXJpbWVudHNfY29va2llX2V4cGlyYXRpb24iOnsiYnVja2V0IjoxMjA5NjAwLCJ2ZXJzaW9uIjpudWxsfSwidGZ3X2hvcml6b25fdHdlZXRfZW1iZWRfOTU1NSI6eyJidWNrZXQiOiJodGUiLCJ2ZXJzaW9uIjpudWxsfSwidGZ3X3NwYWNlX2NhcmQiOnsiYnVja2V0Ijoib2ZmIiwidmVyc2lvbiI6bnVsbH19%7Ctwcon%5Etimelinechrome&ref_url=https%3A%2F%2Fwww.opal.so%2Flove",
+        "rect": {
+          "x": -2245,
+          "y": 12457,
+          "w": 280,
+          "h": 350
+        },
+        "color": "rgb(0, 0, 0)",
+        "bg": "rgba(255, 255, 255, 0.01)",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "radius": "32px",
+        "textDecoration": "none",
+        "target": null
+      },
+      {
+        "text": "Lily Nguyen 🇺🇸 San Francisco, USA Computational Designer, Zora",
+        "ariaLabel": null,
+        "href": "https://twitter.com/lily___digital/status/1360497677713088517?ref_src=twsrc%5Etfw%7Ctwcamp%5Eembeddedtimeline%7Ctwterm%5Ecollection%3A1322428140166160385%7Ctwgr%5EeyJ0ZndfZXhwZXJpbWVudHNfY29va2llX2V4cGlyYXRpb24iOnsiYnVja2V0IjoxMjA5NjAwLCJ2ZXJzaW9uIjpudWxsfSwidGZ3X2hvcml6b25fdHdlZXRfZW1iZWRfOTU1NSI6eyJidWNrZXQiOiJodGUiLCJ2ZXJzaW9uIjpudWxsfSwidGZ3X3NwYWNlX2NhcmQiOnsiYnVja2V0Ijoib2ZmIiwidmVyc2lvbiI6bnVsbH19%7Ctwcon%5Etimelinechrome&ref_url=https%3A%2F%2Fwww.opal.so%2Flove",
+        "rect": {
+          "x": -1917,
+          "y": 12457,
+          "w": 280,
+          "h": 350
+        },
+        "color": "rgb(0, 0, 0)",
+        "bg": "rgba(255, 255, 255, 0.01)",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "radius": "32px",
+        "textDecoration": "none",
+        "target": null
+      },
+      {
+        "text": "Stewart Scott-Curran 🇺🇸 San Francisco, USA Senior Director of Brand at Loom",
+        "ariaLabel": null,
+        "href": "https://twitter.com/stewartsc/status/1354091677485387776?ref_src=twsrc%5Etfw%7Ctwcamp%5Eembeddedtimeline%7Ctwterm%5Ecollection%3A1322428140166160385%7Ctwgr%5EeyJ0ZndfZXhwZXJpbWVudHNfY29va2llX2V4cGlyYXRpb24iOnsiYnVja2V0IjoxMjA5NjAwLCJ2ZXJzaW9uIjpudWxsfSwidGZ3X2hvcml6b25fdHdlZXRfZW1iZWRfOTU1NSI6eyJidWNrZXQiOiJodGUiLCJ2ZXJzaW9uIjpudWxsfSwidGZ3X3NwYWNlX2NhcmQiOnsiYnVja2V0Ijoib2ZmIiwidmVyc2lvbiI6bnVsbH19%7Ctwcon%5Etimelinechrome&ref_url=https%3A%2F%2Fwww.opal.so%2Flove",
+        "rect": {
+          "x": -1589,
+          "y": 12457,
+          "w": 280,
+          "h": 350
+        },
+        "color": "rgb(0, 0, 0)",
+        "bg": "rgba(255, 255, 255, 0.01)",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "radius": "32px",
+        "textDecoration": "none",
+        "target": null
+      },
+      {
+        "text": "Clarkisha 🇺🇸 USA Critic",
+        "ariaLabel": null,
+        "href": "https://www.instagram.com/clarkishakent/?hl=en",
+        "rect": {
+          "x": -1261,
+          "y": 12457,
+          "w": 280,
+          "h": 350
+        },
+        "color": "rgb(0, 0, 0)",
+        "bg": "rgba(255, 255, 255, 0.01)",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "radius": "32px",
+        "textDecoration": "none",
+        "target": null
+      },
+      {
+        "text": "Everything You Need to Break Up With Your Phone, From Free Tricks to Phone Safes",
+        "ariaLabel": null,
+        "href": "https://www.nytimes.com/wirecutter/reviews/break-up-with-your-phone/",
+        "rect": {
+          "x": 96,
+          "y": 13209,
+          "w": 260,
+          "h": 101
+        },
+        "color": "rgb(0, 0, 0)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": "_blank"
+      },
+      {
+        "text": "Gentle Parenting My Smartphone Addiction",
+        "ariaLabel": null,
+        "href": "https://www.newyorker.com/culture/infinite-scroll/gentle-parenting-my-smartphone-addiction",
+        "rect": {
+          "x": 372,
+          "y": 13209,
+          "w": 260,
+          "h": 101
+        },
+        "color": "rgb(0, 0, 0)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": "_blank"
+      },
+      {
+        "text": "I’m spending £100 to block social media. We’re so hooked on mindless scrolling that compan",
+        "ariaLabel": null,
+        "href": "https://www.telegraph.co.uk/money/consumer-affairs/im-spending-100-to-block-social-media/",
+        "rect": {
+          "x": 648,
+          "y": 13209,
+          "w": 260,
+          "h": 101
+        },
+        "color": "rgb(0, 0, 0)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": "_blank"
+      },
+      {
+        "text": "I asked experts how to reduce screen time – here’s what they said",
+        "ariaLabel": null,
+        "href": "https://www.theguardian.com/thefilter-us/2026/jan/06/how-to-reduce-phone-screen-time",
+        "rect": {
+          "x": 924,
+          "y": 13209,
+          "w": 260,
+          "h": 101
+        },
+        "color": "rgb(0, 0, 0)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": "_blank"
+      },
+      {
+        "text": "It’s the third day of 2026. Are you resolving to get off your phone this year? Our writers",
+        "ariaLabel": null,
+        "href": "https://link.newyorker.com/view/5be9c9c92ddf9c72dc1729d3psxa9.4ewr/1b61e70b",
+        "rect": {
+          "x": 96,
+          "y": 13326,
+          "w": 260,
+          "h": 101
+        },
+        "color": "rgb(0, 0, 0)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": "_blank"
+      },
+      {
+        "text": "What a Digital Detox Can Do for You",
+        "ariaLabel": null,
+        "href": "https://www.wsj.com/health/wellness/what-a-digital-detox-can-do-for-you-e4b0b893",
+        "rect": {
+          "x": 372,
+          "y": 13326,
+          "w": 260,
+          "h": 101
+        },
+        "color": "rgb(0, 0, 0)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": "_blank"
+      },
+      {
+        "text": "Harvard-Westlake blocks TikTok and Clash Royale on student phones. How’s that going down?",
+        "ariaLabel": null,
+        "href": "https://www.latimes.com/california/story/2025-12-31/harvard-westlake-blocks-tiktok-clash-royale-on-student-phones-hows-that-going-down",
+        "rect": {
+          "x": 648,
+          "y": 13326,
+          "w": 260,
+          "h": 101
+        },
+        "color": "rgb(0, 0, 0)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": "_blank"
+      },
+      {
+        "text": "The best distraction blockers to jump-start your focus in the new year",
+        "ariaLabel": null,
+        "href": "https://techcrunch.com/2025/12/25/the-best-distraction-blockers-to-jumpstart-your-focus-in-the-new-year/",
+        "rect": {
+          "x": 924,
+          "y": 13326,
+          "w": 260,
+          "h": 101
+        },
+        "color": "rgb(0, 0, 0)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": "_blank"
+      },
+      {
+        "text": "Future of work piece “Your Phone Is Costing You Hours A Day — And Your Company Millions”",
+        "ariaLabel": null,
+        "href": "https://www.forbes.com/sites/jaimecatmull/2025/11/21/your-phone-is-costing-you-hours-a-day---and-your-company-millions/",
+        "rect": {
+          "x": 96,
+          "y": 13443,
+          "w": 260,
+          "h": 101
+        },
+        "color": "rgb(0, 0, 0)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": "_blank"
+      },
+      {
+        "text": "I helped build the architecture of addiction for social media and I see warning labels com",
+        "ariaLabel": null,
+        "href": "https://fortune.com/2025/11/19/opal-founder-ceo-kenneth-schlenker-warning-labels-for-social-media-addiction-doomscrolling/",
+        "rect": {
+          "x": 372,
+          "y": 13443,
+          "w": 260,
+          "h": 101
+        },
+        "color": "rgb(0, 0, 0)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": "_blank"
+      },
+      {
+        "text": "The Real-Life Diet of Chris Williamson, Who Thinks Fiber Is Coming for Protein’s Throne",
+        "ariaLabel": null,
+        "href": "https://www.gq.com/story/real-life-diet-chris-williamson-modern-wisdom",
+        "rect": {
+          "x": 648,
+          "y": 13443,
+          "w": 260,
+          "h": 101
+        },
+        "color": "rgb(0, 0, 0)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": "_blank"
+      },
+      {
+        "text": "Hold an ice cube – and shake like a dog: therapists on 16 simple, surprising ways to beat ",
+        "ariaLabel": null,
+        "href": "https://www.theguardian.com/lifeandstyle/2025/nov/20/hold-an-ice-cube-and-shake-like-a-dog-therapists-on-16-simple-surprising-ways-to-beat-stress",
+        "rect": {
+          "x": 924,
+          "y": 13443,
+          "w": 260,
+          "h": 101
+        },
+        "color": "rgb(0, 0, 0)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": "_blank"
+      },
+      {
+        "text": "Join Community Forum",
+        "ariaLabel": null,
+        "href": "https://community.opalapp.com/",
+        "rect": {
+          "x": 521,
+          "y": 13954,
+          "w": 238,
+          "h": 51
+        },
+        "color": "rgb(0, 0, 0)",
+        "bg": "rgb(255, 255, 255)",
+        "fontSize": "18px",
+        "fontWeight": "600",
+        "radius": "999px",
+        "textDecoration": "none",
+        "target": null
+      },
+      {
+        "text": "",
+        "ariaLabel": "Watch on YouTube",
+        "href": "https://youtu.be/u22rrhAPNwM",
+        "rect": {
+          "x": 0,
+          "y": 14125,
+          "w": 446,
+          "h": 250
+        },
+        "color": "rgb(0, 0, 0)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "radius": "16px",
+        "textDecoration": "underline",
+        "target": null
+      },
+      {
+        "text": "",
+        "ariaLabel": "Watch on YouTube",
+        "href": "https://youtu.be/AIqgkc7eaF0",
+        "rect": {
+          "x": 494,
+          "y": 14125,
+          "w": 446,
+          "h": 250
+        },
+        "color": "rgb(0, 0, 0)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "radius": "16px",
+        "textDecoration": "underline",
+        "target": null
+      },
+      {
+        "text": "",
+        "ariaLabel": "Watch on YouTube",
+        "href": "https://youtu.be/cjQpA-KU0N0?feature=shared",
+        "rect": {
+          "x": 989,
+          "y": 14125,
+          "w": 446,
+          "h": 250
+        },
+        "color": "rgb(0, 0, 0)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "radius": "16px",
+        "textDecoration": "underline",
+        "target": null
+      },
+      {
+        "text": "",
+        "ariaLabel": "Watch on YouTube",
+        "href": "https://youtu.be/K231oY133FY",
+        "rect": {
+          "x": 1483,
+          "y": 14125,
+          "w": 446,
+          "h": 250
+        },
+        "color": "rgb(0, 0, 0)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "radius": "16px",
+        "textDecoration": "underline",
+        "target": null
+      },
+      {
+        "text": "",
+        "ariaLabel": "Watch on YouTube",
+        "href": "https://youtu.be/mtHdpVv-LoI",
+        "rect": {
+          "x": 1978,
+          "y": 14125,
+          "w": 446,
+          "h": 250
+        },
+        "color": "rgb(0, 0, 0)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "radius": "16px",
+        "textDecoration": "underline",
+        "target": null
+      },
+      {
+        "text": "",
+        "ariaLabel": "Watch on YouTube",
+        "href": "https://youtu.be/eSngAAKDLQg",
+        "rect": {
+          "x": 2472,
+          "y": 14125,
+          "w": 446,
+          "h": 250
+        },
+        "color": "rgb(0, 0, 0)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "radius": "16px",
+        "textDecoration": "underline",
+        "target": null
+      },
+      {
+        "text": "",
+        "ariaLabel": "Watch on YouTube",
+        "href": "https://www.youtube.com/watch?v=zEQgoPBOz_s",
+        "rect": {
+          "x": 2967,
+          "y": 14125,
+          "w": 446,
+          "h": 250
+        },
+        "color": "rgb(0, 0, 0)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "radius": "16px",
+        "textDecoration": "underline",
+        "target": null
+      },
+      {
+        "text": "",
+        "ariaLabel": "Watch on YouTube",
+        "href": "https://www.youtube.com/watch?v=QMtbqLCMeEY",
+        "rect": {
+          "x": 3461,
+          "y": 14125,
+          "w": 446,
+          "h": 250
+        },
+        "color": "rgb(0, 0, 0)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "radius": "16px",
+        "textDecoration": "underline",
+        "target": null
+      },
+      {
+        "text": "",
+        "ariaLabel": "Watch on YouTube",
+        "href": "https://youtu.be/oiMBqQFjE7M",
+        "rect": {
+          "x": 3956,
+          "y": 14125,
+          "w": 446,
+          "h": 250
+        },
+        "color": "rgb(0, 0, 0)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "radius": "16px",
+        "textDecoration": "underline",
+        "target": null
+      },
+      {
+        "text": "",
+        "ariaLabel": "Opal on YouTube",
+        "href": "https://www.youtube.com/@opalapp",
+        "rect": {
+          "x": 569,
+          "y": 14546,
+          "w": 143,
+          "h": 24
+        },
+        "color": "rgb(0, 0, 0)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "underline",
+        "target": null
+      },
+      {
+        "text": "Try Opal for free",
+        "ariaLabel": null,
+        "href": "https://opalapp.com/quiz",
+        "rect": {
+          "x": 550,
+          "y": 15204,
+          "w": 179,
+          "h": 51
+        },
+        "color": "rgb(0, 0, 0)",
+        "bg": "rgb(255, 255, 255)",
+        "fontSize": "18px",
+        "fontWeight": "600",
+        "radius": "999px",
+        "textDecoration": "none",
+        "target": null
+      },
+      {
+        "text": "",
+        "ariaLabel": "Opal on X",
+        "href": "https://x.com/opalapp",
+        "rect": {
+          "x": 151,
+          "y": 15546,
+          "w": 21,
+          "h": 21
+        },
+        "color": "rgb(0, 0, 0)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "underline",
+        "target": null
+      },
+      {
+        "text": "",
+        "ariaLabel": "Opal on TikTok",
+        "href": "https://www.tiktok.com/@opal",
+        "rect": {
+          "x": 201,
+          "y": 15545,
+          "w": 18,
+          "h": 22
+        },
+        "color": "rgb(0, 0, 0)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "underline",
+        "target": null
+      },
+      {
+        "text": "",
+        "ariaLabel": "Opal on Instagram",
+        "href": "https://www.instagram.com/opalapp/",
+        "rect": {
+          "x": 249,
+          "y": 15545,
+          "w": 21,
+          "h": 22
+        },
+        "color": "rgb(0, 0, 0)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "underline",
+        "target": null
+      },
+      {
+        "text": "Free Trial",
+        "ariaLabel": null,
+        "href": "https://opalapp.com/pricing",
+        "rect": {
+          "x": 497,
+          "y": 15516,
+          "w": 146,
+          "h": 22
+        },
+        "color": "rgba(173, 168, 188, 0.71)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "14.7859px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": null
+      },
+      {
+        "text": "Features",
+        "ariaLabel": null,
+        "href": "https://opalapp.com/features",
+        "rect": {
+          "x": 497,
+          "y": 15590,
+          "w": 146,
+          "h": 22
+        },
+        "color": "rgba(173, 168, 188, 0.71)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "14.7859px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": null
+      },
+      {
+        "text": "Download for iOS",
+        "ariaLabel": null,
+        "href": "https://apps.apple.com/us/app/opal-screen-time-for-focus/id1497465230",
+        "rect": {
+          "x": 497,
+          "y": 15627,
+          "w": 146,
+          "h": 22
+        },
+        "color": "rgba(173, 168, 188, 0.71)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "14.7859px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": "_blank"
+      },
+      {
+        "text": "Download for Mac",
+        "ariaLabel": null,
+        "href": "https://opalapp.com/mac/download",
+        "rect": {
+          "x": 497,
+          "y": 15664,
+          "w": 146,
+          "h": 22
+        },
+        "color": "rgba(173, 168, 188, 0.71)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "14.7859px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": null
+      },
+      {
+        "text": "Download for Android",
+        "ariaLabel": null,
+        "href": "https://opalapp.com/android",
+        "rect": {
+          "x": 497,
+          "y": 15701,
+          "w": 146,
+          "h": 22
+        },
+        "color": "rgba(173, 168, 188, 0.71)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "14.7859px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": null
+      },
+      {
+        "text": "Scrolling Kills",
+        "ariaLabel": null,
+        "href": "https://scrollingkills.us/",
+        "rect": {
+          "x": 702,
+          "y": 15516,
+          "w": 86,
+          "h": 22
+        },
+        "color": "rgba(173, 168, 188, 0.71)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "14.7859px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": "_blank"
+      },
+      {
+        "text": "Careers",
+        "ariaLabel": null,
+        "href": "https://opalapp.com/careers",
+        "rect": {
+          "x": 702,
+          "y": 15590,
+          "w": 86,
+          "h": 22
+        },
+        "color": "rgba(173, 168, 188, 0.71)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "14.7859px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": null
+      },
+      {
+        "text": "Merch Store",
+        "ariaLabel": null,
+        "href": "https://shop.opalapp.com/",
+        "rect": {
+          "x": 702,
+          "y": 15627,
+          "w": 86,
+          "h": 22
+        },
+        "color": "rgba(173, 168, 188, 0.71)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "14.7859px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": null
+      },
+      {
+        "text": "Press Kit",
+        "ariaLabel": null,
+        "href": "https://brandkit.opalapp.com/press.html",
+        "rect": {
+          "x": 702,
+          "y": 15664,
+          "w": 86,
+          "h": 22
+        },
+        "color": "rgba(173, 168, 188, 0.71)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "14.7859px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": null
+      },
+      {
+        "text": "Brand Kit",
+        "ariaLabel": null,
+        "href": "https://brandkit.opalapp.com/",
+        "rect": {
+          "x": 702,
+          "y": 15701,
+          "w": 86,
+          "h": 22
+        },
+        "color": "rgba(173, 168, 188, 0.71)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "14.7859px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": null
+      },
+      {
+        "text": "Contact Us",
+        "ariaLabel": null,
+        "href": "https://help.opalapp.com/article/how-to-contact-opal-support",
+        "rect": {
+          "x": 702,
+          "y": 15738,
+          "w": 86,
+          "h": 22
+        },
+        "color": "rgba(173, 168, 188, 0.71)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "14.7859px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": null
+      },
+      {
+        "text": "How to Block Instagram",
+        "ariaLabel": null,
+        "href": "https://opalapp.com/blog/how-to-block-instagram-on-iphone",
+        "rect": {
+          "x": 847,
+          "y": 15516,
+          "w": 156,
+          "h": 22
+        },
+        "color": "rgba(173, 168, 188, 0.71)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "14.7859px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": null
+      },
+      {
+        "text": "How to Block TikTok",
+        "ariaLabel": null,
+        "href": "https://opalapp.com/blog/how-to-block-tiktok-on-an-iphone",
+        "rect": {
+          "x": 847,
+          "y": 15553,
+          "w": 156,
+          "h": 22
+        },
+        "color": "rgba(173, 168, 188, 0.71)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "14.7859px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": null
+      },
+      {
+        "text": "How to Block Twitter",
+        "ariaLabel": null,
+        "href": "https://opalapp.com/blog/how-to-block-twitter-on-an-iphone",
+        "rect": {
+          "x": 847,
+          "y": 15590,
+          "w": 156,
+          "h": 22
+        },
+        "color": "rgba(173, 168, 188, 0.71)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "14.7859px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": null
+      },
+      {
+        "text": "How to Block Facebook",
+        "ariaLabel": null,
+        "href": "https://opalapp.com/blog/how-to-block-facebook-on-an-iphone",
+        "rect": {
+          "x": 847,
+          "y": 15627,
+          "w": 156,
+          "h": 22
+        },
+        "color": "rgba(173, 168, 188, 0.71)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "14.7859px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": null
+      },
+      {
+        "text": "How to use Shortcuts",
+        "ariaLabel": null,
+        "href": "https://opalapp.com/blog/5-ways-to-use-opal-with-shortcuts",
+        "rect": {
+          "x": 847,
+          "y": 15664,
+          "w": 156,
+          "h": 22
+        },
+        "color": "rgba(173, 168, 188, 0.71)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "14.7859px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": null
+      },
+      {
+        "text": "Screen Time",
+        "ariaLabel": null,
+        "href": "https://opalapp.com/screentime",
+        "rect": {
+          "x": 847,
+          "y": 15701,
+          "w": 156,
+          "h": 22
+        },
+        "color": "rgba(173, 168, 188, 0.71)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "14.7859px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": null
+      },
+      {
+        "text": "Community Forum",
+        "ariaLabel": null,
+        "href": "https://community.opalapp.com/",
+        "rect": {
+          "x": 1062,
+          "y": 15516,
+          "w": 122,
+          "h": 22
+        },
+        "color": "rgba(173, 168, 188, 0.71)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "14.7859px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": null
+      },
+      {
+        "text": "Blog",
+        "ariaLabel": null,
+        "href": "https://opalapp.com/blog",
+        "rect": {
+          "x": 1062,
+          "y": 15553,
+          "w": 122,
+          "h": 22
+        },
+        "color": "rgba(173, 168, 188, 0.71)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "14.7859px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": null
+      },
+      {
+        "text": "Screen Time Blogs",
+        "ariaLabel": null,
+        "href": "https://opalapp.com/screentime-blogs",
+        "rect": {
+          "x": 1062,
+          "y": 15590,
+          "w": 122,
+          "h": 22
+        },
+        "color": "rgba(173, 168, 188, 0.71)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "14.7859px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": null
+      },
+      {
+        "text": "Focus Coaching",
+        "ariaLabel": null,
+        "href": "https://opalapp.com/purchase/focus-coaching",
+        "rect": {
+          "x": 1062,
+          "y": 15627,
+          "w": 122,
+          "h": 22
+        },
+        "color": "rgba(173, 168, 188, 0.71)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "14.7859px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": null
+      },
+      {
+        "text": "Help Centre",
+        "ariaLabel": null,
+        "href": "https://opalapp.com/help",
+        "rect": {
+          "x": 1097,
+          "y": 15856,
+          "w": 87,
+          "h": 22
+        },
+        "color": "rgba(173, 168, 188, 0.71)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "14.7859px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": null
+      },
+      {
+        "text": "Terms of Use",
+        "ariaLabel": null,
+        "href": "https://opalapp.com/terms",
+        "rect": {
+          "x": 1097,
+          "y": 15893,
+          "w": 87,
+          "h": 22
+        },
+        "color": "rgba(173, 168, 188, 0.71)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "14.7859px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": null
+      },
+      {
+        "text": "Privacy Policy",
+        "ariaLabel": null,
+        "href": "https://opalapp.com/terms",
+        "rect": {
+          "x": 1097,
+          "y": 15930,
+          "w": 87,
+          "h": 22
+        },
+        "color": "rgba(173, 168, 188, 0.71)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "14.7859px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": null
+      },
+      {
+        "text": "For Students",
+        "ariaLabel": null,
+        "href": "https://opalapp.com/students",
+        "rect": {
+          "x": 1097,
+          "y": 15967,
+          "w": 87,
+          "h": 22
+        },
+        "color": "rgba(173, 168, 188, 0.71)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "14.7859px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": null
+      },
+      {
+        "text": "Gift Cards",
+        "ariaLabel": null,
+        "href": "https://opalapp.com/gift",
+        "rect": {
+          "x": 1097,
+          "y": 16004,
+          "w": 87,
+          "h": 22
+        },
+        "color": "rgba(173, 168, 188, 0.71)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "14.7859px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "textDecoration": "none",
+        "target": null
+      },
+      {
+        "text": "7 1 7 , 8 1 9 , 8 9 9 0 1 9 0 1 2 3 4 5 6 7 8 9 0 1 2 hours saved with Opal",
+        "ariaLabel": null,
+        "href": "https://opalapp.com/blog/opal-saved-humans-over-500-million-hours",
+        "rect": {
+          "x": 480,
+          "y": 723,
+          "w": 320,
+          "h": 45
+        },
+        "color": "rgb(0, 0, 0)",
+        "bg": "rgba(255, 255, 255, 0.05)",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "radius": "50px",
+        "textDecoration": "none",
+        "target": null
+      }
+    ],
+    "linkCount": 141,
+    "buttons": [
+      {
+        "text": "Close",
+        "ariaLabel": "Close",
+        "ariaExpanded": null,
+        "type": "button",
+        "w": 44,
+        "h": 44,
+        "bg": "rgba(255, 255, 255, 0.06)",
+        "color": "rgb(255, 255, 255)",
+        "radius": "999px",
+        "padding": "0px",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "border": "1px solid rgba(255, 255, 255, 0.12)"
+      },
+      {
+        "text": "All the time",
+        "ariaLabel": null,
+        "ariaExpanded": null,
+        "type": "button",
+        "w": 200,
+        "h": 50,
+        "bg": "rgba(255, 255, 255, 0.06)",
+        "color": "rgb(255, 255, 255)",
+        "radius": "999px",
+        "padding": "12px 14px",
+        "fontSize": "15px",
+        "fontWeight": "600",
+        "border": "1px solid rgba(255, 255, 255, 0.12)"
+      },
+      {
+        "text": "Often",
+        "ariaLabel": null,
+        "ariaExpanded": null,
+        "type": "button",
+        "w": 200,
+        "h": 50,
+        "bg": "rgba(255, 255, 255, 0.06)",
+        "color": "rgb(255, 255, 255)",
+        "radius": "999px",
+        "padding": "12px 14px",
+        "fontSize": "15px",
+        "fontWeight": "600",
+        "border": "1px solid rgba(255, 255, 255, 0.12)"
+      },
+      {
+        "text": "Sometimes",
+        "ariaLabel": null,
+        "ariaExpanded": null,
+        "type": "button",
+        "w": 200,
+        "h": 50,
+        "bg": "rgba(255, 255, 255, 0.06)",
+        "color": "rgb(255, 255, 255)",
+        "radius": "999px",
+        "padding": "12px 14px",
+        "fontSize": "15px",
+        "fontWeight": "600",
+        "border": "1px solid rgba(255, 255, 255, 0.12)"
+      },
+      {
+        "text": "Rarely",
+        "ariaLabel": null,
+        "ariaExpanded": null,
+        "type": "button",
+        "w": 200,
+        "h": 50,
+        "bg": "rgba(255, 255, 255, 0.06)",
+        "color": "rgb(255, 255, 255)",
+        "radius": "999px",
+        "padding": "12px 14px",
+        "fontSize": "15px",
+        "fontWeight": "600",
+        "border": "1px solid rgba(255, 255, 255, 0.12)"
+      },
+      {
+        "text": "Maybe later",
+        "ariaLabel": null,
+        "ariaExpanded": null,
+        "type": "button",
+        "w": 100,
+        "h": 33,
+        "bg": "rgba(0, 0, 0, 0)",
+        "color": "rgba(255, 255, 255, 0.5)",
+        "radius": "999px",
+        "padding": "6px 12px",
+        "fontSize": "14px",
+        "fontWeight": "500",
+        "border": "0px none rgba(255, 255, 255, 0.5)"
+      }
+    ],
+    "forms": [],
+    "inputCount": 0,
+    "palette": {
+      "textColors": [
+        {
+          "value": "rgb(255, 255, 255)",
+          "count": 690
+        },
+        {
+          "value": "rgb(0, 0, 0)",
+          "count": 443
+        },
+        {
+          "value": "rgba(255, 255, 255, 0.8)",
+          "count": 98
+        },
+        {
+          "value": "rgba(255, 255, 255, 0.5)",
+          "count": 39
+        },
+        {
+          "value": "rgba(173, 168, 188, 0.71)",
+          "count": 29
+        },
+        {
+          "value": "rgb(188, 187, 192)",
+          "count": 4
+        },
+        {
+          "value": "rgba(255, 255, 255, 0.6)",
+          "count": 2
+        },
+        {
+          "value": "rgba(255, 255, 255, 0.7)",
+          "count": 1
+        }
+      ],
+      "backgrounds": [
+        {
+          "value": "rgba(255, 255, 255, 0.01)",
+          "count": 38
+        },
+        {
+          "value": "rgba(255, 255, 255, 0.12)",
+          "count": 38
+        },
+        {
+          "value": "rgba(255, 255, 255, 0.02)",
+          "count": 12
+        },
+        {
+          "value": "rgba(255, 255, 255, 0.04)",
+          "count": 5
+        },
+        {
+          "value": "rgba(255, 255, 255, 0.06)",
+          "count": 5
+        },
+        {
+          "value": "rgba(50, 113, 119, 0)",
+          "count": 4
+        },
+        {
+          "value": "rgb(255, 255, 255)",
+          "count": 3
+        },
+        {
+          "value": "rgb(17, 17, 17)",
+          "count": 1
+        },
+        {
+          "value": "rgba(255, 255, 255, 0.05)",
+          "count": 1
+        },
+        {
+          "value": "rgba(4, 4, 4, 0.3)",
+          "count": 1
+        },
+        {
+          "value": "rgba(18, 18, 22, 0.42)",
+          "count": 1
+        }
+      ],
+      "backgroundImages": [
+        {
+          "value": "linear-gradient(rgb(255, 255, 255), rgba(255, 255, 255, 0.7))",
+          "count": 58
+        },
+        {
+          "value": "linear-gradient(rgba(255, 255, 255, 0.25) 0%, rgba(255, 255, 255, 0.15) 100%)",
+          "count": 19
+        },
+        {
+          "value": "linear-gradient(rgb(255, 255, 255), rgb(255, 255, 255))",
+          "count": 5
+        },
+        {
+          "value": "linear-gradient(rgba(255, 255, 255, 0.5), rgba(255, 255, 255, 0.5))",
+          "count": 4
+        },
+        {
+          "value": "linear-gradient(rgb(255, 255, 255), rgba(255, 255, 255, 0.35))",
+          "count": 3
+        },
+        {
+          "value": "linear-gradient(rgba(255, 255, 255, 0.6), rgba(255, 255, 255, 0.2))",
+          "count": 3
+        },
+        {
+          "value": "linear-gradient(rgb(255, 255, 255), rgba(255, 255, 255, 0.5))",
+          "count": 3
+        },
+        {
+          "value": "linear-gradient(rgb(11, 11, 21), rgba(11, 11, 21, 0.7))",
+          "count": 2
+        }
+      ],
+      "borderColors": [
+        {
+          "value": "rgba(255, 255, 255, 0.12)",
+          "count": 16
+        },
+        {
+          "value": "rgba(0, 0, 0, 0)",
+          "count": 12
+        },
+        {
+          "value": "rgba(255, 255, 255, 0.08)",
+          "count": 1
+        }
+      ]
+    },
+    "typography": {
+      "families": [
+        {
+          "value": "system-ui",
+          "count": 1306
+        }
+      ],
+      "sizes": [
+        {
+          "value": "14px",
+          "count": 889
+        },
+        {
+          "value": "16.6341px",
+          "count": 160
+        },
+        {
+          "value": "14.7859px",
+          "count": 128
+        },
+        {
+          "value": "18.4824px",
+          "count": 50
+        },
+        {
+          "value": "51.7507px",
+          "count": 26
+        },
+        {
+          "value": "12.9377px",
+          "count": 10
+        },
+        {
+          "value": "16px",
+          "count": 10
+        },
+        {
+          "value": "15px",
+          "count": 5
+        },
+        {
+          "value": "13px",
+          "count": 4
+        },
+        {
+          "value": "18px",
+          "count": 3
+        },
+        {
+          "value": "36.9648px",
+          "count": 3
+        },
+        {
+          "value": "162.645px",
+          "count": 3
+        },
+        {
+          "value": "33.2683px",
+          "count": 3
+        },
+        {
+          "value": "66.5366px",
+          "count": 3
+        }
+      ],
+      "weights": [
+        {
+          "value": "400",
+          "count": 1033
+        },
+        {
+          "value": "500",
+          "count": 215
+        },
+        {
+          "value": "600",
+          "count": 49
+        },
+        {
+          "value": "700",
+          "count": 9
+        }
+      ],
+      "h1": {
+        "fontFamily": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", sans-serif",
+        "fontSize": "81.3225px",
+        "fontWeight": "700",
+        "lineHeight": "89.4547px",
+        "letterSpacing": "-0.813225px",
+        "color": "rgb(255, 255, 255)"
+      },
+      "body": {
+        "fontFamily": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", sans-serif",
+        "fontSize": "14px",
+        "lineHeight": "20px",
+        "color": "rgb(255, 255, 255)",
+        "backgroundColor": "rgb(4, 4, 4)"
+      }
+    },
+    "shape": {
+      "radii": [
+        {
+          "value": "42px",
+          "count": 47
+        },
+        {
+          "value": "32px",
+          "count": 39
+        },
+        {
+          "value": "50px",
+          "count": 39
+        },
+        {
+          "value": "24px",
+          "count": 13
+        },
+        {
+          "value": "999px",
+          "count": 11
+        },
+        {
+          "value": "16px",
+          "count": 9
+        },
+        {
+          "value": "18px",
+          "count": 4
+        },
+        {
+          "value": "12px",
+          "count": 2
+        },
+        {
+          "value": "28px",
+          "count": 1
+        },
+        {
+          "value": "7px",
+          "count": 1
+        },
+        {
+          "value": "14px",
+          "count": 1
+        }
+      ],
+      "shadows": [
+        {
+          "value": "rgba(255, 255, 255, 0.1) 0px 0px 50px 0px",
+          "count": 9
+        },
+        {
+          "value": "rgba(255, 255, 255, 0.08) 0px 1px 0px 0px inset, rgba(0, 0, 0, 0.45) 0px 40px 120px 0px",
+          "count": 1
+        }
+      ],
+      "maxWidths": [
+        {
+          "value": "100%",
+          "count": 27
+        },
+        {
+          "value": "1280px",
+          "count": 17
+        },
+        {
+          "value": "1440px",
+          "count": 11
+        },
+        {
+          "value": "400px",
+          "count": 5
+        },
+        {
+          "value": "500px",
+          "count": 4
+        },
+        {
+          "value": "480px",
+          "count": 4
+        },
+        {
+          "value": "40%",
+          "count": 4
+        },
+        {
+          "value": "528px",
+          "count": 3
+        },
+        {
+          "value": "1120px",
+          "count": 2
+        },
+        {
+          "value": "900px",
+          "count": 2
+        },
+        {
+          "value": "580px",
+          "count": 1
+        },
+        {
+          "value": "540px",
+          "count": 1
+        }
+      ],
+      "gaps": [
+        {
+          "value": "12px",
+          "count": 111
+        },
+        {
+          "value": "8px",
+          "count": 58
+        },
+        {
+          "value": "3px",
+          "count": 46
+        },
+        {
+          "value": "6px",
+          "count": 39
+        },
+        {
+          "value": "16px",
+          "count": 25
+        },
+        {
+          "value": "0px",
+          "count": 24
+        },
+        {
+          "value": "48px",
+          "count": 15
+        },
+        {
+          "value": "24px",
+          "count": 8
+        },
+        {
+          "value": "72px",
+          "count": 7
+        },
+        {
+          "value": "normal 12px",
+          "count": 5
+        },
+        {
+          "value": "4px normal",
+          "count": 5
+        },
+        {
+          "value": "22.1789px",
+          "count": 5
+        }
+      ]
+    },
+    "cssVariables": {
+      "root": {
+        "--white-smoke": "#f1f4f8",
+        "--royal-blue": "#0075ff",
+        "--black": "black",
+        "--light-slate-grey": "#919fad",
+        "--dim-grey": "#606973",
+        "--silver": "#c5c5c5",
+        "--color--surface--background": "#040404",
+        "--color--text--paragraph": "#fffc",
+        "--color--text--footer": "#ada8bc99",
+        "--device-family--macbook--right": "0vh",
+        "--device-family--macbook--left": "20vw",
+        "--untitled-ui--white": "white",
+        "--device-family--macbook--container-max-width": "1440px",
+        "--1rem": "1rem",
+        "--device-family--macbook--padding-left-right": "96px",
+        "--untitled-ui--gray200": "#eaecf0",
+        "--untitled-ui--primary200": "#e9d7fe",
+        "--untitled-ui--gray50-2": "#f9fafb",
+        "--untitled-ui--gray500": "#667085",
+        "--untitled-ui--primary700": "#6941c6",
+        "--untitled-ui--primary600": "#7f56d9",
+        "--untitled-ui--primary100": "#f4ebff",
+        "--untitled-ui--gray900": "#101828",
+        "--untitled-ui--gray600": "#475467",
+        "--untitled-ui--gray100": "#f2f4f7",
+        "--untitled-ui--gray700": "#344054",
+        "--swiper-theme-color": "#007aff",
+        "--swiper-navigation-size": "44px"
+      },
+      "body": {}
+    },
+    "cssVariableCount": 49,
+    "sections": [
+      {
+        "top": 0,
+        "height": 800,
+        "heading": "Attention on autopilot.",
+        "text": "Attention on autopilot. Opal protects your focus automatically, so you can make technology work for you, not against you. 4.8 200K+ RATINGS",
+        "bg": "rgba(0, 0, 0, 0)",
+        "bgImage": false,
+        "bgVideo": true,
+        "id": "hero",
+        "cls": "hero2"
+      },
+      {
+        "top": 512,
+        "height": 1200,
+        "heading": null,
+        "text": "Watch our new launch video",
+        "bg": "rgba(0, 0, 0, 0)",
+        "bgImage": false,
+        "bgVideo": false,
+        "id": "statement",
+        "cls": "video-section video-launch"
+      },
+      {
+        "top": 1712,
+        "height": 2400,
+        "heading": "5 to 6 hours. That’s the average time you’ll spend on your phone today — often without realizing. It’s time to",
+        "text": "5 to 6 hours. That’s the average time you’ll spend on your phone today — often without realizing. It’s time to fight back.",
+        "bg": "rgba(0, 0, 0, 0)",
+        "bgImage": false,
+        "bgVideo": false,
+        "id": "statement",
+        "cls": "c-problem-statement"
+      },
+      {
+        "top": 4112,
+        "height": 1745,
+        "heading": null,
+        "text": "Opal Score ® Your day in one score Opal Score combines signals from your sleep, focus, and rest into a single measure of how technology aligns with your wellbei",
+        "bg": "rgba(0, 0, 0, 0)",
+        "bgImage": false,
+        "bgVideo": false,
+        "id": "how-to-use",
+        "cls": "c-core-features"
+      },
+      {
+        "top": 5857,
+        "height": 1041,
+        "heading": "Unlock precious Milestones",
+        "text": "Focus Gems ® Unlock precious Milestones Discover beautiful rewards that celebrate every moment of focus Original Gem Motivated Gem Determined Gem Dutiful Gem Dr",
+        "bg": "rgba(0, 0, 0, 0)",
+        "bgImage": false,
+        "bgVideo": false,
+        "id": "hall-of-gems",
+        "cls": "c-hall-of-gems"
+      },
+      {
+        "top": 6897,
+        "height": 1277,
+        "heading": "Available on iPhone, Mac and Android",
+        "text": "Available on iPhone, Mac and Android Better than screen time settings, Opal helps you focus on what matters so you can make the most out of every day.",
+        "bg": "rgba(0, 0, 0, 0)",
+        "bgImage": false,
+        "bgVideo": true,
+        "id": "introduction",
+        "cls": "c-introduction"
+      },
+      {
+        "top": 8174,
+        "height": 3477,
+        "heading": "Average time saved thanks to Opal",
+        "text": "Average time saved thanks to Opal 1h 23m saved daily 1 month saved each year 6 years of life reclaimed *Calculated on the basis of daily Screen Time before and ",
+        "bg": "rgba(0, 0, 0, 0)",
+        "bgImage": false,
+        "bgVideo": true,
+        "id": "impact",
+        "cls": "c-impact"
+      },
+      {
+        "top": 11651,
+        "height": 1155,
+        "heading": "“This app has changed my life”",
+        "text": "“This app has changed my life” Hear how Opal transforms lives, directly from those who've made the journey Vivian Phung 🇺🇸 New York, USA iOS Engineer at Insta",
+        "bg": "rgba(0, 0, 0, 0)",
+        "bgImage": false,
+        "bgVideo": false,
+        "id": "testimonials",
+        "cls": "c-testimonials"
+      },
+      {
+        "top": 12807,
+        "height": 866,
+        "heading": "Opal in the press",
+        "text": "Opal in the press Everything You Need to Break Up With Your Phone, From Free Tricks to Phone Safes Gentle Parenting My Smartphone Addiction I’m spending £100 to",
+        "bg": "rgba(0, 0, 0, 0)",
+        "bgImage": false,
+        "bgVideo": false,
+        "id": null,
+        "cls": "c-about__press cc-home"
+      },
+      {
+        "top": 13673,
+        "height": 1025,
+        "heading": "Stay in the Loop",
+        "text": "Stay in the Loop Join the community and learn how other Gems use Opal for focus Join Community Forum Check out our Youtube channel to learn more about Opal",
+        "bg": "rgba(0, 0, 0, 0)",
+        "bgImage": false,
+        "bgVideo": false,
+        "id": "use-cases",
+        "cls": "c-use-cases"
+      },
+      {
+        "top": 14698,
+        "height": 685,
+        "heading": "Improve your focus, find your flow.",
+        "text": "Improve your focus, find your flow. Try Opal for free",
+        "bg": "rgba(0, 0, 0, 0)",
+        "bgImage": false,
+        "bgVideo": false,
+        "id": null,
+        "cls": "c-full-width-cta"
+      },
+      {
+        "top": 15383,
+        "height": 771,
+        "heading": null,
+        "text": "© 2026 Opal OS Corporation. All rights reserved. Product Free Trial Pricing Features Download for iOS Download for Mac Download for Android About Scrolling Kill",
+        "bg": "rgba(0, 0, 0, 0)",
+        "bgImage": false,
+        "bgVideo": false,
+        "id": null,
+        "cls": "c-footer"
+      }
+    ],
+    "videos": [
+      {
+        "src": "https://opalapp.com/media/home/cave-desktop.mp4",
+        "autoplay": true,
+        "loop": true,
+        "muted": true,
+        "poster": false
+      },
+      {
+        "src": "https://opalapp.com/media/video/ios-block-screen-demo.mp4",
+        "autoplay": false,
+        "loop": false,
+        "muted": true,
+        "poster": false
+      },
+      {
+        "src": "https://opalapp.com/media/video/mac-block-screen-demo.mp4",
+        "autoplay": false,
+        "loop": false,
+        "muted": true,
+        "poster": false
+      }
+    ],
+    "images": {
+      "total": 368,
+      "missingAlt": 0,
+      "emptyAlt": 364,
+      "decorativeSvg": 15
+    },
+    "a11y": {
+      "skipLink": false,
+      "htmlLang": "en",
+      "h1Count": 1,
+      "headingsOrder": [
+        "H1",
+        "H3",
+        "H4",
+        "H4",
+        "H4",
+        "H3",
+        "H3",
+        "H3",
+        "H4",
+        "H4",
+        "H4",
+        "H3",
+        "H3",
+        "H3",
+        "H2",
+        "H2"
+      ],
+      "unnamedLinks": 0,
+      "unnamedButtons": 0,
+      "inputsWithoutLabel": 0,
+      "ariaHiddenFocusable": 1,
+      "focusableCount": 114
+    },
+    "contentOutline": [
+      {
+        "tag": "H1",
+        "text": "Attention on autopilot."
+      },
+      {
+        "tag": "H3",
+        "text": "5 to 6 hours. That’s the average time you’ll spend on your phone today — often without realizing. It’s time to fight back."
+      },
+      {
+        "tag": "H3",
+        "text": "Unlock precious Milestones"
+      },
+      {
+        "tag": "H3",
+        "text": "Available on iPhone, Mac and Android"
+      },
+      {
+        "tag": "H3",
+        "text": "Average time saved thanks to Opal"
+      },
+      {
+        "tag": "H3",
+        "text": "“This app has changed my life”"
+      },
+      {
+        "tag": "H3",
+        "text": "Opal in the press"
+      },
+      {
+        "tag": "H3",
+        "text": "Stay in the Loop"
+      },
+      {
+        "tag": "H2",
+        "text": "Improve your focus, find your flow."
+      },
+      {
+        "tag": "H2",
+        "text": "Want a mystery discount?"
+      }
+    ]
+  }
+}

@@ -13,6 +13,8 @@ import { PeriodActivityChart } from '../components/analytics/PeriodActivityChart
 import { EmptyState } from '../components/EmptyState';
 import { SessionsTable } from '../components/history/SessionsTable';
 import { PageHeader } from '../components/PageHeader';
+import { UserAvatar } from '../components/Avatar';
+import { greetingName } from '../lib/profile';
 import { StatCard } from '../components/StatCard';
 import { StorageStatusAlert } from '../components/StorageStatusAlert';
 import { Alert } from '../components/ui/alert';
@@ -30,6 +32,7 @@ import {
 import { toAppError, type AppError } from '../domain/errors';
 import type { SessionRecord } from '../domain/persistence';
 import { copy } from '../i18n';
+import { useAuth } from '../app/providers/auth-context';
 import { storageErrorMessage } from '../i18n/errors';
 import {
   formatClockDuration,
@@ -49,6 +52,7 @@ interface DashboardData {
 }
 
 export default function DashboardPage() {
+  const { user } = useAuth();
   const { repository, now, status, recoveredSessions } = usePersistence();
   const revision = useDataRevision();
   const [reloadKey, setReloadKey] = useState(0);
@@ -139,8 +143,23 @@ export default function DashboardPage() {
       <PageHeader
         title={page.title}
         description={page.description}
+        eyebrow={
+          <div className="flex items-center gap-3">
+            <UserAvatar user={user} size="md" />
+            <div className="space-y-1">
+              <p className="text-sm font-medium text-[var(--primary-text)]">{greeting(user)}</p>
+              <p className="text-xs text-[var(--text-subtle)]">
+                {new Date(now()).toLocaleDateString(undefined, {
+                  weekday: 'long',
+                  day: 'numeric',
+                  month: 'long',
+                })}
+              </p>
+            </div>
+          </div>
+        }
         actions={
-          <Link to="/session" className={buttonClasses('primary')}>
+          <Link to="/focus" className={buttonClasses('primary', 'lg')}>
             <Play className="h-4 w-4" aria-hidden="true" />
             {page.startSession}
           </Link>
@@ -305,6 +324,31 @@ export default function DashboardPage() {
               </Card>
             </div>
 
+            <Card data-testid="dashboard-coach-recommendation">
+              <CardHeader>
+                <div className="flex flex-wrap items-center justify-between gap-2">
+                  <div className="flex items-center gap-2.5">
+                    <span className="inline-flex h-9 w-9 items-center justify-center rounded-[10px] bg-[var(--accent-soft)] text-[var(--accent-text)]">
+                      <Sparkles className="h-[18px] w-[18px]" aria-hidden="true" />
+                    </span>
+                    <CardTitle>A note from your coach</CardTitle>
+                  </div>
+                  <Badge variant="info">Local · rules-based</Badge>
+                </div>
+              </CardHeader>
+              <CardContent>
+                <p className="text-sm leading-relaxed text-[var(--text-muted)]">
+                  {coachRecommendation(aggregate)}
+                </p>
+              </CardContent>
+              <CardFooter>
+                <Link to="/coach" className={buttonClasses('secondary', 'sm')}>
+                  <Sparkles className="h-4 w-4" aria-hidden="true" />
+                  Open AI Coach
+                </Link>
+              </CardFooter>
+            </Card>
+
             <Card>
               <CardHeader>
                 <CardTitle>{page.recentSessionsTitle}</CardTitle>
@@ -371,4 +415,35 @@ function ScoreBar({
       </div>
     </div>
   );
+}
+
+function greeting(user: { pseudo?: string; fullName?: string; email?: string } | null): string {
+  const hour = new Date().getHours();
+  const part = hour < 12 ? 'Good morning' : hour < 18 ? 'Good afternoon' : 'Good evening';
+  return `${part}, ${greetingName(user)}`;
+}
+
+function coachRecommendation(aggregate: PeriodAggregate): string {
+  if (aggregate.sessionCount === 0) {
+    return 'Start your first focus session to unlock personalised insights. Your coach uses only your local session data.';
+  }
+  if (
+    aggregate.trackedActiveMs > 0 &&
+    aggregate.phoneDetectedMs / aggregate.trackedActiveMs > 0.05
+  ) {
+    return 'A phone was visible in the camera field during your sessions this week. Try placing it out of view before your next session.';
+  }
+  if (
+    aggregate.faceObservedMs > 0 &&
+    aggregate.prolongedEyesClosedMs / aggregate.faceObservedMs > 0.05
+  ) {
+    return 'Prolonged eye closure was observed this week. Make sure your face is well lit and visible — and consider a short break between sessions.';
+  }
+  if (aggregate.periodScore !== null && aggregate.periodScore >= 85) {
+    return 'Your routine is working well this week. Keep your current session length and protect the time of day that works best for you.';
+  }
+  if (aggregate.periodScore !== null) {
+    return 'You have a steady base this week. Review your session reports and aim for one more focused session to build momentum.';
+  }
+  return 'Keep going — complete a session with enough observation time to receive a behavioural focus score and tailored suggestions.';
 }

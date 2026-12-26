@@ -6,7 +6,7 @@ import { renderWithRouter } from '../test/test-utils';
 import { copy } from '../i18n';
 
 const routeCases = [
-  { path: '/', heading: copy.pages.dashboard.title },
+  { path: '/dashboard', heading: copy.pages.dashboard.title },
   { path: '/session', heading: copy.pages.session.title },
   { path: '/analytics', heading: copy.pages.analytics.title },
   { path: '/history', heading: copy.pages.history.title },
@@ -33,7 +33,7 @@ describe('App shell and routing', () => {
 
   it('navigates via the main navigation and marks the current page', async () => {
     const user = userEvent.setup();
-    renderWithRouter(<AppRoutes />, ['/']);
+    renderWithRouter(<AppRoutes />, ['/dashboard']);
 
     await screen.findByRole('heading', { level: 1, name: copy.pages.dashboard.title });
     const analyticsLink = screen.getByRole('link', { name: copy.nav.analytics });
@@ -55,7 +55,7 @@ describe('App shell and routing', () => {
 
   it('opens and closes the mobile navigation panel', async () => {
     const user = userEvent.setup();
-    renderWithRouter(<AppRoutes />, ['/']);
+    renderWithRouter(<AppRoutes />, ['/dashboard']);
     await screen.findByRole('heading', { level: 1, name: copy.pages.dashboard.title });
 
     const menuButton = screen.getByRole('button', { name: copy.nav.openMenu });
@@ -88,7 +88,7 @@ describe('App shell and routing', () => {
   });
 
   it('shows real zero/insufficient values and no demo disclosure on an empty Dashboard', async () => {
-    renderWithRouter(<AppRoutes />, ['/']);
+    renderWithRouter(<AppRoutes />, ['/dashboard']);
     await screen.findByRole('heading', { level: 1, name: copy.pages.dashboard.title });
     expect(await screen.findByTestId('dashboard-period-score')).toHaveTextContent(
       copy.score.notAvailable,
