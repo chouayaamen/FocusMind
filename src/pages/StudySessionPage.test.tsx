@@ -200,6 +200,34 @@ describe('StudySessionPage — idle form, validation and start', () => {
     expect(screen.queryByTestId('session-error-card')).not.toBeInTheDocument();
     expect(screen.queryByTestId('live-panel')).not.toBeInTheDocument();
   });
+
+  it('unlocks audio on the start-session click so alerts still sound after a reload', async () => {
+    const audio = new FakeAudioService(false);
+    const world = await renderPage({
+      settings: { alerts: { audioEnabledByPreference: true, volume: 0.7 } },
+      audio,
+    });
+    expect(audio.isUnlocked()).toBe(false);
+
+    await submitDraft(world.user, { subject: 'Maths' });
+    await screen.findByTestId('session-active-card');
+    await waitFor(() => {
+      expect(audio.unlockCalls).toBeGreaterThanOrEqual(1);
+    });
+    expect(audio.isUnlocked()).toBe(true);
+
+    const sessionId = sessionIdOf(world);
+    world.advance(250);
+    emit(world, sessionId, { phone: positivePhone(0.6) });
+    world.advance(250);
+    emit(world, sessionId, { phone: positivePhone(0.6) });
+    world.advance(250);
+    emit(world, sessionId, { phone: positivePhone(0.6) });
+
+    const alert = await screen.findByTestId('visual-alert');
+    expect(alert).toHaveTextContent(copy.alerts.sound.played);
+    expect(audio.calls).toHaveLength(1);
+  });
 });
 
 describe('StudySessionPage — active monitoring, alerts, pause/resume and summary', () => {

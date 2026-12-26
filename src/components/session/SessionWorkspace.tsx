@@ -20,7 +20,11 @@ import { copy } from '../../i18n';
 import { sessionErrorMessage, storageErrorMessage } from '../../i18n/errors';
 import { formatClock, formatClockDuration, formatTemplate } from '../../lib/format';
 import { useCamera } from '../../app/providers/camera-context';
-import { useSessionManager, useSessionSnapshot } from '../../app/providers/session-context';
+import {
+  useAudioService,
+  useSessionManager,
+  useSessionSnapshot,
+} from '../../app/providers/session-context';
 import { Alert } from '../ui/alert';
 import { Badge } from '../ui/badge';
 import { Button } from '../ui/button';
@@ -102,6 +106,7 @@ function useLiveElapsed(manager: SessionManager, snapshot: SessionSnapshot): num
 
 function SessionFormCard() {
   const manager = useSessionManager();
+  const audioService = useAudioService();
   const [subject, setSubject] = useState('');
   const [objective, setObjective] = useState('');
   const [duration, setDuration] = useState('');
@@ -129,6 +134,9 @@ function SessionFormCard() {
       plannedDurationMin = value;
     }
     setFormError(null);
+    // Unlock Web Audio directly inside this explicit click so alert sounds still work
+    // after a page reload (the unlock state is per page load, not persisted).
+    void audioService.unlock().catch(() => false);
     void manager
       .start({ subject: trimmedSubject, objective: trimmedObjective, plannedDurationMin })
       .catch((caught: unknown) => {
@@ -331,6 +339,7 @@ function ActiveSessionCard({ snapshot }: { snapshot: SessionSnapshot }) {
 
 function PausedCard({ snapshot }: { snapshot: SessionSnapshot }) {
   const manager = useSessionManager();
+  const audioService = useAudioService();
   const reason = snapshot.pausedReason ?? 'user';
   return (
     <Card data-testid="session-paused-card" aria-labelledby="session-paused-title">
@@ -357,7 +366,13 @@ function PausedCard({ snapshot }: { snapshot: SessionSnapshot }) {
         <PersistenceStatusNote snapshot={snapshot} />
       </CardContent>
       <CardFooter className="flex-wrap">
-        <Button onClick={() => runAction(manager.resume())} data-testid="session-resume">
+        <Button
+          onClick={() => {
+            void audioService.unlock().catch(() => false);
+            runAction(manager.resume());
+          }}
+          data-testid="session-resume"
+        >
           <Play className="h-4 w-4" aria-hidden="true" />
           {page.resume}
         </Button>
