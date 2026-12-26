@@ -220,6 +220,41 @@
     return Math.round(value * factor) / factor;
   }
 
+  // Canonical MediaPipe FaceMesh eye-ring loops (subject's right/left eye). Used only to
+  // render the live local overlay; coordinates stay normalized 0..1 and are never persisted.
+  var EYE_CONTOUR_INDICES = {
+    right: [33, 7, 163, 144, 145, 153, 154, 155, 133, 173, 157, 158, 159, 160, 161, 246],
+    left: [263, 249, 390, 373, 374, 380, 381, 382, 362, 398, 384, 385, 386, 387, 388, 466],
+  };
+
+  function extractEyeContours(landmarks) {
+    if (!landmarks || landmarks.length < 468) return null;
+    var readLoop = function (indices) {
+      var points = [];
+      for (var i = 0; i < indices.length; i += 1) {
+        var point = landmarks[indices[i]];
+        if (
+          !point ||
+          typeof point.x !== 'number' ||
+          typeof point.y !== 'number' ||
+          !Number.isFinite(point.x) ||
+          !Number.isFinite(point.y)
+        ) {
+          return null;
+        }
+        points.push({
+          x: round(Math.min(1, Math.max(0, point.x)), 4),
+          y: round(Math.min(1, Math.max(0, point.y)), 4),
+        });
+      }
+      return points;
+    };
+    var left = readLoop(EYE_CONTOUR_INDICES.left);
+    var right = readLoop(EYE_CONTOUR_INDICES.right);
+    if (!left || !right) return null;
+    return { left: left, right: right };
+  }
+
   function summarizeFace(result, inferenceMs) {
     var faceCount = (result && result.faceLandmarks && result.faceLandmarks.length) || 0;
     if (faceCount === 0) {
@@ -235,6 +270,7 @@
         poseMatrixPresent: false,
         headPose: null,
         inferenceMs: round(inferenceMs, 2),
+        eyeContours: null,
       };
     }
     var landmarks = result.faceLandmarks[0] || [];
@@ -266,6 +302,7 @@
       poseMatrixPresent: Boolean(matrix),
       headPose: computeHeadPose(matrix),
       inferenceMs: round(inferenceMs, 2),
+      eyeContours: extractEyeContours(landmarks),
     };
   }
 

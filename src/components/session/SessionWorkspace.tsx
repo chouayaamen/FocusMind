@@ -33,6 +33,7 @@ import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle }
 import { ScorePanel } from './ScorePanel';
 import { SessionAlertsList } from './SessionAlertsList';
 import { SessionEventsList } from './SessionEventsList';
+import { CameraOverlay } from './CameraOverlay';
 
 const page = copy.pages.session;
 
@@ -489,7 +490,7 @@ function previewBadge(
   return { label: copy.camera.inactiveLabel, variant: 'default' };
 }
 
-function CameraOverlay({ snapshot }: { snapshot: SessionSnapshot }) {
+function CameraPreviewPlaceholder({ snapshot }: { snapshot: SessionSnapshot }) {
   if (snapshot.state === 'starting') {
     return (
       <div className="flex h-full flex-col items-center justify-center gap-2 bg-slate-100 px-6 text-center">
@@ -566,17 +567,46 @@ function SessionCameraCard({ snapshot }: { snapshot: SessionSnapshot }) {
           <video
             ref={previewRef}
             data-testid="session-camera-preview"
-            className={cameraLive ? 'h-full w-full object-cover' : 'hidden'}
+            className={cameraLive ? 'h-full w-full object-cover [transform:scaleX(-1)]' : 'hidden'}
             autoPlay
             playsInline
             muted
             aria-label={page.previewLabel}
           />
-          {!cameraLive ? (
+          {cameraLive ? (
+            <>
+              <CameraOverlay overlay={snapshot.cameraOverlay} videoRef={previewRef} />
+              {snapshot.cameraOverlay &&
+              (snapshot.cameraOverlay.eyeContours || snapshot.cameraOverlay.phoneBox) ? (
+                <div
+                  data-testid="camera-overlay-status"
+                  className="pointer-events-none absolute bottom-2 left-2 flex flex-wrap items-center gap-2 rounded-full bg-slate-950/70 px-3 py-1 text-[11px] font-medium text-white backdrop-blur-sm"
+                >
+                  {snapshot.cameraOverlay.eyeContours ? (
+                    <span className="inline-flex items-center gap-1.5">
+                      <span
+                        className={`h-2 w-2 rounded-full ${
+                          snapshot.cameraOverlay.eyesClosed ? 'bg-red-500' : 'bg-emerald-500'
+                        }`}
+                        aria-hidden="true"
+                      />
+                      {snapshot.cameraOverlay.eyesClosed ? 'Eyes closed' : 'Eyes open'}
+                    </span>
+                  ) : null}
+                  {snapshot.cameraOverlay.phoneBox ? (
+                    <span className="inline-flex items-center gap-1.5">
+                      <span className="h-2 w-2 rounded-sm bg-red-500" aria-hidden="true" />
+                      Phone
+                    </span>
+                  ) : null}
+                </div>
+              ) : null}
+            </>
+          ) : (
             <div className="absolute inset-0">
-              <CameraOverlay snapshot={snapshot} />
+              <CameraPreviewPlaceholder snapshot={snapshot} />
             </div>
-          ) : null}
+          )}
         </div>
         <ul className="space-y-2 text-sm text-slate-700">
           {copy.camera.privacyPoints.map((point) => (

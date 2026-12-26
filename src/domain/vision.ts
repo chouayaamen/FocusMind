@@ -7,6 +7,18 @@ export interface NormalizedBox {
   yMax: number;
 }
 
+/** Normalized (0..1) image-space point used by the on-device camera analysis overlay. */
+export interface NormalizedPoint {
+  x: number;
+  y: number;
+}
+
+/** MediaPipe Face Landmarker eye-ring contours (subject's left and right eye), normalized 0..1. */
+export interface EyeContours {
+  left: NormalizedPoint[];
+  right: NormalizedPoint[];
+}
+
 export interface HeadPoseObservation {
   yawDeg: number | null;
   pitchDeg: number | null;
@@ -27,6 +39,11 @@ export interface FaceObservation {
   poseMatrixPresent: boolean;
   headPose: HeadPoseObservation | null;
   inferenceMs: number;
+  /**
+   * Ephemeral on-device eye outline landmarks for the live camera overlay. Never persisted,
+   * exported or sent over the network; absent on older fixtures/observations.
+   */
+  eyeContours?: EyeContours | null;
 }
 
 export interface PhoneObservation {

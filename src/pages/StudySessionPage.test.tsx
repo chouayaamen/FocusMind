@@ -462,6 +462,97 @@ describe('StudySessionPage — active monitoring, alerts, pause/resume and summa
   });
 });
 
+describe('StudySessionPage — live camera analysis overlay', () => {
+  const contours = {
+    left: [
+      { x: 0.6, y: 0.4 },
+      { x: 0.62, y: 0.39 },
+      { x: 0.64, y: 0.4 },
+      { x: 0.62, y: 0.41 },
+    ],
+    right: [
+      { x: 0.36, y: 0.4 },
+      { x: 0.38, y: 0.39 },
+      { x: 0.4, y: 0.4 },
+      { x: 0.38, y: 0.41 },
+    ],
+  };
+  const openWithContours = () => openFace({ eyeContours: contours });
+  const closedWithContours = () =>
+    openFace({
+      eyeBlinkLeft: 0.69,
+      eyeBlinkRight: 0.69,
+      eyeBlinkAvg: 0.69,
+      earAvg: 0.05,
+      earA: 0.05,
+      earB: 0.05,
+      eyeContours: contours,
+    });
+  const phoneBox = { xMin: 0.3, yMin: 0.2, xMax: 0.6, yMax: 0.8 };
+  const phoneWithBox = (detected: boolean) =>
+    phoneObservation({
+      detected,
+      maxScore: detected ? 0.8 : 0.05,
+      box: detected ? phoneBox : null,
+    });
+
+  it('shows open eyes, turns closed after sustained closure, and shows/clears the phone status', async () => {
+    vi.spyOn(HTMLCanvasElement.prototype, 'getContext').mockReturnValue(null);
+    vi.spyOn(window, 'matchMedia').mockImplementation(
+      (query: string) =>
+        ({
+          matches: true,
+          media: query,
+          onchange: null,
+          addListener: () => {},
+          removeListener: () => {},
+          addEventListener: () => {},
+          removeEventListener: () => {},
+          dispatchEvent: () => false,
+        }) as unknown as MediaQueryList,
+    );
+    const world = await renderPage();
+    await submitDraft(world.user, { subject: 'Maths' });
+    await screen.findByTestId('session-active-card');
+    const sessionId = sessionIdOf(world);
+
+    // Selfie-mirrored preview + overlay canvas live in the camera card.
+    expect(screen.getByTestId('session-camera-preview')).toHaveClass('[transform:scaleX(-1)]');
+    expect(screen.getByTestId('session-camera-overlay')).toHaveClass('[transform:scaleX(-1)]');
+
+    world.advance(250);
+    emit(world, sessionId, { face: openWithContours() });
+    const status = await screen.findByTestId('camera-overlay-status');
+    expect(status).toHaveTextContent('Eyes open');
+    expect(status).not.toHaveTextContent('Phone');
+
+    // Sustained closure (4 closed frames at 4 Hz) turns the shared eye state red/closed.
+    for (let index = 0; index < 4; index += 1) {
+      world.advance(250);
+      emit(world, sessionId, { face: closedWithContours() });
+    }
+    await waitFor(() => {
+      expect(screen.getByTestId('camera-overlay-status')).toHaveTextContent('Eyes closed');
+    });
+
+    // Phone box appears after two consecutive detections and disappears after two misses.
+    for (let index = 0; index < 2; index += 1) {
+      world.advance(250);
+      emit(world, sessionId, { face: closedWithContours(), phone: phoneWithBox(true) });
+    }
+    await waitFor(() => {
+      expect(screen.getByTestId('camera-overlay-status')).toHaveTextContent('Phone');
+    });
+    for (let index = 0; index < 2; index += 1) {
+      world.advance(250);
+      emit(world, sessionId, { face: closedWithContours(), phone: phoneWithBox(false) });
+    }
+    await waitFor(() => {
+      expect(screen.getByTestId('camera-overlay-status')).not.toHaveTextContent('Phone');
+    });
+  });
+});
+
 describe('StudySessionPage — summary Focus Score and limits', () => {
   it('shows an explainable available score in the completed summary with components and disclaimer', async () => {
     const world = await renderPage({

@@ -2,6 +2,7 @@ import { VisionWorkerClient } from '../adapters/vision-worker-client';
 import type { CameraService } from '../domain/camera';
 import { createAppError, toAppError, type AppError } from '../domain/errors';
 import { EVENT_CONFIG_VERSION, type EventRecord } from '../domain/events';
+import { CameraOverlayTracker, type CameraOverlayState } from '../domain/camera-overlay';
 import { FocusEngine, type FocusEngineOutput } from '../domain/focus-engine';
 import {
   DEFAULT_VISION_WORKER_CONFIG,
@@ -91,6 +92,11 @@ export interface SessionSnapshot {
   events: readonly EventRecord[];
   alerts: readonly AlertRecord[];
   metrics: SessionMetrics | null;
+  /**
+   * Ephemeral live camera overlay data (eye contours + smoothed eye state + phone box) while
+   * a session is actively monitoring; null in every other state. Never persisted/exported.
+   */
+  cameraOverlay: CameraOverlayState | null;
   /** Final summary; present only when state === 'completed'. */
   lastSummary: CompletedSessionSummary | null;
   /** True when the latest intended local persistence write succeeded. */
@@ -214,6 +220,8 @@ export class SessionManager {
   private pausedReason: SessionPausedReason | null = null;
   private monitoringFlag = false;
   private error: AppError | null = null;
+  private overlayTracker: CameraOverlayTracker | null = null;
+  private overlayState: CameraOverlayState | null = null;
 
   private clientRef: VisionSessionClient | null = null;
   private unsubscribeObservation: (() => void) | null = null;
@@ -851,6 +859,9 @@ export class SessionManager {
   }
 
   private async enterActive(): Promise<void> {
+    const temporal = this.configSnapshot?.temporal;
+    this.overlayTracker = temporal ? new CameraOverlayTracker(temporal) : null;
+    this.overlayState = null;
     this.machine.transition('active');
     if (this.startedAt === null) this.startedAt = this.now();
     this.activeSegmentStartMono = this.monotonicNow();
@@ -905,6 +916,9 @@ export class SessionManager {
 
     const output: FocusEngineOutput = this.engine.applyObservation(observation);
     if (!output.accepted) return;
+    if (this.overlayTracker) {
+      this.overlayState = this.overlayTracker.update(observation);
+    }
     this.applyEngineUpdates(output.updates);
     const confirmed = output.updates
       .filter((update) => update.action === 'confirmed')
@@ -1264,6 +1278,8 @@ export class SessionManager {
     this.draft = null;
     this.configSnapshot = null;
     this.engine = null;
+    this.overlayTracker = null;
+    this.overlayState = null;
     this.events = new Map();
     this.alerts = [];
     this.lastSummary = null;
@@ -1350,6 +1366,7 @@ export class SessionManager {
       events,
       alerts,
       metrics,
+      cameraOverlay: state === 'active' && this.monitoringFlag ? this.overlayState : null,
       lastSummary: this.lastSummary,
       persisted: this.persisted,
       storageError: this.storageError,
