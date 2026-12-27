@@ -20,11 +20,12 @@ import { Logo } from '../../components/Brand';
 import { UserAvatar } from '../../components/Avatar';
 import { displayName } from '../../lib/profile';
 import { ConfirmDialog, DropdownMenu } from '../../components/ui/overlays';
-import { PrivacyChip, ThemeToggle } from '../../components/ui/misc';
+import { PrivacyChip } from '../../components/ui/misc';
 import { buttonClasses } from '../../components/ui/button-variants';
 import { useAuth } from '../providers/auth-context';
 import { useCamera } from '../providers/camera-context';
 import { useSessionManager, useSessionSnapshot } from '../providers/session-context';
+import './app-shell.css';
 
 interface NavItem {
   to: string;
@@ -181,7 +182,7 @@ export function AppShell() {
   );
 
   return (
-    <div className="min-h-screen bg-[var(--bg)] text-[var(--text)]">
+    <div className="app-shell min-h-screen bg-[var(--bg)] text-[var(--text)]">
       <a
         href="#main-content"
         className="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-50 focus:rounded-[10px] focus:bg-[var(--primary)] focus:px-4 focus:py-2 focus:text-sm focus:font-semibold focus:text-[var(--primary-foreground)] focus:shadow-lg"
@@ -190,13 +191,12 @@ export function AppShell() {
       </a>
 
       <div className="lg:grid lg:min-h-screen lg:grid-cols-[256px_minmax(0,1fr)]">
-        <aside className="hidden border-r border-[var(--border)] bg-[var(--surface)] lg:sticky lg:top-0 lg:flex lg:h-screen lg:flex-col lg:justify-between">
+        <aside className="app-sidebar hidden border-r border-[var(--border)] bg-[var(--surface)] lg:sticky lg:top-0 lg:flex lg:h-screen lg:flex-col lg:justify-between">
           <div className="space-y-6 p-4">
             <div className="flex items-center justify-between px-1 pt-1">
               <NavLink to="/dashboard" aria-label={copy.app.name} className="rounded-lg">
-                <Logo />
+                <Logo showAi={false} />
               </NavLink>
-              <ThemeToggle compact />
             </div>
             <div>
               <p className="mb-2 px-3 text-[11px] font-semibold tracking-[0.08em] text-[var(--text-subtle)] uppercase">
@@ -218,7 +218,7 @@ export function AppShell() {
                 <span className="font-mono">{formatElapsed(session.activeMs)}</span>
               </NavLink>
             ) : null}
-            <div className="flex items-start gap-2 rounded-xl bg-[var(--success-soft)] px-3 py-2.5 text-xs leading-relaxed text-[var(--success-text)]">
+            <div className="app-sidebar-privacy flex items-start gap-2 rounded-2xl bg-[var(--success-soft)] px-3 py-2.5 text-xs leading-relaxed text-[var(--success-text)]">
               <ShieldCheck className="mt-0.5 h-4 w-4 shrink-0" aria-hidden="true" />
               <span>{copy.app.privacySidebarNote}</span>
             </div>
@@ -257,13 +257,12 @@ export function AppShell() {
             </div>
           ) : null}
 
-          <header className="sticky top-0 z-30 border-b border-[var(--border)] bg-[var(--surface-glass)] backdrop-blur-xl lg:hidden">
+          <header className="app-mobile-header sticky top-0 z-30 border-b border-[var(--border)] bg-[var(--surface-glass)] backdrop-blur-xl lg:hidden">
             <div className="flex items-center justify-between gap-3 px-4 py-3">
               <NavLink to="/dashboard" aria-label={copy.app.name} className="rounded-lg">
-                <Logo />
+                <Logo showAi={false} />
               </NavLink>
               <div className="flex items-center gap-1.5">
-                <ThemeToggle compact />
                 <button
                   type="button"
                   aria-label={mobileOpen ? copy.nav.closeMenu : copy.nav.openMenu}
@@ -339,7 +338,7 @@ export function AppShell() {
             <Outlet />
           </main>
 
-          <footer className="mx-auto flex w-full max-w-[1280px] flex-wrap items-center justify-between gap-2 px-4 pb-6 text-xs text-[var(--text-subtle)] sm:px-6 lg:px-8">
+          <footer className="app-footer mx-auto flex w-full max-w-[1280px] flex-wrap items-center justify-between gap-2 px-4 pb-6 text-xs text-[var(--text-subtle)] sm:px-6 lg:px-8">
             <p>
               {copy.app.name} — {copy.app.tagline}
             </p>

@@ -90,9 +90,11 @@ export function AppRoutes() {
     <ErrorBoundary>
       <Suspense fallback={<PageLoading />}>
         <Routes>
+          {/* Landing page (standalone design) */}
+          <Route path="/" element={<LandingPage />} />
+
           {/* Public website */}
           <Route element={<PublicLayout />}>
-            <Route index element={<LandingPage />} />
             <Route path="/features" element={<FeaturesPage />} />
             <Route path="/how-it-works" element={<HowItWorksPage />} />
             <Route path="/privacy" element={<PrivacyPage />} />

@@ -135,6 +135,41 @@ lines.push(
   '- Alert tones are synthesized locally with Web Audio (no audio assets). Icons are from the `lucide-react` package (ISC).',
 );
 lines.push('');
+lines.push('## Bundled fonts (landing page)');
+lines.push('');
+lines.push(
+  'The landing page self-hosts two variable fonts in `/fonts/` under the SIL Open Font License 1.1. License texts are also stored in `docs/legal/licenses/`.',
+);
+lines.push('');
+const bundledFonts = [
+  {
+    name: 'Fredoka',
+    file: 'public/fonts/fredoka.woff2',
+    licenseFile: 'docs/legal/licenses/fredoka-OFL.txt',
+    copyright:
+      'Copyright 2016 The Fredoka Project Authors (https://github.com/hafontia/Fredoka-One)',
+  },
+  {
+    name: 'DM Sans',
+    file: 'public/fonts/dm-sans.woff2',
+    licenseFile: 'docs/legal/licenses/dm-sans-OFL.txt',
+    copyright: 'Copyright 2014 The DM Sans Project Authors (https://github.com/googlefonts/dm-fonts)',
+  },
+];
+for (const font of bundledFonts) {
+  if (!existsSync(join(ROOT, font.file))) continue;
+  lines.push(
+    `- \`${font.name}\` (\`${font.file}\`): ${font.copyright}. SIL Open Font License 1.1.`,
+  );
+  const licensePath = join(ROOT, font.licenseFile);
+  if (existsSync(licensePath)) {
+    lines.push('');
+    lines.push('```text');
+    lines.push(readFileSync(licensePath, 'utf8').trim());
+    lines.push('```');
+  }
+}
+lines.push('');
 lines.push('## Production dependency license texts');
 lines.push('');
 if (missingLicenseFiles.length > 0) {

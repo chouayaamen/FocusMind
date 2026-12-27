@@ -170,6 +170,78 @@ export const fr = {
   loading: {
     label: 'Loading page…',
   },
+  landing: {
+    navLabel: 'Site navigation',
+    nav: {
+      features: 'Features',
+      privacy: 'Privacy',
+      faq: 'FAQ',
+    },
+    openDashboard: 'Open dashboard',
+    startFocusing: 'Start focusing',
+    registerCta: 'Register',
+    signInCta: 'Sign in',
+    eyebrow: 'Your private focus companion',
+    titleLine1: 'Your window',
+    titleLine2Before: 'to ',
+    titleLine2Accent: 'focus.',
+    subtitle:
+      'A calm view of your session, an explainable score, and Lumi riding along. Your camera and history stay in this browser.',
+    secondaryCta: 'See how it works',
+    trust: 'Camera stays local · no webcam uploads',
+    bubbleIdle: 'READY TO FOCUS?',
+    bubbleCelebrate: "LET'S GO!",
+    chipLabel: 'Session in progress',
+    chipValue: 'Maths · 24:12',
+    features: {
+      title: 'Quiet by design.',
+      items: [
+        {
+          title: 'Your camera stays local',
+          body: 'Video is analysed inside your browser during a session. No frame or video is ever uploaded.',
+        },
+        {
+          title: 'A score that explains itself',
+          body: 'The Focus Score is a behavioural estimate: its components and limits stay visible.',
+        },
+        {
+          title: 'A deterministic coach',
+          body: 'Practical suggestions grounded in your local sessions — no external LLM, no invented data.',
+        },
+      ],
+    },
+    privacy: {
+      title: 'Your data stays on board.',
+      body: 'Cloud identity. Local intelligence. Your sessions and settings live in this browser, on this device. No webcam uploads, no tracking — export or delete your data anytime.',
+      chips: ['Camera stays local', 'Local session history', 'Cloud identity only', 'No trackers'],
+    },
+    faq: {
+      title: 'Good to know',
+      items: [
+        {
+          question: 'Do I need an account?',
+          answer:
+            'Yes — a lightweight account for sign-in and cloud identity. Your focus sessions and camera observations stay on this device.',
+        },
+        {
+          question: 'Where are my sessions stored?',
+          answer:
+            'In this browser’s local storage, separated per account. You can export or delete them in Settings.',
+        },
+        {
+          question: 'What does the Focus Score measure?',
+          answer:
+            'It is a behavioural estimate based on confirmed observations and how much of the session was observed. It is not a measure of attention, fatigue or mental state, and not a medical device.',
+        },
+        {
+          question: 'Is my camera data sent to an AI?',
+          answer:
+            'No. Frames are analysed on-device and discarded. The coach is local and deterministic — no external LLM is connected.',
+        },
+      ],
+    },
+    footerTagline: 'Stay focused. Study smarter.',
+  },
   camera: {
     sectionTitle: 'Camera and local vision',
     sectionDescription:

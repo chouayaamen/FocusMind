@@ -27,17 +27,21 @@ describe('Public website and authentication flows', () => {
     window.localStorage.clear();
   });
 
-  it('renders the landing page with the approved promise and primary CTA', async () => {
+  it('renders the redesigned landing page with the promise, primary CTA and local trust copy', async () => {
     renderPublic('/');
     expect(
       await screen.findByRole('heading', {
         level: 1,
-        name: /Understand your focus\.\s*Improve your flow\./i,
+        name: /Your window\s*to focus\./i,
       }),
     ).toBeInTheDocument();
     expect(screen.getAllByRole('link', { name: /Start focusing/i }).length).toBeGreaterThan(0);
     expect(screen.getAllByRole('link', { name: /How it works/i }).length).toBeGreaterThan(0);
-    expect(screen.getByText(/Cloud identity\./i)).toBeInTheDocument();
+    expect(screen.getByRole('link', { name: 'Register' })).toHaveAttribute('href', '/auth/sign-up');
+    expect(screen.getByRole('link', { name: 'Sign in' })).toHaveAttribute('href', '/auth/sign-in');
+    expect(screen.getAllByText(/Cloud identity\./i).length).toBeGreaterThan(0);
+    expect(screen.getByText(/READY TO FOCUS\?/i)).toBeInTheDocument();
+    expect(screen.getByRole('img', { name: /Lumi/i })).toBeInTheDocument();
   });
 
   it('renders the privacy page data map and honest limitations', async () => {

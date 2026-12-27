@@ -1,0 +1,26 @@
+@keyframes fm-scenic-drift {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-600px);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .fm-scenic--animated .fm-scenic-clouds {
+    animation: fm-scenic-drift 190s linear infinite;
+  }
+
+  .fm-scenic--animated .fm-scenic-far {
+    animation: fm-scenic-drift 105s linear infinite;
+  }
+
+  .fm-scenic--animated .fm-scenic-mid {
+    animation: fm-scenic-drift 52s linear infinite;
+  }
+
+  .fm-scenic--animated .fm-scenic-near {
+    animation: fm-scenic-drift 24s linear infinite;
+  }
+}

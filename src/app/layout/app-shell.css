@@ -1,0 +1,119 @@
+@font-face {
+  font-family: 'Fredoka';
+  src: url('/fonts/fredoka.woff2') format('woff2');
+  font-weight: 300 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'DM Sans';
+  src: url('/fonts/dm-sans.woff2') format('woff2');
+  font-weight: 300 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* App workspace adopts the landing/auth cream + blue visual language. */
+.app-shell {
+  --bg: #faf7ef;
+  --bg-subtle: #f4efe3;
+  --surface: #fffdf8;
+  --surface-raised: #fffdf8;
+  --surface-hover: #f5efe2;
+  --surface-active: #eaf1ff;
+  --surface-glass: rgba(255, 253, 248, 0.86);
+  --border: #ece4d4;
+  --border-strong: #dcd1bb;
+  --border-control: #c7bba4;
+  --text: #29272c;
+  --text-muted: #5c5753;
+  --text-subtle: #726b66;
+  --primary: #1d4ed8;
+  --primary-hover: #1a45c2;
+  --primary-active: #163ba6;
+  --primary-foreground: #ffffff;
+  --primary-text: #1d4ed8;
+  --primary-soft: #ebf2ff;
+  --accent: #0f9a94;
+  --accent-text: #0c7a75;
+  --accent-soft: #e9f8f6;
+  --accent-foreground: #062a2e;
+  --ring: #2563eb;
+  --success: #127358;
+  --success-soft: #e9f7f1;
+  --success-text: #127358;
+  --warning: #b45309;
+  --warning-soft: #fff4d6;
+  --warning-text: #8a4b05;
+  --danger: #b42318;
+  --danger-soft: #fef0ee;
+  --danger-text: #b42318;
+  --danger-foreground: #ffffff;
+  --chart-1: #1d4ed8;
+  --chart-2: #0f9a94;
+  --chart-3: #e8a33d;
+  --chart-4: #7a869a;
+  --shadow-sm: 0 2px 8px rgba(60, 42, 15, 0.05);
+  --shadow-md: 0 16px 40px rgba(60, 42, 15, 0.1);
+  --shadow-lg: 0 24px 60px rgba(60, 42, 15, 0.12);
+  --gradient-hero: linear-gradient(
+    135deg,
+    rgba(59, 130, 246, 0.1),
+    rgba(255, 208, 110, 0.14) 60%,
+    transparent 85%
+  );
+  --font-sans: 'DM Sans', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+  font-family: 'DM Sans', ui-sans-serif, system-ui, sans-serif;
+  color: var(--text);
+  background:
+    radial-gradient(640px 460px at 100% 0%, rgba(255, 224, 138, 0.32), transparent 64%),
+    radial-gradient(560px 420px at 0% 100%, rgba(201, 214, 255, 0.35), transparent 66%), #faf7ef;
+}
+
+.app-shell h1,
+.app-shell h2 {
+  font-family: 'Fredoka', system-ui, sans-serif;
+}
+
+.app-shell .app-sidebar {
+  background: rgba(255, 253, 248, 0.88);
+  backdrop-filter: blur(12px);
+  border-color: #ece4d4;
+}
+
+.app-shell .app-sidebar nav a {
+  border-radius: 14px;
+}
+
+.app-shell .app-sidebar nav a[aria-current='page'] {
+  box-shadow: inset 0 0 0 1px rgba(59, 130, 246, 0.18);
+  font-weight: 600;
+}
+
+.app-shell .app-mobile-header {
+  background: rgba(250, 247, 239, 0.88);
+  backdrop-filter: blur(12px);
+  border-color: #ece4d4;
+}
+
+.app-shell .app-footer {
+  color: #726b66;
+}
+
+.app-shell .app-sidebar-privacy {
+  border: 1px solid rgba(18, 115, 88, 0.12);
+}
+
+.app-shell input:not([type='checkbox']),
+.app-shell select,
+.app-shell textarea {
+  border-radius: 14px;
+}
+
+.app-shell input:not([type='checkbox']):focus,
+.app-shell select:focus,
+.app-shell textarea:focus {
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 4px rgba(59, 130, 246, 0.14);
+}

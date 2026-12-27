@@ -12,7 +12,8 @@ import { useDataRevision, usePersistence } from '../app/providers/persistence-co
 import { PeriodActivityChart } from '../components/analytics/PeriodActivityChart';
 import { EmptyState } from '../components/EmptyState';
 import { SessionsTable } from '../components/history/SessionsTable';
-import { PageHeader } from '../components/PageHeader';
+import { LumiBuddy } from '../components/landing/LumiBuddy';
+import { NatureBackdrop } from '../components/landing/NatureBackdrop';
 import { UserAvatar } from '../components/Avatar';
 import { greetingName } from '../lib/profile';
 import { StatCard } from '../components/StatCard';
@@ -40,6 +41,8 @@ import {
   formatPercent,
   formatTemplate,
 } from '../lib/format';
+import './public/landing.css';
+import './dashboard.css';
 import { loadSessionsInRange } from '../lib/repository-queries';
 
 const page = copy.pages.dashboard;
@@ -140,15 +143,14 @@ export default function DashboardPage() {
 
   return (
     <>
-      <PageHeader
-        title={page.title}
-        description={page.description}
-        eyebrow={
-          <div className="flex items-center gap-3">
+      <section className="dash-hero" aria-labelledby="dashboard-title">
+        <NatureBackdrop className="dash-hero-nature" />
+        <div className="dash-hero-copy">
+          <div className="dash-hero-eyebrow">
             <UserAvatar user={user} size="md" />
-            <div className="space-y-1">
-              <p className="text-sm font-medium text-[var(--primary-text)]">{greeting(user)}</p>
-              <p className="text-xs text-[var(--text-subtle)]">
+            <div>
+              <p className="dash-hero-greeting">{greeting(user)}</p>
+              <p className="dash-hero-date">
                 {new Date(now()).toLocaleDateString(undefined, {
                   weekday: 'long',
                   day: 'numeric',
@@ -157,16 +159,26 @@ export default function DashboardPage() {
               </p>
             </div>
           </div>
-        }
-        actions={
-          <Link to="/focus" className={buttonClasses('primary', 'lg')}>
-            <Play className="h-4 w-4" aria-hidden="true" />
-            {page.startSession}
-          </Link>
-        }
-      />
+          <h1 id="dashboard-title" className="dash-hero-title">
+            {page.title}
+          </h1>
+          <p className="dash-hero-description">{page.description}</p>
+          <div className="dash-hero-actions">
+            <Link to="/focus" className="landing-pill landing-primary">
+              <Play className="h-4 w-4" aria-hidden="true" />
+              {page.startSession}
+            </Link>
+          </div>
+        </div>
+        <div className="dash-hero-mascot" aria-hidden="false">
+          <div className="dash-hero-bubble" aria-hidden="true">
+            {copy.landing.bubbleIdle}
+          </div>
+          <LumiBuddy />
+        </div>
+      </section>
 
-      <div className="space-y-5">
+      <div className="space-y-5 dash-content">
         <StorageStatusAlert />
 
         {recoveredSessions.length > 0 ? (
@@ -209,8 +221,9 @@ export default function DashboardPage() {
 
         {status === 'ready' && !loading && !error && data && aggregate ? (
           <>
-            <div className="grid gap-4 sm:grid-cols-2 xl:grid-cols-4">
+            <div className="dash-stats grid gap-4 sm:grid-cols-2 xl:grid-cols-4">
               <StatCard
+                className="dash-card dash-stat"
                 label={page.stats.studyTime}
                 value={formatClockDuration(aggregate.trackedActiveMs)}
                 hint={page.statsHint.studyTime}
@@ -218,6 +231,7 @@ export default function DashboardPage() {
                 demo={false}
               />
               <StatCard
+                className="dash-card dash-stat"
                 label={page.stats.focusScore}
                 value={
                   aggregate.periodScore === null
@@ -229,6 +243,7 @@ export default function DashboardPage() {
                 demo={false}
               />
               <StatCard
+                className="dash-card dash-stat"
                 label={page.stats.sessions}
                 value={String(aggregate.sessionCount)}
                 hint={page.statsHint.sessions}
@@ -236,6 +251,7 @@ export default function DashboardPage() {
                 demo={false}
               />
               <StatCard
+                className="dash-card dash-stat"
                 label={page.stats.alerts}
                 value={String(aggregate.alertCount)}
                 hint={page.statsHint.alerts}
@@ -245,7 +261,7 @@ export default function DashboardPage() {
             </div>
 
             <div className="grid gap-5 xl:grid-cols-[minmax(0,1.35fr)_minmax(0,1fr)]">
-              <Card>
+              <Card className="dash-card">
                 <CardHeader>
                   <CardTitle>{page.weeklyOverviewTitle}</CardTitle>
                   <CardDescription>{page.weeklyOverviewDescription}</CardDescription>
@@ -263,7 +279,7 @@ export default function DashboardPage() {
                 </CardContent>
               </Card>
 
-              <Card data-testid="dashboard-score-breakdown">
+              <Card className="dash-card" data-testid="dashboard-score-breakdown">
                 <CardHeader>
                   <div className="flex flex-wrap items-center justify-between gap-2">
                     <CardTitle>{page.scoreBreakdownTitle}</CardTitle>
@@ -275,40 +291,39 @@ export default function DashboardPage() {
                 </CardHeader>
                 <CardContent className="space-y-5">
                   <div className="flex items-baseline gap-2">
-                    <span
-                      className="text-4xl font-bold tracking-tight text-slate-950"
-                      data-testid="dashboard-period-score"
-                    >
+                    <span className="dash-score-value" data-testid="dashboard-period-score">
                       {aggregate.periodScore === null
                         ? copy.score.notAvailable
                         : aggregate.periodScore}
                     </span>
-                    <span className="text-sm text-slate-500">{copy.common.outOf100}</span>
+                    <span className="text-sm text-[var(--text-muted)]">{copy.common.outOf100}</span>
                   </div>
                   {aggregate.scoredSessionCount === 0 ? (
-                    <p className="text-sm text-slate-700">{page.scoreBreakdownEmpty}</p>
+                    <p className="text-sm text-[var(--text-muted)]">{page.scoreBreakdownEmpty}</p>
                   ) : (
                     <>
                       <ScoreBar
                         label={page.phoneComponent}
                         value={phoneExposure}
-                        colorClass="bg-blue-700"
+                        colorClass="dash-bar-fill--blue"
                       />
                       <ScoreBar
                         label={page.eyesComponent}
                         value={eyeExposure}
-                        colorClass="bg-amber-600"
+                        colorClass="dash-bar-fill--amber"
                       />
                       <ScoreBar
                         label={page.coverageComponent}
                         value={aggregate.faceCoverageRatio}
-                        colorClass="bg-emerald-700"
+                        colorClass="dash-bar-fill--green"
                       />
                     </>
                   )}
-                  <div className="rounded-lg bg-slate-50 p-3 text-sm text-slate-700 ring-1 ring-slate-200">
-                    <p className="font-semibold text-slate-900">{copy.common.scoreDisclaimer}</p>
-                    <p className="mt-1 text-xs text-slate-600">{page.seeAlgorithm}</p>
+                  <div className="dash-disclaimer">
+                    <p className="font-semibold text-[var(--text)]">
+                      {copy.common.scoreDisclaimer}
+                    </p>
+                    <p className="mt-1 text-xs text-[var(--text-muted)]">{page.seeAlgorithm}</p>
                   </div>
                 </CardContent>
                 <CardFooter>
@@ -324,7 +339,7 @@ export default function DashboardPage() {
               </Card>
             </div>
 
-            <Card data-testid="dashboard-coach-recommendation">
+            <Card className="dash-card dash-coach" data-testid="dashboard-coach-recommendation">
               <CardHeader>
                 <div className="flex flex-wrap items-center justify-between gap-2">
                   <div className="flex items-center gap-2.5">
@@ -349,7 +364,7 @@ export default function DashboardPage() {
               </CardFooter>
             </Card>
 
-            <Card>
+            <Card className="dash-card">
               <CardHeader>
                 <CardTitle>{page.recentSessionsTitle}</CardTitle>
                 <CardDescription>{page.recentSessionsDescription}</CardDescription>
@@ -397,8 +412,8 @@ function ScoreBar({
   return (
     <div className="space-y-1.5">
       <div className="flex items-center justify-between gap-3 text-sm">
-        <span className="font-medium text-slate-700">{label}</span>
-        <span className="font-semibold text-slate-900">
+        <span className="font-medium text-[var(--text-muted)]">{label}</span>
+        <span className="font-semibold text-[var(--text)]">
           {value === null ? copy.score.notAvailable : formatPercent(value)}
         </span>
       </div>
@@ -409,9 +424,12 @@ function ScoreBar({
         aria-valuemax={100}
         aria-valuenow={Math.round(safeValue)}
         aria-valuetext={value === null ? copy.score.notAvailable : formatPercent(value)}
-        className="h-2 w-full overflow-hidden rounded-full bg-slate-100"
+        className="dash-bar-track h-2 w-full overflow-hidden rounded-full"
       >
-        <div className={`h-full rounded-full ${colorClass}`} style={{ width: `${safeValue}%` }} />
+        <div
+          className={`dash-bar-fill h-full rounded-full ${colorClass}`}
+          style={{ width: `${safeValue}%` }}
+        />
       </div>
     </div>
   );

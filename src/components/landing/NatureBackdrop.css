@@ -1,0 +1,31 @@
+.fm-nature {
+  display: block;
+  pointer-events: none;
+}
+
+@keyframes fm-nature-drift {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-600px);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .fm-nature--animated .fm-nature-clouds {
+    animation: fm-nature-drift 190s linear infinite;
+  }
+
+  .fm-nature--animated .fm-nature-far {
+    animation: fm-nature-drift 105s linear infinite;
+  }
+
+  .fm-nature--animated .fm-nature-mid {
+    animation: fm-nature-drift 52s linear infinite;
+  }
+
+  .fm-nature--animated .fm-nature-near {
+    animation: fm-nature-drift 24s linear infinite;
+  }
+}
