@@ -5,7 +5,7 @@
 | Version | 2.0.0 |
 | Date | 2026-12-25 |
 | Scope | Static HTTPS hosting of `dist/` + optional Supabase Auth configuration + required security headers |
-| Status | No production hosting target is configured. Vite strict-CSP preview (`npm run preview`, 127.0.0.1:4173) was validated end-to-end in local demo mode. Live Supabase provider verification is pending project credentials. |
+| Status | Vercel is the chosen static host (committed `vercel.json`); live deployment requires importing the GitHub repo in Vercel and setting the Supabase build env vars. Vite strict-CSP preview (`npm run preview`, 127.0.0.1:4173) was validated end-to-end in local demo mode. Live Supabase provider verification is pending project credentials. |
 
 ---
 
@@ -142,7 +142,28 @@ server {
 
 Ensure static files (`/assets`, `/workers`, `/wasm`, `/models`, `/theme-init.js`, fonts) are served before the SPA fallback.
 
-> Vercel/Cloudflare Pages: replicate the same headers and fallback; verify `/models/*` and `/wasm/*` are not rewritten to HTML.
+### Vercel (configured — `vercel.json` committed at the repository root)
+
+`vercel.json` configures the project so no dashboard build/header overrides are needed:
+
+- Framework `vite`; install `npm ci`; build `npm run prepare-assets && npm run build` (WASM/model binaries are git-ignored, so the build downloads and SHA-256-verifies them on Vercel); output `dist/`.
+- The strict CSP from §3 — with `connect-src 'self' https://ujnyhpxvvyftvisqjplu.supabase.co` for the linked Supabase project — and COOP/COEP/CORP/Referrer-Policy/nosniff/Permissions-Policy headers are applied to `/(.*)`, i.e. every static file, worker, WASM, model and rewritten route.
+- SPA fallback rewrites unknown non-file paths to `/index.html`, excluding `/assets/`, `/workers/`, `/wasm/`, `/models/`, `/fonts/`, `/brand/` and `/theme-init.js`, so missing binary assets return 404 instead of HTML.
+- Cache-Control: `public, max-age=31536000, immutable` for hashed `/assets/*`; `public, max-age=0, must-revalidate` for `/`, `/index.html` and `/theme-init.js`.
+
+Deployment steps:
+
+1. Push the repository (including `vercel.json`) to GitHub.
+2. In Vercel: **Add New → Project**, import `chouayaamen/FocusMind`, production branch `main`. Keep the framework preset from `vercel.json` (Vite); do not override the build command.
+3. Add the build-time environment variables in **Project → Settings → Environment Variables** (Production, and Preview if wanted). They are inlined by Vite at build time, so redeploy after changing them:
+   - `VITE_SUPABASE_URL=https://ujnyhpxvvyftvisqjplu.supabase.co`
+   - `VITE_SUPABASE_ANON_KEY=<publishable/anon key from Supabase → Project Settings → API>`
+   - optional `VITE_AUTH_REDIRECT_URL=https://<production-domain>`
+   Without these two variables the deployment still works but runs in clearly-labelled browser-local **demo mode** (no real cloud accounts).
+4. After the first deployment, add the Vercel URL (and any custom domain) to Supabase **Authentication → URL Configuration**: Site URL `https://<domain>`, redirect URLs `https://<domain>/auth/callback` (plus preview URLs if needed), per §2.
+5. If you point the app at a different Supabase project, update the exact origin in the `Content-Security-Policy` header in `vercel.json` too — the app's runtime network guard and CSP must both allow it.
+
+Do not use legacy `routes`/`builds` properties in `vercel.json` or a dashboard build command that skips `prepare-assets`.
 
 ---
 
