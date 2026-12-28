@@ -149,7 +149,8 @@ Ensure static files (`/assets`, `/workers`, `/wasm`, `/models`, `/theme-init.js`
 - Framework `vite`; install `npm ci`; build `npm run prepare-assets && npm run build` (WASM/model binaries are git-ignored, so the build downloads and SHA-256-verifies them on Vercel); output `dist/`.
 - The strict CSP from §3 — with `connect-src 'self' https://ujnyhpxvvyftvisqjplu.supabase.co` for the linked Supabase project — and COOP/COEP/CORP/Referrer-Policy/nosniff/Permissions-Policy headers are applied to `/(.*)`, i.e. every static file, worker, WASM, model and rewritten route.
 - SPA fallback rewrites unknown non-file paths to `/index.html`, excluding `/assets/`, `/workers/`, `/wasm/`, `/models/`, `/fonts/`, `/brand/` and `/theme-init.js`, so missing binary assets return 404 instead of HTML.
-- Cache-Control: `public, max-age=31536000, immutable` for hashed `/assets/*`; `public, max-age=0, must-revalidate` for `/`, `/index.html` and `/theme-init.js`.
+- Cache-Control: `public, max-age=31536000, immutable` for hashed `/assets/*`; `public, max-age=604800, stale-while-revalidate=86400` for pinned `/wasm/*` and model files (`*.task`, `*.tflite`); `public, max-age=0, must-revalidate` for `/`, `/index.html`, `/theme-init.js` and `/models/manifest.json`.
+- The vision worker startup timeout defaults to 60 s (raised from 15 s) so first-time model/WASM download + initialization succeeds on slower connections; legacy stored settings with the old 15 s default are upgraded automatically on load.
 
 Deployment steps:
 

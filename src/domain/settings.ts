@@ -70,7 +70,7 @@ export const DEFAULT_TEMPORAL_CONFIG: TemporalConfig = {
   analysisIntervalMs: 250,
   observationGapResetMs: 1000,
   staleObservationThresholdMs: 1000,
-  workerStartupTimeoutMs: 15000,
+  workerStartupTimeoutMs: 60000,
   faceDetectionConfidence: 0.5,
   facePresenceConfidence: 0.5,
   faceTrackingConfidence: 0.5,

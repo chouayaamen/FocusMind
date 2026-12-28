@@ -6,11 +6,15 @@ import {
 } from '../domain/persistence';
 import {
   createDefaultAppSettings,
+  DEFAULT_TEMPORAL_CONFIG,
   normalizeAppSettings,
   type AppSettings,
   type AppSettingsInput,
 } from '../domain/settings';
 import type { TimestampMs } from '../domain/vision';
+
+/** Internal default persisted by earlier builds (too short for a cold model/WASM load). */
+const LEGACY_WORKER_STARTUP_TIMEOUT_MS = 15000;
 
 export interface SettingsStore {
   getSettings(): AppSettings;
@@ -250,7 +254,18 @@ export class PersistentSettingsStore implements SettingsStore {
       await this.queue;
       return;
     }
-    const raw = record.settings;
+    const storedRaw = record.settings;
+    // Upgrade the legacy 15 s internal timeout (not user-editable) to the current default.
+    const raw =
+      storedRaw.vision.workerStartupTimeoutMs === LEGACY_WORKER_STARTUP_TIMEOUT_MS
+        ? {
+            ...storedRaw,
+            vision: {
+              ...storedRaw.vision,
+              workerStartupTimeoutMs: DEFAULT_TEMPORAL_CONFIG.workerStartupTimeoutMs,
+            },
+          }
+        : storedRaw;
     const normalizedFromRaw = normalizeAppSettings({
       ...raw,
       updatedAt:
@@ -258,7 +273,7 @@ export class PersistentSettingsStore implements SettingsStore {
           ? raw.updatedAt
           : record.updatedAt,
     });
-    if (!settingsEqual(normalizedFromRaw, raw)) {
+    if (!settingsEqual(normalizedFromRaw, storedRaw)) {
       this.onRepair('Stored settings contained out-of-range values; they were normalized.');
       this.settings = { ...normalizedFromRaw, updatedAt: now };
       this.emit();

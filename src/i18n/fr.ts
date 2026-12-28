@@ -412,7 +412,7 @@ export const fr = {
     },
     errors: {
       VISION_WORKER_START_FAILED: 'The vision worker could not start.',
-      VISION_WORKER_TIMEOUT: 'Loading local models exceeded the maximum delay (15 s).',
+      VISION_WORKER_TIMEOUT: 'Loading local models exceeded the maximum delay (60 s).',
       VISION_WORKER_CRASHED: 'The vision worker stopped unexpectedly.',
       VISION_WORKER_NOT_READY: 'The vision worker is not ready.',
       VISION_WORKER_INVALID_STATE: 'The vision worker was not in the expected state.',

@@ -227,5 +227,7 @@ export function normalizeSamplerConfig(partial?: Partial<SamplerConfig>): Sample
   };
 }
 
-export const WORKER_STARTUP_TIMEOUT_MS = 15000;
+// Generous default: first-time startup downloads and initializes the self-hosted WASM runtime
+// and both local models (~22 MB uncompressed) before the worker can report ready.
+export const WORKER_STARTUP_TIMEOUT_MS = 60000;
 export const WORKER_SHUTDOWN_TIMEOUT_MS = 2000;

@@ -116,6 +116,32 @@ describe('PersistentSettingsStore', () => {
     expect(persisted.updatedAt).toBe(NOW + 5_000);
   });
 
+  it('upgrades the legacy 15 s worker startup timeout to the current default', async () => {
+    const factory = new IDBFactory();
+    let now = NOW;
+    const repo = track(new IndexedDbPersistenceRepository({ indexedDB: factory, now: () => now }));
+    await repo.open();
+    const valid = await repo.getSettings();
+    const legacy: SettingsRecord = {
+      ...valid,
+      updatedAt: NOW,
+      settings: {
+        ...valid.settings,
+        vision: { ...valid.settings.vision, workerStartupTimeoutMs: 15000 },
+        updatedAt: NOW,
+      },
+    };
+    await repo.putSettings(legacy);
+    now = NOW + 5_000;
+    const onRepair = vi.fn();
+    const store = new PersistentSettingsStore({ repository: repo, now: () => now, onRepair });
+    await store.load();
+    expect(store.getSettings().vision.workerStartupTimeoutMs).toBe(60000);
+    expect(onRepair).toHaveBeenCalledTimes(1);
+    const persisted = await repo.getSettings();
+    expect(persisted.settings.vision.workerStartupTimeoutMs).toBe(60000);
+  });
+
   it('reset() persists defaults and persistence failures are reported without losing memory state', async () => {
     const factory = new IDBFactory();
     const repo = track(new IndexedDbPersistenceRepository({ indexedDB: factory, now: () => NOW }));
