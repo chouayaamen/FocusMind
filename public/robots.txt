@@ -1,0 +1,12 @@
+# FocusMind AI — public marketing pages are crawlable; authenticated app routes are not.
+User-agent: *
+Allow: /
+Disallow: /auth/
+Disallow: /onboarding
+Disallow: /dashboard
+Disallow: /focus
+Disallow: /analytics
+Disallow: /history
+Disallow: /coach
+Disallow: /settings
+Disallow: /session
