@@ -5,7 +5,7 @@
 | Version | 2.0.0 |
 | Date | 2026-12-25 |
 | Scope | Static HTTPS hosting of `dist/` + optional Supabase Auth configuration + required security headers |
-| Status | Vercel is the chosen static host (committed `vercel.json`); live deployment requires importing the GitHub repo in Vercel and setting the Supabase build env vars. Vite strict-CSP preview (`npm run preview`, 127.0.0.1:4173) was validated end-to-end in local demo mode. Live Supabase provider verification is pending project credentials. |
+| Status | Deployed on Vercel at `https://focus-mind-one.vercel.app` from GitHub `main` (committed `vercel.json` + public Supabase client config in `.env.production`). Supabase Auth URL configuration points at the production origin. Vite strict-CSP preview (`npm run preview`, 127.0.0.1:4173) was validated end-to-end in local demo mode. Live Supabase provider verification (real email delivery) is pending a full manual auth pass. |
 
 ---
 
@@ -155,11 +155,8 @@ Deployment steps:
 
 1. Push the repository (including `vercel.json`) to GitHub.
 2. In Vercel: **Add New → Project**, import `chouayaamen/FocusMind`, production branch `main`. Keep the framework preset from `vercel.json` (Vite); do not override the build command.
-3. Add the build-time environment variables in **Project → Settings → Environment Variables** (Production, and Preview if wanted). They are inlined by Vite at build time, so redeploy after changing them:
-   - `VITE_SUPABASE_URL=https://ujnyhpxvvyftvisqjplu.supabase.co`
-   - `VITE_SUPABASE_ANON_KEY=<publishable/anon key from Supabase → Project Settings → API>`
-   - optional `VITE_AUTH_REDIRECT_URL=https://<production-domain>`
-   Without these two variables the deployment still works but runs in clearly-labelled browser-local **demo mode** (no real cloud accounts).
+3. Supabase build config: the repository-root `.env.production` contains the public client config for the linked project (`VITE_SUPABASE_URL=https://ujnyhpxvvyftvisqjplu.supabase.co` + the `sb_publishable_…` key, both client-visible by design). Vite inlines it into every `vite build`, so the GitHub→Vercel deployment enables real Supabase Auth without dashboard variables. To override per environment, add `VITE_SUPABASE_URL` / `VITE_SUPABASE_ANON_KEY` (and optionally `VITE_AUTH_REDIRECT_URL=https://<production-domain>`) in **Project → Settings → Environment Variables** — existing process env vars take precedence over `.env.production` — then redeploy. If both are missing, the app runs in clearly-labelled browser-local **demo mode** (no real cloud accounts).
+   - Note: because `.env.production` is loaded by `vite build`, local `npm run build && npm run preview` also uses live Supabase Auth; run tests in test mode or temporarily remove the file for demo-mode preview checks.
 4. After the first deployment, add the Vercel URL (and any custom domain) to Supabase **Authentication → URL Configuration**: Site URL `https://<domain>`, redirect URLs `https://<domain>/auth/callback` (plus preview URLs if needed), per §2.
 5. If you point the app at a different Supabase project, update the exact origin in the `Content-Security-Policy` header in `vercel.json` too — the app's runtime network guard and CSP must both allow it.
 
